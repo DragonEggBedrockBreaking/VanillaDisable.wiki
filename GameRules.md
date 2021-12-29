@@ -5,7 +5,9 @@ This mod's features are controlled through the usage of Minecraft gamerules. All
 ## Damage gamerules
 
 This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players
+
 <br>
+
 - `damageEnabled`: Whether or not damage is enabled at all.
 - `projectileDamage`: Damage from projectiles, like arrows from bows.
 - `explosionDamage`: Damage from explosions, like tnt, end crystals, and beds in the nether.
@@ -24,3 +26,20 @@ This mod has many gamerules for toggling different types of damage. Vanilla has 
 - `dragonDamage`: Damage from a dragon's breath area effect cloud.
 - `sweetBerryBushDamage`: Damage from sweet berry bushes.
 - `fallingStalactiteDamage`: Damage from falling stalactites.
+
+## Knockback GameRules
+
+This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players.
+
+`knockbackEnabled`: Whether or not knockback is enabled at all.
+`fireballKnockback`: Knockback from big fireballs that are shot by ghasts.
+`witherSkullKnockback`: Knockback from skulls shot by withers.
+`dragonKnockback`: Knockback from the ender dragon.
+`arrowKnockback`: Knockback from arrows, for example from skeletons.
+`tridentKnockback`: Knockback from tridents, for example from drowned.
+`llamaSpitKnockback`: Knockback from llamas spitting at you.
+`shulkerBulletKnockback`: Knockback and the levitation effect from shulker bullets.
+`mobAttackKnockback`: Knockback from mobs attacking you with melee hits, e.g. zombies.
+`playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
+`knockbackEnchantment`: Any extra knockback from the knockback enchantment.
+`explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled).
