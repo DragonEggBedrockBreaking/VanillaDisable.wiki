@@ -4,7 +4,7 @@ This mod's features are controlled through the usage of Minecraft gamerules. All
 
 ## Damage GameRules
 
-This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players. All of these are `true` by default.
+This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players. All of these are `true` by default. The source code for all of these can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/damage/MixinPlayerEntity.java).
 
 <br>
 
@@ -29,7 +29,7 @@ This mod has many gamerules for toggling different types of damage. Vanilla has 
 
 ## Knockback GameRules
 
-This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players. All of these are `true` by default.
+This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players. All of these are `true` by default. The source code for all of these gamerules, except for the knockback enchantment and explosion knockback gamerules, can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinLivingEntity.java)
 
 <br>
 
@@ -44,7 +44,8 @@ This mod has many gamerules for toggling different types of damage. These gameru
 - `mobAttackKnockback`: Knockback from mobs attacking you with melee hits, e.g. zombies.
 - `playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
 - `knockbackEnchantment`: Any extra knockback from the knockback enchantment.
-- `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled).
+The two files of code can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinMobEntity.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinPlayerEntity.java)
+- `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled). [Source code](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerPlayNetworkHandler.java)
 
 ## Spawning GameRules
 
