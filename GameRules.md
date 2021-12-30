@@ -101,3 +101,16 @@ This mod has many gamerules for toggling different mob groups despawning, and ho
 - `waterAmbientMinDespawn`: How far away ambient water mobs start to despawn, if they can (default `32`).
 - `itemDespawnTime`: How long it takes for items to despawn, in seconds (default `300`).
 - `enderPearlsDespawnOnDeath`: Whether or not ender pearls despawn when a player dies (default `true`).
+
+## Mob Spawning Limit GameRules
+
+This mod has many gamerules for changing how many mobs maximum can spawn (this is called a mob cap).
+
+- `monsterMobCap`: How many monsters can spawn in total, if they can at all (default `70`).
+- `creatureMobCap`: How many creatures can spawn in total, if they can at all (default `10`).
+- `ambientMobCap`: How many ambient mobs can spawn in total, if they can at all (default `15`).
+- `axolotlMobCap`: How many axolotls can spawn in total, if they can at all (default `5`).
+- `glowsquidMobCap`: How many glowsquids can spawn in total, if they can at all (default `6`).
+- `waterCreatureMobCap`: How many water creatures can spawn in total, if they can at all (default `5`).
+- `waterAmbientMobCap`: How many ambient water mobs can spawn in total, if they can at all (default `20`).
+- `monsterMaxLightLevel`: The maximum light level at which monsters can spawn, if they can at all (default `0`).
