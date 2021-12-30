@@ -215,7 +215,7 @@ This mod has many gamerules for changing different properties of vanilla fluids.
 
 ## Mob GameRules
 
-This mod gamerules for changing other properties of mobs, that don't fit into to the aforementioned categories.
+This mod adds gamerules for changing other properties of mobs, that don't fit into to the aforementioned categories.
 
 - `curableZillagers`: Toggle whether zombie villagers can be cured (default `true`).
 - `villagersConvertToZillagers`: Toggle whether villagers *can* be converted into zombie villagers (default `true`).
@@ -228,3 +228,40 @@ This mod gamerules for changing other properties of mobs, that don't fit into to
 - `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
 
 **If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
+
+## Effect GameRules
+
+This mod adds gamerules for toggling all status effects, e.g. from potions or mobs.
+
+- `effectsEnabled`: Whether or not effects are enabled.
+- `absorptionEffect`: Whether or not the absorption effect works.
+- `badOmenEffect`: Whether or not the bad omen effect works.
+- `blindnessEffect`: Whether or not the blindness effect works.
+- `conduitPowerEffect`: Whether or not the conduit power effect works.
+- `dolphinsGraceEffect`: Whether or not the dolphins grace effect works.
+- `fireResistanceEffect`: Whether or not the fire resistance effect works.
+- `glowingEffect`: Whether or not the glowing effect works.
+- `hasteEffect`: Whether or not the haste effect works.
+- `healthBoostEffect`: Whether or not the health boost effect works.
+- `hungerEffect`: Whether or not the hunger effect works.
+- `instantDamageEffect`: Whether or not the instant damage effect works.
+- `instantHealthEffect`: Whether or not the instant health effect works.
+- `invisibilityEffect`: Whether or not the invisibility effect works.
+- `jumpBoostEffect`: Whether or not the jump boost effect works.
+- `levitationEffect`: Whether or not the levitation effect works.
+- `luckEffect`: Whether or not the luck effect works.
+- `miningFatigueEffect`: Whether or not the mining fatigue effect works.
+- `nauseaEffect`: Whether or not the nausea effect works.
+- `nightVisionEffect`: Whether or not the night vision effect works.
+- `poisonEffect`: Whether or not the poison effect works.
+- `regenerationEffect`: Whether or not the regeneration effect works.
+- `resistanceEffect`: Whether or not the resistance effect works.
+- `saturationEffect`: Whether or not the saturation effect works.
+- `slownessEffect`: Whether or not the slowness effect works.
+- `slowFallingEffect`: Whether or not the slow falling effect works.
+- `speedEffect`: Whether or not the speed effect works.
+- `strengthEffect`: Whether or not the strength effect works.
+- `unluckEffect`: Whether or not the unlucky effect works.
+- `waterBreathingEffect`: Whether or not the water breathing effect works.
+- `weaknessEffect`: Whether or not the weakness effect works.
+- `witherEffect`: Whether or not the wither effect works.
