@@ -231,7 +231,7 @@ This mod adds gamerules for changing other properties of mobs, that don't fit in
 
 ## Effect GameRules
 
-This mod adds gamerules for toggling all status effects, e.g. from potions or mobs.
+This mod adds gamerules for toggling all status effects, e.g. from potions or mobs. All effects are enabled by default.
 
 - `effectsEnabled`: Whether or not effects are enabled.
 - `absorptionEffect`: Whether or not the absorption effect works.
