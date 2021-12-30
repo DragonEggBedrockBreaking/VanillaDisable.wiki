@@ -70,3 +70,32 @@ This mod has many gamerules for toggling different mob groups spawning. Vanilla 
 - `magmaCubeSpawners`: Magma cube (bastion) spawners working.
 - `spawnEggs`: Spawn eggs working.
 - `animalBreeding`: Animals (and also hoglins) being able to be bred.
+
+## Despawning GameRules
+
+This mod has many gamerules for toggling different mob groups despawning, and how far away they can, and will despawn.
+
+<br>
+
+- `minSpawnDistance`: How far away mobs start to spawn (default `24`).
+- `monstersDespawn`: Whether or not monsters (hostile mobs) despawn (default `true`).
+- `creaturesDespawn`: Whether or not creatures (animals) despawn (default `false`).
+- `ambientDespawn`: Whether or not ambient mobs (bats) despawn (default `true`).
+- `axolotlsDespawn`: Whether or not axolotls despawn (default `true`).
+- `glowsquidsDespawn`: Whether or not glowsquids despawn (default `true`).
+- `waterCreaturesDespawn`: Whether or not water creatures (squids and dolphins) despawn (default `true`).
+- `waterAmbientDespawn`: Whether or not ambient water mobs (fish) despawn (default `true`).
+- `monsterMaxDespawn`: How far away monsters will instantly despawn, if they can (default `128`).
+- `creatureMaxDespawn`: How far away creatures will instantly despawn, if they can (default `128`).
+- `ambientMaxDespawn`: How far away ambient mobs will instantly despawn, if they can (default `128`).
+- `axolotlMaxDespawn`: How far away axolotls will instantly despawn, if they can (default `128`).
+- `glowsquidMaxDespawn`: How far away glowsquids will instantly despawn, if they can (default `128`).
+- `waterCreatureMaxDespawn`: How far away water creatures will instantly despawn, if they can (default `128`).
+- `waterAmbientMaxDespawn`: How far away ambient water mobs will instantly despawn, if they can (default `64`).
+- `monsterMinDespawn`: How far away monsters start to despawn, if they can (default `32`).
+- `creatureMinDespawn`: How far away creatures start to despawn, if they can (default `32`).
+- `ambientMinDespawn`: How far away ambient mobs start to despawn, if they can (default `32`).
+- `axolotlMinDespawn`: How far away axolotls start to despawn, if they can (default `32`).
+- `glowsquidMinDespawn`: How far away glowsquids start to despawn, if they can (default `32`).
+- `waterCreatureMinDespawn`: How far away water creatures start to despawn, if they can (default `32`).
+- `waterAmbientMinDespawn`: How far away ambient water mobs start to despawn, if they can (default `32`).
