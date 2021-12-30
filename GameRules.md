@@ -119,6 +119,8 @@ This mod has many gamerules for changing how many mobs maximum can spawn (this i
 
 This mod has gamerules for toggling each vanilla command, except for `/gamerule` itself. All commands are enabled by default. Commands that only work on dedicated servers can only be toggled on dedicated servers - the gamerules for those commands (which are labelled as such) will do nothing in singleplayer.
 
+<br>
+
 - `commandsEnabled`: Toggle whether commands are enabled
 - `advancementCommand`: Toggle whether the /advancement command works
 - `attributeCommand`: Toggle whether the /attribute command works
