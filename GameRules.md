@@ -4,7 +4,7 @@ This mod's features are controlled through the usage of Minecraft gamerules. All
 
 ## Damage gamerules
 
-This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players.
+This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players. All of these are `true` by default.
 
 <br>
 
@@ -29,7 +29,7 @@ This mod has many gamerules for toggling different types of damage. Vanilla has 
 
 ## Knockback GameRules
 
-This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players.
+This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players. All of these are `true` by default.
 
 <br>
 
@@ -48,7 +48,7 @@ This mod has many gamerules for toggling different types of damage. These gameru
 
 ## Spawning GameRules
 
-This mod has many gamerules for toggling different mob groups spawning. Vanilla has `doMobSpawning` for toggling all mobs spawning, and `doInsomnia` for phantoms. The rest are from this mod.
+This mod has many gamerules for toggling different mob groups spawning. Vanilla has `doMobSpawning` for toggling all mobs spawning, and `doInsomnia` for phantoms. The rest are from this mod. All of these are `true` by default.
 
 <br>
 
