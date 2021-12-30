@@ -4,10 +4,11 @@ This mod's features are controlled through the usage of Minecraft gamerules. All
 
 ## Damage GameRules
 
-This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players. All of these are `true` by default. The source code for all of these can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/damage/MixinPlayerEntity.java).
+This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players. All of these are `true` by default.
 
 <br>
 
+- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/damage/MixinPlayerEntity.java).
 - `damageEnabled`: Whether or not damage is enabled at all.
 - `projectileDamage`: Damage from projectiles, like arrows from bows.
 - `explosionDamage`: Damage from explosions, like tnt, end crystals, and beds in the nether.
@@ -29,10 +30,11 @@ This mod has many gamerules for toggling different types of damage. Vanilla has 
 
 ## Knockback GameRules
 
-This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players. All of these are `true` by default. The source code for all of these gamerules, except for the knockback enchantment and explosion knockback gamerules, can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinLivingEntity.java)
+This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players. All of these are `true` by default.
 
 <br>
 
+- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinLivingEntity.java).
 - `knockbackEnabled`: Whether or not knockback is enabled at all.
 - `fireballKnockback`: Knockback from big fireballs that are shot by ghasts.
 - `witherSkullKnockback`: Knockback from skulls shot by withers.
@@ -44,15 +46,15 @@ This mod has many gamerules for toggling different types of damage. These gameru
 - `mobAttackKnockback`: Knockback from mobs attacking you with melee hits, e.g. zombies.
 - `playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
 - `knockbackEnchantment`: Any extra knockback from the knockback enchantment.
-The two files of code can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinMobEntity.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinPlayerEntity.java)
-- `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled). [Source code](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerPlayNetworkHandler.java)
+The two files of code can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinMobEntity.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinPlayerEntity.java).
+- `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled). [Source code](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerPlayNetworkHandler.java).
 
 ## Spawning GameRules
 
 This mod has many gamerules for toggling different mob groups spawning. Vanilla has `doMobSpawning` for toggling all mobs spawning, and `doInsomnia` for phantoms. The rest are from this mod. All of these are `true` by default.
 
 <br>
-
+- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinSpawnHelper.java).
 - `monsterSpawning`: Spawn monsters (hostile mobs).
 - `creatureSpawning`: Spawn creatures (animals).
 - `ambientSpawning`: Spawn ambient mobs (bats).
@@ -60,6 +62,7 @@ This mod has many gamerules for toggling different mob groups spawning. Vanilla 
 - `glowsquidSpawning`: Spawn glowsquids.
 - `waterCreatureSpawning`: Spawn water creatures (dolphins and squids).
 - `waterAmbientSpawning`: Spawn ambient water mobs (fish).
+- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinMobSpawnerLogic.java)
 - `spawnersEnabled`: Mob spawners being enabled.
 - `pigSpawners`: Pig (default) spawners working.
 - `caveSpiderSpawners`: Cave spider (mineshaft) spawners working.
@@ -69,8 +72,10 @@ This mod has many gamerules for toggling different mob groups spawning. Vanilla 
 - `blazeSpawners`: Blaze (nether fortress) spawners working.
 - `spiderSpawners`: Spider (dungeon) spawners working.
 - `magmaCubeSpawners`: Magma cube (bastion) spawners working.
+- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinEntityType.java).
 - `spawnEggs`: Spawn eggs working.
-- `animalBreeding`: Animals (and also hoglins) being able to be bred.
+- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinAnimalMateGoal.java)
+- `animalBreeding`: Animals (and also hoglins and villagers) being able to be bred.
 
 ## Despawning GameRules
 
@@ -78,7 +83,9 @@ This mod has many gamerules for toggling different mob groups despawning, and ho
 
 <br>
 
+- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinSpawnHelper.java).
 - `minSpawnDistance`: How far away mobs start to spawn (default `24`).
+- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinMobEntity.java).
 - `monstersDespawn`: Whether or not monsters (hostile mobs) despawn (default `true`).
 - `creaturesDespawn`: Whether or not creatures (animals) despawn (default `false`).
 - `ambientDespawn`: Whether or not ambient mobs (bats) despawn (default `true`).
@@ -100,7 +107,9 @@ This mod has many gamerules for toggling different mob groups despawning, and ho
 - `glowsquidMinDespawn`: How far away glowsquids start to despawn, if they can (default `32`).
 - `waterCreatureMinDespawn`: How far away water creatures start to despawn, if they can (default `32`).
 - `waterAmbientMinDespawn`: How far away ambient water mobs start to despawn, if they can (default `32`).
+- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinItemEntity.java)
 - `itemDespawnTime`: How long it takes for items to despawn, in seconds (default `300`).
+- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinEnderPearlEntity.java).
 - `enderPearlsDespawnOnDeath`: Whether or not ender pearls despawn when a player dies (default `true`).
 
 ## Mob Spawning Limit GameRules
