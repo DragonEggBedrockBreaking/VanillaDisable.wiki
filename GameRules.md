@@ -122,77 +122,77 @@ This mod has gamerules for toggling each vanilla command, except for `/gamerule`
 <br>
 
 - `commandsEnabled`: Toggle whether commands are enabled
-- `advancementCommand`: Toggle whether the /advancement command works
-- `attributeCommand`: Toggle whether the /attribute command works
-- `bossBarCommand`: Toggle whether the /bossbar command works
-- `chaseCommand`: Toggle whether the /chase command works
-- `clearCommand`: Toggle whether the /clear command works
-- `cloneCommand`: Toggle whether the /clone command works
-- `datapackCommand`: Toggle whether the /datapack command works
-- `dataCommand`: Toggle whether the /data command works
-- `difficultyCommand`: Toggle whether the /difficulty command works
-- `effectCommand`: Toggle whether the /effect command works
-- `enchantCommand`: Toggle whether the /enchant command works
-- `executeCommand`: Toggle whether the /execute command works
-- `experienceCommand`: Toggle whether the /experience command works
-- `fillCommand`: Toggle whether the /fill command works
-- `forceLoadCommand`: Toggle whether the /forceload command works
-- `functionCommand`: Toggle whether the /function command works
-- `gameModeCommand`: Toggle whether the /gamemode command works
-- `giveCommand`: Toggle whether the /give command works
-- `helpCommand`: Toggle whether the /help command works
-- `itemCommand`: Toggle whether the /item command works
-- `jfrCommand`: Toggle whether the /jfr command works
-- `kickCommand`: Toggle whether the /kick command works
-- `killCommand`: Toggle whether the /kill command works
-- `listCommand`: Toggle whether the /list command works
-- `locateBiomeCommand`: Toggle whether the /locatebiome command works
-- `locateCommand`: Toggle whether the /locate command works
-- `lootCommand`: Toggle whether the /loot command works
-- `meCommand`: Toggle whether the /me command works
-- `messageCommand`: Toggle whether the /msg command works
-- `particleCommand`: Toggle whether the /particle command works
-- `playSoundCommand`: Toggle whether the /playsound command works
-- `publishCommand`: Toggle whether the /publish command works
-- `raidCommand`: Toggle whether the /raid command works
-- `recipeCommand`: Toggle whether the /recipe command works
-- `reloadCommand`: Toggle whether the /reload command works
-- `resetChunksCommand`: Toggle whether the /resetchunks command works
-- `sayCommand`: Toggle whether the /say command works
-- `scheduleCommand`: Toggle whether the /schedule command works
-- `scoreboardCommand`: Toggle whether the /scoreboard command works
-- `seedCommand`: Toggle whether the /seed command works
-- `setBlockCommand`: Toggle whether the /setblock command works
-- `setWorldSpawnCommand`: Toggle whether the /setworldspawn command works
-- `spawnPointCommand`: Toggle whether the /spawnpoint command works
-- `spectateCommand`: Toggle whether the /spectate command works
-- `spreadPlayersCommand`: Toggle whether the /spreadplayers command works
-- `stopSoundCommand`: Toggle whether the /stopsound command works
-- `summonCommand`: Toggle whether the /summon command works
-- `tagCommand`: Toggle whether the /tag command works
-- `teamCommand`: Toggle whether the /team command works
-- `teamMsgCommand`: Toggle whether the /teams command works
-- `teleportCommand`: Toggle whether the /teleport command works
-- `tellRawCommand`: Toggle whether the /tellraw command works
-- `timeCommand`: Toggle whether the /time command works
-- `titleCommand`: Toggle whether the /title command works
-- `triggerCommand`: Toggle whether the /trigger command works
-- `weatherCommand`: Toggle whether the /weather command works
-- `worldBorderCommand`: Toggle whether the /worldborder command works
+- `advancementCommand`: Toggle whether the `/advancement` command works
+- `attributeCommand`: Toggle whether the `/attribute` command works
+- `bossBarCommand`: Toggle whether the `/bossbar` command works
+- `chaseCommand`: Toggle whether the `/chase` command works
+- `clearCommand`: Toggle whether the `/clear` command works
+- `cloneCommand`: Toggle whether the `/clone` command works
+- `datapackCommand`: Toggle whether the `/datapack` command works
+- `dataCommand`: Toggle whether the `/data` command works
+- `difficultyCommand`: Toggle whether the `/difficulty` command works
+- `effectCommand`: Toggle whether the `/effect` command works
+- `enchantCommand`: Toggle whether the `/enchant` command works
+- `executeCommand`: Toggle whether the `/execute` command works
+- `experienceCommand`: Toggle whether the `/experience` command works
+- `fillCommand`: Toggle whether the `/fill` command works
+- `forceLoadCommand`: Toggle whether the `/forceload` command works
+- `functionCommand`: Toggle whether the `/function` command works
+- `gameModeCommand`: Toggle whether the `/gamemode` command works
+- `giveCommand`: Toggle whether the `/give` command works
+- `helpCommand`: Toggle whether the `/help` command works
+- `itemCommand`: Toggle whether the `/item` command works
+- `jfrCommand`: Toggle whether the `/jfr` command works
+- `kickCommand`: Toggle whether the `/kick` command works
+- `killCommand`: Toggle whether the `/kill` command works
+- `listCommand`: Toggle whether the `/list` command works
+- `locateBiomeCommand`: Toggle whether the `/locatebiome` command works
+- `locateCommand`: Toggle whether the `/locate` command works
+- `lootCommand`: Toggle whether the `/loot` command works
+- `meCommand`: Toggle whether the `/me` command works
+- `messageCommand`: Toggle whether the `/msg` command works
+- `particleCommand`: Toggle whether the `/particle` command works
+- `playSoundCommand`: Toggle whether the `/playsound` command works
+- `publishCommand`: Toggle whether the `/publish` command works
+- `raidCommand`: Toggle whether the `/raid` command works
+- `recipeCommand`: Toggle whether the `/recipe` command works
+- `reloadCommand`: Toggle whether the `/reload` command works
+- `resetChunksCommand`: Toggle whether the `/resetchunks` command works
+- `sayCommand`: Toggle whether the `/say` command works
+- `scheduleCommand`: Toggle whether the `/schedule` command works
+- `scoreboardCommand`: Toggle whether the `/scoreboard` command works
+- `seedCommand`: Toggle whether the `/seed` command works
+- `setBlockCommand`: Toggle whether the `/setblock` command works
+- `setWorldSpawnCommand`: Toggle whether the `/setworldspawn` command works
+- `spawnPointCommand`: Toggle whether the `/spawnpoint` command works
+- `spectateCommand`: Toggle whether the `/spectate` command works
+- `spreadPlayersCommand`: Toggle whether the `/spreadplayers` command works
+- `stopSoundCommand`: Toggle whether the `/stopsound` command works
+- `summonCommand`: Toggle whether the `/summon` command works
+- `tagCommand`: Toggle whether the `/tag` command works
+- `teamCommand`: Toggle whether the `/team` command works
+- `teamMsgCommand`: Toggle whether the `/teams` command works
+- `teleportCommand`: Toggle whether the `/teleport` command works
+- `tellRawCommand`: Toggle whether the `/tellraw` command works
+- `timeCommand`: Toggle whether the `/time` command works
+- `titleCommand`: Toggle whether the `/title` command works
+- `triggerCommand`: Toggle whether the `/trigger` command works
+- `weatherCommand`: Toggle whether the `/weather` command works
+- `worldBorderCommand`: Toggle whether the `/worldborder` command works
 
 <br> **The following commands only work on dedicated servers:** <br>
 
-- `banDedicatedCommand`: Toggle whether the /ban command works on dedicated servers
-- `banIpDedicatedCommand`: Toggle whether the /ban-ip command works on dedicated servers
-- `banListDedicatedCommand`: Toggle whether the /banlist command works on dedicated servers
-- `deOpDedicatedCommand`: Toggle whether the /deop command works on dedicated servers
-- `opDedicatedCommand`: Toggle whether the /op command works on dedicated servers
-- `pardonDedicatedCommand`: Togglethe /pardon command works on dedicated servers
-- `pardonIpDedicatedCommand`: Toggle whether the /pardon-ip command works on dedicated servers
-- `perfDedicatedCommand`: Toggle whether the /perf command works on dedicated servers
-- `saveAllDedicatedCommand`: Toggle whether the /save-all command works on dedicated servers
-- `saveOffDedicatedCommand`: Toggle whether the /save-off command works on dedicated servers
-- `saveOnDedicatedCommand`: Toggle whether the /save-on command works on dedicated servers
-- `setIdleTimeoutDedicatedCommand`: Toggle whether the /setidletimeout command works on dedicated servers
-- `stopDedicatedCommand`: Toggle whether the /stop command works on dedicated servers
-- `whitelistDedicatedCommand`: Toggle whether the /whitelist command works on dedicated servers
+- `banDedicatedCommand`: Toggle whether the `/ban` command works on dedicated servers
+- `banIpDedicatedCommand`: Toggle whether the `/ban-ip` command works on dedicated servers
+- `banListDedicatedCommand`: Toggle whether the `/banlist` command works on dedicated servers
+- `deOpDedicatedCommand`: Toggle whether the `/deop` command works on dedicated servers
+- `opDedicatedCommand`: Toggle whether the `/op` command works on dedicated servers
+- `pardonDedicatedCommand`: Togglethe `/pardon` command works on dedicated servers
+- `pardonIpDedicatedCommand`: Toggle whether the `/pardon-ip` command works on dedicated servers
+- `perfDedicatedCommand`: Toggle whether the `/perf` command works on dedicated servers
+- `saveAllDedicatedCommand`: Toggle whether the `/save-all` command works on dedicated servers
+- `saveOffDedicatedCommand`: Toggle whether the `/save-off` command works on dedicated servers
+- `saveOnDedicatedCommand`: Toggle whether the `/save-on` command works on dedicated servers
+- `setIdleTimeoutDedicatedCommand`: Toggle whether the `/setidletimeout` command works on dedicated servers
+- `stopDedicatedCommand`: Toggle whether the `/stop` command works on dedicated servers
+- `whitelistDedicatedCommand`: Toggle whether the `/whitelist` command works on dedicated servers
