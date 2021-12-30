@@ -13,3 +13,7 @@ Yes, I can use fabric for 1.14+, and legacy fabric for older versions. But, it t
 ## Why not Quilt
 
 Quilt is still not released, and not supported by Brachura. Once it is released and works with Brachyura, I will switch to it, since it provides many benefits itself, has a better community, and Quilt Mappings are significantly better than Mojmap, Yarn, and MCP.
+
+## Why not a Carpet extension
+
+I am aware that Carpet mod exists. I strongly support and enjoy its `/carpet` command system, and use both it and many other Carpet extensions when I play. It would also make this mod easier to develop, since I don't have to keep figuring out how to get an instance of `World` in some random interface. But, carpet extensions rely on Carpet. This either means using JiJ, which would significantly increase jar size a dependency, most of which the mod doesn't even use, or asking the players to download it, causing inconveniences for those who may've missed the instruction to do so. In both cases, this mod depends on another mod - not a library. It has its own features, which one may not want or use. It is, in my opinion, unnecessary fluff, for a mod that already has an extremely large number of gamerules. Furthermore, there are some mods that are incompatible with Carpet, or sometimes become incompatible and fix it. This is extra compatibility that I have to support and deal with, which I do not wish to do.
