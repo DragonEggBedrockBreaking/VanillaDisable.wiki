@@ -45,9 +45,10 @@ This mod has many gamerules for toggling different types of damage. These gameru
 - `shulkerBulletKnockback`: Knockback and the levitation effect from shulker bullets.
 - `mobAttackKnockback`: Knockback from mobs attacking you with melee hits, e.g. zombies.
 - `playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
+- The two files of code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinMobEntity.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinPlayerEntity.java).
 - `knockbackEnchantment`: Any extra knockback from the knockback enchantment.
-The two files of code can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinMobEntity.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinPlayerEntity.java).
-- `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled). [Source code](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerPlayNetworkHandler.java).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerPlayNetworkHandler.java).
+- `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled).
 
 ## Spawning GameRules
 
@@ -117,6 +118,9 @@ This mod has many gamerules for toggling different mob groups despawning, and ho
 
 This mod has many gamerules for changing how many mobs maximum can spawn (this is called a mob cap).
 
+<br>
+
+- The two files of source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/IMixinSpawnHelper%24Info.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/MixinSpawnHelper.java).
 - `monsterMobCap`: How many monsters can spawn in total, if they can at all (default `70`).
 - `creatureMobCap`: How many creatures can spawn in total, if they can at all (default `10`).
 - `ambientMobCap`: How many ambient mobs can spawn in total, if they can at all (default `15`).
@@ -124,6 +128,7 @@ This mod has many gamerules for changing how many mobs maximum can spawn (this i
 - `glowsquidMobCap`: How many glowsquids can spawn in total, if they can at all (default `6`).
 - `waterCreatureMobCap`: How many water creatures can spawn in total, if they can at all (default `5`).
 - `waterAmbientMobCap`: How many ambient water mobs can spawn in total, if they can at all (default `20`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/MixinHostileEntity.java).
 - `monsterMaxLightLevel`: The maximum light level at which monsters can spawn, if they can at all (default `0`).
 
 ## Command GameRules
@@ -132,6 +137,7 @@ This mod has gamerules for toggling each vanilla command, except for `/gamerule`
 
 <br>
 
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/commands/MixinCommandManager.java).
 - `commandsEnabled`: Toggle whether commands are enabled
 - `advancementCommand`: Toggle whether the `/advancement` command works
 - `attributeCommand`: Toggle whether the `/attribute` command works
@@ -212,14 +218,20 @@ This mod has gamerules for toggling each vanilla command, except for `/gamerule`
 
 This mod has many gamerules for changing different properties of vanilla fluids.
 
+<br>
+
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinFlowableFluid.java).
 - `infiniteWater`: Whether or not water can be made into an infinite source (default `true`).
 - `infiniteLava`: Whether or not lava can be made into an infinite source (default `false`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinWaterFluid.java).
 - `waterReachesFar`: Whether or not water can reach up to 8 blocks, or only up to 4 (default `true`).
+- `waterFlowSpeed`: The speed at which water can flow (default `5`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinLavaFluid.java).
 - `lavaReachesFar`: Whether or not lava can reach up to 8 blocks in the overworld/end, or only up to 4 (default `false`).
 - `lavaReachesFarInNether`: Whether or not lava can reach up to 8 blocks in the nether, or only up to 4 (default `true`).
-- `waterFlowSpeed`: The speed at which water can flow (default `5`).
 - `lavaFlowSpeed`: The speed at which lava can flow in the overworld/end (default `30`).
 - `lavaFlowSpeedNether`: The speed at which lava can flow in the nether (default `10`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinBucketItem.java).
 - `waterPlaceableInNether`: Whether or not water can be placed in the nether (default `false`).
 
 **NOTE: PLACING WATER IN THE NETHER CAN BE *EXTREMELY* BUGGY.**
@@ -228,14 +240,25 @@ This mod has many gamerules for changing different properties of vanilla fluids.
 
 This mod adds gamerules for changing other properties of mobs, that don't fit into to the aforementioned categories.
 
+<br>
+
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinZombieVillagerEntity.java).
 - `curableZillagers`: Toggle whether zombie villagers can be cured (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinZombieEntity.java).
 - `villagersConvertToZillagers`: Toggle whether villagers *can* be converted into zombie villagers (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinVillagerEntity.java).
 - `villagersConvertToWitches`: Toggle whether villagers convert to witches when struck by lightning (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinAbstractPiglinEntity.java).
 - `piglinsConvertToZiglins`: Toggle whether piglins convert to zombified piglins when put in the overworld (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinHoglinEntity.java).
 - `hoglinsConvertToZoglins`: Toggle whether hoglins convert to zoglins when put in the overworld (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinHuskEntity.java).
 - `husksConvertToZombies`: Toggle whether husks convert into zombies when submerged in water (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinZombieEntity.java).
 - `zombiesConvertToDrowned`: Toggle whether zombies convert into drowned when submerged in water (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinSkeletonEntity.java).
 - `skeletonsConvertToStrays`: Toggle whether skeletons convert into strays when in powdered snow (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinMerchantEntity.java).
 - `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
 
 **If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
@@ -244,6 +267,9 @@ This mod adds gamerules for changing other properties of mobs, that don't fit in
 
 This mod adds gamerules for toggling all status effects, e.g. from potions or mobs. All effects are enabled by default.
 
+<br>
+
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/effects/MixinLivingEntity.java).
 - `effectsEnabled`: Whether or not effects are enabled.
 - `absorptionEffect`: Whether or not the absorption effect works.
 - `badOmenEffect`: Whether or not the bad omen effect works.
