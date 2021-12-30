@@ -265,3 +265,13 @@ This mod adds gamerules for toggling all status effects, e.g. from potions or mo
 - `waterBreathingEffect`: Whether or not the water breathing effect works.
 - `weaknessEffect`: Whether or not the weakness effect works.
 - `witherEffect`: Whether or not the wither effect works.
+
+## Misc GameRules
+
+A few gamerules that this mod adds do not fit into other categories, so they are in this one.
+
+- `netherPortalsEnabled`: Whether or not nether portals are enabled (default `true`).
+- `endPortalsEnabled`: Whether or not end portals are enabled (default `true`).
+- `endGatewaysEnabled`: Whether or not end gateways are enabled (default `true`).
+- `netherPortalCooldown`: The cooldown before an entity can go back through a nether portal (default `300`).
+- `cropTrampling`: Whether or not crops can be broken and farmland can be un-hoed by jumping on it (default `true`).
