@@ -99,3 +99,5 @@ This mod has many gamerules for toggling different mob groups despawning, and ho
 - `glowsquidMinDespawn`: How far away glowsquids start to despawn, if they can (default `32`).
 - `waterCreatureMinDespawn`: How far away water creatures start to despawn, if they can (default `32`).
 - `waterAmbientMinDespawn`: How far away ambient water mobs start to despawn, if they can (default `32`).
+- `itemDespawnTime`: How long it takes for items to despawn, in seconds (default `300`).
+- `enderPearlsDespawnOnDeath`: Whether or not ender pearls despawn when a player dies (default `true`).
