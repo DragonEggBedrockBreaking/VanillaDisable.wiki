@@ -179,9 +179,13 @@ This mod has gamerules for toggling each vanilla command, except for `/gamerule`
 - `triggerCommand`: Toggle whether the /trigger command works
 - `weatherCommand`: Toggle whether the /weather command works
 - `worldBorderCommand`: Toggle whether the /worldborder command works
+
 <br>
+
 **The following commands only work on dedicated servers:**
+
 <br>
+
 - `banDedicatedCommand`: Toggle whether the /ban command works on dedicated servers
 - `banIpDedicatedCommand`: Toggle whether the /ban-ip command works on dedicated servers
 - `banListDedicatedCommand`: Toggle whether the /banlist command works on dedicated servers
