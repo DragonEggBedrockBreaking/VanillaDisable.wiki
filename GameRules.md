@@ -212,3 +212,19 @@ This mod has many gamerules for changing different properties of vanilla fluids.
 - `waterPlaceableInNether`: Whether or not water can be placed in the nether (default `false`).
 
 **NOTE: PLACING WATER IN THE NETHER CAN BE *EXTREMELY* BUGGY.**
+
+## Mob GameRules
+
+This mod gamerules for changing other properties of mobs, that don't fit into to the aforementioned categories.
+
+- `curableZillagers`: Toggle whether zombie villagers can be cured (default `true`).
+- `villagersConvertToZillagers`: Toggle whether villagers *can* be converted into zombie villagers (in normal/hard difficulties) (default `true`).
+- `villagersConvertToWitches`: Toggle whether villagers convert to witches when struck by lightning (default `true`).
+- `piglinsConvertToZiglins`: Toggle whether piglins convert to zombified piglins when put in the overworld (default `true`).
+- `hoglinsConvertToZoglins`: Toggle whether hoglins convert to zoglins when put in the overworld (default `true`).
+- `husksConvertToZombies`: Toggle whether husks convert into zombies when submerged in water (default `true`).
+- `zombiesConvertToDrowned`: Toggle whether zombies convert into drowned when submerged in water (default `true`).
+- `skeletonsConvertToStrays`: Toggle whether skeletons convert into strays when in powdered snow (default `true`).
+- `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
+
+[If true, after trades lock up, close and reopen the villager gui to make them unlock again].
