@@ -218,7 +218,7 @@ This mod has many gamerules for changing different properties of vanilla fluids.
 This mod gamerules for changing other properties of mobs, that don't fit into to the aforementioned categories.
 
 - `curableZillagers`: Toggle whether zombie villagers can be cured (default `true`).
-- `villagersConvertToZillagers`: Toggle whether villagers *can* be converted into zombie villagers (in normal/hard difficulties) (default `true`).
+- `villagersConvertToZillagers`: Toggle whether villagers *can* be converted into zombie villagers (default `true`).
 - `villagersConvertToWitches`: Toggle whether villagers convert to witches when struck by lightning (default `true`).
 - `piglinsConvertToZiglins`: Toggle whether piglins convert to zombified piglins when put in the overworld (default `true`).
 - `hoglinsConvertToZoglins`: Toggle whether hoglins convert to zoglins when put in the overworld (default `true`).
