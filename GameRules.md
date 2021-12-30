@@ -54,6 +54,7 @@ The two files of code can be found [here](https://github.com/DragonEggBedrockBre
 This mod has many gamerules for toggling different mob groups spawning. Vanilla has `doMobSpawning` for toggling all mobs spawning, and `doInsomnia` for phantoms. The rest are from this mod. All of these are `true` by default.
 
 <br>
+
 - The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinSpawnHelper.java).
 - `monsterSpawning`: Spawn monsters (hostile mobs).
 - `creatureSpawning`: Spawn creatures (animals).
