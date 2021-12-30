@@ -227,4 +227,4 @@ This mod gamerules for changing other properties of mobs, that don't fit into to
 - `skeletonsConvertToStrays`: Toggle whether skeletons convert into strays when in powdered snow (default `true`).
 - `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
 
-[If true, after trades lock up, close and reopen the villager gui to make them unlock again].
+**If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
