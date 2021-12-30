@@ -196,3 +196,19 @@ This mod has gamerules for toggling each vanilla command, except for `/gamerule`
 - `setIdleTimeoutDedicatedCommand`: Toggle whether the `/setidletimeout` command works on dedicated servers
 - `stopDedicatedCommand`: Toggle whether the `/stop` command works on dedicated servers
 - `whitelistDedicatedCommand`: Toggle whether the `/whitelist` command works on dedicated servers
+
+## Fluid GameRules
+
+This mod has many gamerules for changing different properties of vanilla fluids.
+
+- `infiniteWater`: Whether or not water can be made into an infinite source (default `true`).
+- `infiniteLava`: Whether or not lava can be made into an infinite source (default `false`).
+- `waterReachesFar`: Whether or not water can reach up to 8 blocks, or only up to 4 (default `true`).
+- `lavaReachesFar`: Whether or not lava can reach up to 8 blocks in the overworld/end, or only up to 4 (default `false`).
+- `lavaReachesFarInNether`: Whether or not lava can reach up to 8 blocks in the nether, or only up to 4 (default `true`).
+- `waterFlowSpeed`: The speed at which water can flow (default `5`).
+- `lavaFlowSpeed`: The speed at which lava can flow in the overworld/end (default `30`).
+- `lavaFlowSpeedNether`: The speed at which lava can flow in the nether (default `10`).
+- `waterPlaceableInNether`: Whether or not water can be placed in the nether (default `false`).
+
+**NOTE: PLACING WATER IN THE NETHER CAN BE *EXTREMELY* BUGGY.**
