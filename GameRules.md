@@ -307,8 +307,13 @@ This mod adds gamerules for toggling all status effects, e.g. from potions or mo
 
 A few gamerules that this mod adds do not fit into other categories, so they are in this one.
 
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinNetherPortalBlock.java).
 - `netherPortalsEnabled`: Whether or not nether portals are enabled (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEndPortalBlock.java).
 - `endPortalsEnabled`: Whether or not end portals are enabled (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEndGatewayBlockEntity.java).
 - `endGatewaysEnabled`: Whether or not end gateways are enabled (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEntity.java).
 - `netherPortalCooldown`: The cooldown before an entity can go back through a nether portal (default `300`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinFarmlandBlock.java).
 - `cropTrampling`: Whether or not crops can be broken and farmland can be un-hoed by jumping on it (default `true`).
