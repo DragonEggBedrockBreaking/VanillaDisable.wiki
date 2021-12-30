@@ -4,7 +4,7 @@ This mod's features are controlled through the usage of Minecraft gamerules. All
 
 ## Damage gamerules
 
-This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players
+This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players.
 
 <br>
 
@@ -45,3 +45,28 @@ This mod has many gamerules for toggling different types of damage. These gameru
 - `playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
 - `knockbackEnchantment`: Any extra knockback from the knockback enchantment.
 - `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled).
+
+## Spawning GameRules
+
+This mod has many gamerules for toggling different mob groups spawning. Vanilla has `doMobSpawning` for toggling all mobs spawning, and `doInsomnia` for phantoms. The rest are from this mod.
+
+<br>
+
+- `monsterSpawning`: Spawn monsters (hostile mobs).
+- `creatureSpawning`: Spawn creatures (animals).
+- `ambientSpawning`: Spawn ambient mobs (bats).
+- `axolotlSpawning`: Spawn axolotls.
+- `glowsquidSpawning`: Spawn glowsquids.
+- `waterCreatureSpawning`: Spawn water creatures (dolphins and squids).
+- `waterAmbientSpawning`: Spawn ambient water mobs (fish).
+- `spawnersEnabled`: Mob spawners being enabled.
+- `pigSpawners`: Pig (default) spawners working.
+- `caveSpiderSpawners`: Cave spider (mineshaft) spawners working.
+- `silverfishSpawners`: Silverfish (stronghold) spawners working.
+- `zombieSpawners`: Zombie (dungeon) spawners working.
+- `skeletonSpawners`: Skeleton (dungeon) spawners working.
+- `blazeSpawners`: Blaze (nether fortress) spawners working.
+- `spiderSpawners`: Spider (dungeon) spawners working.
+- `magmaCubeSpawners`: Magma cube (bastion) spawners working.
+- `spawnEggs`: Spawn eggs working.
+- `animalBreeding`: Animals (and also hoglins) being able to be bred.
