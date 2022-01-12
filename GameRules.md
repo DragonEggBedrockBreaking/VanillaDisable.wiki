@@ -87,7 +87,7 @@ This mod has many gamerules for toggling different mob groups despawning, and ho
 
 - The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinSpawnHelper.java).
 - `minSpawnDistance`: How far away mobs start to spawn (default `24`).
-- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinMobEntity.java).
+- The two files of source code for the following rules are [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinMobEntity.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinSpawnGroup.java).
 - `monstersDespawn`: Whether or not monsters (hostile mobs) despawn (default `true`).
 - `creaturesDespawn`: Whether or not creatures (animals) despawn (default `false`).
 - `ambientDespawn`: Whether or not ambient mobs (bats) despawn (default `true`).
@@ -120,7 +120,7 @@ This mod has many gamerules for changing how many mobs maximum can spawn (this i
 
 <br>
 
-- The two files of source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/IMixinSpawnHelper%24Info.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/MixinSpawnHelper.java).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/MixinSpawnGroup.java).
 - `monsterMobCap`: How many monsters can spawn in total, if they can at all (default `70`).
 - `creatureMobCap`: How many creatures can spawn in total, if they can at all (default `10`).
 - `ambientMobCap`: How many ambient mobs can spawn in total, if they can at all (default `15`).
@@ -220,17 +220,16 @@ This mod has many gamerules for changing different properties of vanilla fluids.
 
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinFlowableFluid.java).
-- `infiniteWater`: Whether or not water can be made into an infinite source (default `true`).
-- `infiniteLava`: Whether or not lava can be made into an infinite source (default `false`).
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinWaterFluid.java).
 - `waterReachesFar`: Whether or not water can reach up to 8 blocks, or only up to 4 (default `true`).
 - `waterFlowSpeed`: The speed at which water can flow (default `5`).
+- `infiniteWater`: Whether or not water can be made into an infinite source (default `true`).
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinLavaFluid.java).
 - `lavaReachesFar`: Whether or not lava can reach up to 8 blocks in the overworld/end, or only up to 4 (default `false`).
 - `lavaReachesFarInNether`: Whether or not lava can reach up to 8 blocks in the nether, or only up to 4 (default `true`).
 - `lavaFlowSpeed`: The speed at which lava can flow in the overworld/end (default `30`).
 - `lavaFlowSpeedNether`: The speed at which lava can flow in the nether (default `10`).
+- `infiniteLava`: Whether or not lava can be made into an infinite source (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinBucketItem.java).
 - `waterPlaceableInNether`: Whether or not water can be placed in the nether (default `false`).
 
