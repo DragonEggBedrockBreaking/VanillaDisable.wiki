@@ -45,7 +45,7 @@ This mod has many gamerules for toggling different types of damage. These gameru
 - `shulkerBulletKnockback`: Knockback and the levitation effect from shulker bullets.
 - `mobAttackKnockback`: Knockback from mobs attacking you with melee hits, e.g. zombies.
 - `playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
-- The two files of code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinMobEntity.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinPlayerEntity.java).
+- The code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinEnchantmentHelper.java).
 - `knockbackEnchantment`: Any extra knockback from the knockback enchantment.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerPlayNetworkHandler.java).
 - `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled).
@@ -232,8 +232,6 @@ This mod has many gamerules for changing different properties of vanilla fluids.
 - `infiniteLava`: Whether or not lava can be made into an infinite source (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinBucketItem.java).
 - `waterPlaceableInNether`: Whether or not water can be placed in the nether (default `false`).
-
-**NOTE: PLACING WATER IN THE NETHER CAN BE *EXTREMELY* BUGGY.**
 
 ## Mob GameRules
 
