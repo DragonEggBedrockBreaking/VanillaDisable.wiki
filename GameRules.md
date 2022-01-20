@@ -300,7 +300,7 @@ This mod adds gamerules for toggling all status effects, e.g. from potions or mo
 
 ## Enchantment GameRules
 
-This mod adds gamerules for toggling all enchantments
+This mod adds gamerules for toggling all enchantments.
 
 <br>
 
@@ -343,6 +343,31 @@ This mod adds gamerules for toggling all enchantments
 - `unbreakingEnchantment`: Whether or not the unbreaking enchantment is enabled.
 - `bindingCurse`: Whether or not the binding curse is enabled.
 - `vanishingCurse`: Whether or not the vanishing curse is enabled.
+
+## WorldGen GameRules
+
+This mod adds gamerules for toggling all structures.
+
+<br>
+
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinStructuresConfig.java).
+- `bastionRemnantGeneration`: Whether or not to allow bastion remnants to generate.
+- `buriedTreasureGeneration`: Whether or not to allow buried treasure to generate.
+- `desertPyramidGeneration`: Whether or not to allow desert pyramids to generate.
+- `endCityGeneration`: Whether or not to allow end cities to generate.
+- `endSpikeGeneration`: Whether or not to allow obsidian end spikes to generate.
+- `fortressGeneration`: Whether or not to allow fortresses to generate.
+- `iglooGeneration`: Whether or not to allow igloos to generate.
+- `junglePyramidGeneration`: Whether or not to allow jungle pyramids to generate.
+- `mansionGeneration`: Whether or not to allow woodland mansions to generate.
+- `mineshaftGeneration`: Whether or not to allow mineshafts to generate.
+- `monumentGeneration`: Whether or not to allow ocean monuments to generate.
+- `netherFossilGeneration`: Whether or not to allow nether fossils to generate.
+- `oceanRuinGeneration`: Whether or not to allow ocean ruins to generate.
+- `pillagerOutpostGeneration`: Whether or not to allow pillager outposts to generate.
+- `ruinedPortalGeneration`: Whether or not to allow ruined portals to generate.
+- `shipwreckGeneration`: Whether or not to allow shipwrecks to generate.
+- `strongholdGeneration`: Whether or not to allow strongholds to generate.
 
 ## Misc GameRules
 
