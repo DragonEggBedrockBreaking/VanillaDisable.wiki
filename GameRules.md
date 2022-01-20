@@ -230,6 +230,8 @@ This mod has many gamerules for changing different properties of vanilla fluids.
 - `infiniteLava`: Whether or not lava can be made into an infinite source (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinBucketItem.java).
 - `waterPlaceableInNether`: Whether or not water can be placed in the nether (default `false`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinEntity.java).
+- `bubbleColumnsEnabled`: Whether or not bubble columns are enabled (default `true`).
 
 ## Mob GameRules
 
@@ -300,7 +302,7 @@ This mod adds gamerules for toggling all status effects, e.g. from potions or mo
 
 ## Enchantment GameRules
 
-This mod adds gamerules for toggling all enchantments.
+This mod adds gamerules for toggling all enchantments. All enchantments are enabled by default.
 
 <br>
 
@@ -347,7 +349,7 @@ This mod adds gamerules for toggling all enchantments.
 
 ## WorldGen GameRules
 
-This mod adds gamerules for toggling all structures and generation features.
+This mod adds gamerules for toggling all structures and generation features. All structures and features are enabled by default.
 
 <br>
 
