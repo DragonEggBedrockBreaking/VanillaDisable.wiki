@@ -304,7 +304,8 @@ This mod adds gamerules for toggling all enchantments.
 
 <br>
 
-- The source code for the following gamerules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/enchantments/MixinEnchantmentHelper.java)
+- The source code for the following gamerules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/enchantments/MixinEnchantmentHelper.java).
+- `enchantmentsEnabled`: Whether or not enchantments are enabled.
 - `aquaAffinityEnchantment`: Whether or not the aqua affinity enchantment is enabled.
 - `baneOfArthropodsEnchantment`: Whether or not the bane of arthropods enchantment is enabled.
 - `blastProtectionEnchantment`: Whether or not the blast protection enchantment is enabled.
