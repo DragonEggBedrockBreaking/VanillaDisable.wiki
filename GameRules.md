@@ -46,8 +46,6 @@ This mod has many gamerules for toggling different types of damage. These gameru
 - `mobAttackKnockback`: Knockback from mobs attacking you with melee hits, e.g. zombies.
 - `playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
 - The code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinEnchantmentHelper.java).
-- `knockbackEnchantment`: Any extra knockback from the knockback enchantment.
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerPlayNetworkHandler.java).
 - `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled).
 
 ## Spawning GameRules
@@ -300,9 +298,57 @@ This mod adds gamerules for toggling all status effects, e.g. from potions or mo
 - `weaknessEffect`: Whether or not the weakness effect works.
 - `witherEffect`: Whether or not the wither effect works.
 
+## Enchantment GameRules
+
+This mod adds gamerules for toggling all enchantments
+
+<br>
+
+- The source code for the following gamerules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/enchantments/MixinEnchantmentHelper.java)
+- `aquaAffinityEnchantment`: Whether or not the aqua affinity enchantment is enabled.
+- `baneOfArthropodsEnchantment`: Whether or not the bane of arthropods enchantment is enabled.
+- `blastProtectionEnchantment`: Whether or not the blast protection enchantment is enabled.
+- `channelingEnchantment`: Whether or not the channeling enchantment is enabled.
+- `depthStriderEnchantment`: Whether or not the depth strider enchantment is enabled.
+- `efficiencyEnchantment`: Whether or not the efficiency enchantment is enabled.
+- `featherFallingEnchantment`: Whether or not the feather falling enchantment is enabled.
+- `fireAspectEnchantment`: Whether or not the fire aspect enchantment is enabled.
+- `fireProtectionEnchantment`: Whether or not the fire protection enchantment is enabled.
+- `flameEnchantment`: Whether or not the flame enchantment is enabled.
+- `fortuneEnchantment`: Whether or not the fortune enchantment is enabled.
+- `frostWalkerEnchantment`: Whether or not the frost walker enchantment is enabled.
+- `impalingEnchantment`: Whether or not the impaling enchantment is enabled.
+- `infinityEnchantment`: Whether or not the infinity enchantment is enabled.
+- `knockbackEnchantment`: Whether or not the knockback enchantment is enabled.
+- `lootingEnchantment`: Whether or not the looting enchantment is enabled.
+- `loyaltyEnchantment`: Whether or not the loyalty enchantment is enabled.
+- `luckOfTheSeaEnchantment`: Whether or not the luck of the sea enchantment is enabled.
+- `lureEnchantment`: Whether or not the lure enchantment is enabled.
+- `mendingEnchantment`: Whether or not the mending enchantment is enabled.
+- `multishotEnchantment`: Whether or not the multishot enchantment is enabled.
+- `piercingEnchantment`: Whether or not the piercing enchantment is enabled.
+- `powerEnchantment`: Whether or not the power enchantment is enabled.
+- `projectileProtectionEnchantment`: Whether or not the projectile protection enchantment is enabled.
+- `protectionEnchantment`: Whether or not the protection enchantment is enabled.
+- `punchEnchantment`: Whether or not the punch enchantment is enabled.
+- `quickChargeEnchantment`: Whether or not the quick charge enchantment is enabled.
+- `respirationEnchantment`: Whether or not the respiration enchantment is enabled.
+- `riptideEnchantment`: Whether or not the riptide enchantment is enabled.
+- `sharpnessEnchantment`: Whether or not the sharpness enchantment is enabled.
+- `silkTouchEnchantment`: Whether or not the silk touch enchantment is enabled.
+- `smiteEnchantment`: Whether or not the smite enchantment is enabled.
+- `soulSpeedEnchantment`: Whether or not the soul speed enchantment is enabled.
+- `sweepingEnchantment`: Whether or not the sweeping enchantment is enabled.
+- `thornsEnchantment`: Whether or not the thorns enchantment is enabled.
+- `unbreakingEnchantment`: Whether or not the unbreaking enchantment is enabled.
+- `bindingCurse`: Whether or not the binding curse is enabled.
+- `vanishingCurse`: Whether or not the vanishing curse is enabled.
+
 ## Misc GameRules
 
 A few gamerules that this mod adds do not fit into other categories, so they are in this one.
+
+<br>
 
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinNetherPortalBlock.java).
 - `netherPortalsEnabled`: Whether or not nether portals are enabled (default `true`).
