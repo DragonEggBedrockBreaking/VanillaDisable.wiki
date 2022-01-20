@@ -258,8 +258,10 @@ This mod adds gamerules for changing other properties of mobs, that don't fit in
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinMerchantEntity.java).
 - `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
 - `villagerTradingEnabled`: Toggle whether players can trade with villagers (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPiglinBrain.java).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPiglinBrain.java).
 - `piglinBarteringEnabled`: Toggle whether players can barter with piglins (default `true`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinWitherEntity.java).
+- `witherSpawns`: Toggle whether withers can spawn (default `true`).
 
 **If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
 
@@ -411,6 +413,8 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `villageMiscFeatureGeneration`: Whether or not to allow misc village features (like hay) to generate.
 - `vineGeneration`: Whether or not to allow vines to generate.
 - `wellGeneration`: Whether or not to allow desert wells to generate.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinServerWorld.java).
+- `endSpawnPlatformGeneration`: Whether or not to allow the obsidian end spawn platform to generate.
 
 ## Misc GameRules
 
