@@ -255,8 +255,11 @@ This mod adds gamerules for changing other properties of mobs, that don't fit in
 - `zombiesConvertToDrowned`: Toggle whether zombies convert into drowned when submerged in water (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinSkeletonEntity.java).
 - `skeletonsConvertToStrays`: Toggle whether skeletons convert into strays when in powdered snow (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinMerchantEntity.java).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinMerchantEntity.java).
 - `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
+- `villagerTradingEnabled`: Toggle whether players can trade with villagers (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPiglinBrain.java).
+- `piglinBarteringEnabled`: Toggle whether players can barter with piglins (default `true`).
 
 **If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
 
