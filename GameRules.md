@@ -257,13 +257,18 @@ This mod adds gamerules for changing other properties of mobs, that don't fit in
 - `skeletonsConvertToStrays`: Toggle whether skeletons convert into strays when in powdered snow (default `true`).
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinMerchantEntity.java).
 - `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
+**If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
 - `villagerTradingEnabled`: Toggle whether players can trade with villagers (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPiglinBrain.java).
 - `piglinBarteringEnabled`: Toggle whether players can barter with piglins (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinWitherEntity.java).
 - `witherSpawns`: Toggle whether withers can spawn (default `true`).
-
-**If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPigEntity.java).
+- `pigsBreedWithWheat`: Toggle whether pigs breed with wheat like other mobs, or carrots/potatoes/beetroot like normal.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinMobEntity.java).
+- `mobsBurnInSunlight`: Toggle whether some hostile mobs burn in sunlight.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinStrafePlayerPhase.java).
+- `dragonFireballs`: Toggle whether the ender dragon can use its fireball breathing attack.
 
 ## Effect GameRules
 
@@ -418,6 +423,8 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `wellGeneration`: Whether or not to allow desert wells to generate.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinServerWorld.java).
 - `endSpawnPlatformGeneration`: Whether or not to allow the obsidian end spawn platform to generate.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinEndSpikeFeature%24Spike.java).
+- `endPillarCageGeneration`: Whether or not to allow iron bar cages to generate on two of the obsidian pillars.
 
 ## Misc GameRules
 
@@ -431,7 +438,10 @@ A few gamerules that this mod adds do not fit into other categories, so they are
 - `endPortalsEnabled`: Whether or not end portals are enabled (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEndGatewayBlockEntity.java).
 - `endGatewaysEnabled`: Whether or not end gateways are enabled (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEntity.java).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEntity.java).
 - `netherPortalCooldown`: The cooldown before an entity can go back through a nether portal (default `300`).
+- `oldBoats`: Whether or not boats drop when they hit a block (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinFarmlandBlock.java).
 - `cropTrampling`: Whether or not crops can be broken and farmland can be un-hoed by jumping on it (default `true`).
+- The two files of source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/hunger).
+- `oldHunger`: Whether or not hunger directly increases hunger or health (default `false`).
