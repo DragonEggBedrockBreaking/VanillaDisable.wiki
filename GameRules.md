@@ -390,6 +390,7 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `desertWellGeneration`: Whether or not to allow desert wells to generate.
 - `dripstoneGeneration`: Whether or not to allow dripstone to generate in caves.
 - `dungeonGeneration`: Whether or not to allow dungeons to generate.
+- `extraStoneTypeGeneration`: Whether or not to allow other stone types (e.g. andesite) to spawn
 - `flowerGeneration`: Whether or not to allow flowers to generate.
 - `forestRockGeneration`: Whether or not to allow forest rocks to generate (I still don't know what they are)...
 - `fossilGeneration`: Whether or not to allow fossils to generate.
@@ -397,9 +398,11 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `grassGeneration`: Whether or not to allow grass to generate.
 - `iceGeneration`: Whether or not to allow icebergs and ice spikes to generate.
 - `lavaLakeGeneration`: Whether or not to allow lava lakes to generate.
+- `magmaGeneration`: Whether or not to allow magma veins to generate.
 - `melonGeneration`: Whether or not to allow melons and pumpkins to generate.
 - `mushroomGeneration`: Whether or not to allow mushrooms to generate.
 - `netherFireGeneration`: Whether or not to allow fire to generate in the nether.
+- `netherOreGeneration`: Whether or not to allow ores to generate in the nether.
 - `netherSpringGeneration`: Whether or not to allow nether springs to generate.
 - `obsidianEndPillarGeneration`: Whether or not to allow obsidian end pillars to generate.
 - `oceanFloorGeneration`: Whether or not to allow ocean floors to generate.
