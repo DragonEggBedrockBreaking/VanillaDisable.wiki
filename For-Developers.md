@@ -1,8 +1,4 @@
-## Mappings
-
-This mod currently uses the Yarn mappings. There is currently work being done to convert to the Mojang Official Mappings. The conversion is complete, I am simply waiting for some bug fixes in the build system to make the mod compile. When tested with alternative (worse) build systems, it works, so the only setback is a few minor bugs.
-
-## Build System
+# Build System
 
 This mod uses the relatively new Brachyura build system, which is faster, less buggy, and more minecraft-oriented. This build system is currently also being used by a very popular mod called Iris. The way to develop with my mod is simple.
 
@@ -55,3 +51,8 @@ Alternatively, for publishing to your computer’s local maven:
 ```
 java -jar brachyura-bootstrap-0.jar publishToMavenLocal
 ```
+
+
+# Mappings
+
+This mod currently uses the Yarn mappings. There is currently work being done to convert to the Mojang Official Mappings. The conversion is complete, I am simply waiting for some bug fixes in the build system to make the mod compile. When tested with alternative (worse) build systems, it works, so the only setback is a few minor bugs.
