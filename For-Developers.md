@@ -33,7 +33,7 @@ For building:
 ```
 java -jar brachyura-bootstrap-0.jar build
 ```
-Artifacts will be in ‘./build/libs/`.
+Artifacts will be in `./build/libs/`.
 
 For running clients/servers:
 
