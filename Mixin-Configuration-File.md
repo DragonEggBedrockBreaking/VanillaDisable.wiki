@@ -18,6 +18,22 @@ For example, if I wanted to disable the knockback mixins, I would do:
 mixin.knockback=false
 ```
 
+Super-options supercede sub-options, so this here:
+```properties
+mixin.worldgen=false
+```
+...is the same as this here:
+```properties
+mixin.worldgen=false
+mixin.worldgen.biomes=false
+```
+And in this here:
+```properties
+mixin.worldgen=false
+mixin.worldgen.biomes=true
+```
+The second line is ignored.
+
 ## How do I use this inside my mod?
 
 To disable my mod's feature(s) inside your own mod, put the following in your `fabric.mod.json`:
