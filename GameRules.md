@@ -269,6 +269,8 @@ This mod adds gamerules for changing other properties of mobs, that don't fit in
 - `mobsBurnInSunlight`: Toggle whether some hostile mobs burn in sunlight.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinStrafePlayerPhase.java).
 - `dragonFireballs`: Toggle whether the ender dragon can use its fireball breathing attack.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPlayer.java)
+- `fireAspectIgnitesCreepers`: Toggle whether the fire aspect enchantment ignites creepers to explode when hit.
 
 ## Effect GameRules
 
