@@ -432,6 +432,21 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `removeNetherBiomes`: Toggling this on uses datapacks to keep only the nether wastes biome in the overworld.
 - `removeEndBiomes`: Toggling this on uses datapacks to keep only the main end island biome in the end, removing chorus plant biomes.
 
+## Player Gamerules
+
+This mod adds gamerules to toggle player actions.
+
+<br>
+
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/player/MixinEntity.java)
+- `playerCanBeOnFire`: Whether or not players can be on fire.
+- `playerCanSprint`: Whether or not players can sprint.
+- `playerCanCrouch`: Whether or not players can crouch. This includes crouching to stop slime block bouncing, and to hide nametags, etc.
+- `playerCanSwim`: Whether or not players can swim.
+- `playerCanJump`: Whether or not players can jump.
+- `playerCanBeInvisible`: Whether or not players can be invisible. This does not include crouching to hide nametag.
+
+
 ## Misc GameRules
 
 A few gamerules that this mod adds do not fit into other categories, so they are in this one.
