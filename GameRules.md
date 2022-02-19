@@ -425,6 +425,10 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `endSpawnPlatformGeneration`: Whether or not to allow the obsidian end spawn platform to generate.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinEndSpikeFeature%24Spike.java).
 - `endPillarCageGeneration`: Whether or not to allow iron bar cages to generate on two of the obsidian pillars.
+- The three files of source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/1.18/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/biomes)
+- `removeOverworldBiomes`: Toggling this on uses datapacks to keep only the plains and ocean biomes in the overworld.
+- `removeNetherBiomes`: Toggling this on uses datapacks to keep only the nether wastes biome in the overworld.
+- `removeEndBiomes`: Toggling this on uses datapacks to keep only the main end island biome in the end, removing chorus plant biomes.
 
 ## Misc GameRules
 
