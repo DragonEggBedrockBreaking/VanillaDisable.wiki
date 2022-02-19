@@ -46,15 +46,18 @@ they just won't do anything. Below are all options in the latest stable release:
 
 - `mixin.commands`: Gamerules for toggling whether certain commands are enabled.
 - `mixin.damage`: Gamerules for toggling whether certain damage types are enabled.
-- `mixin.despawning`: Gamerules for toggling whether certain entities can despawn, and how far away they need to be.
+- `mixin.despawning`: Gamerules for toggling whether certain entities can despawn, and how far away.
 - `mixin.effects`: Gamerules for toggling whether certain effects are enabled.
 - `mixin.enchantments`: Gamerules for toggling whether certain enchantments are enabled.
 - `mixin.fluids`: Gamerules for configuring fluids.
 - `mixin.knockback`: Gamerules for toggling whether certain knockback types are enabled.
-- `mixin.misc`: Gamerules for toggling all gamerules in the `VanillaDisable Misc` category.
-- `mixin.mob`: Gamerules for toggling all other gamerules relating to mobs.
+- `mixin.misc`: Gamerules in the `VanillaDisable Misc` category.
+- `mixin.misc.hunger`: Gamerules for toggling old hunger.
+- `mixin.mob`: All other gamerules relating to mobs.
+- `mixin.player`: Gamerules for toggling player-related actions. 
 - `mixin.spawn_limits`: Gamerules for changing limitations relating to spawning.
 - `mixin.spawning`: Gamerules for toggling whether certain entities can spawn.
-- `mixin.worldgen`: Gamerules for toggling whether certain world generation features or structures are enabled.
+- `mixin.worldgen`: Gamerules for toggling whether certain world generation features are enabled.
+- `mixin.worldgen.biomes`: Gamerules for toggling whether biomes are disabled.
 
 If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/VanillaDisableMixinConfigPlugin.java).
