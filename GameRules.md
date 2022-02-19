@@ -451,3 +451,9 @@ A few gamerules that this mod adds do not fit into other categories, so they are
 - `cropTrampling`: Whether or not crops can be broken and farmland can be un-hoed by jumping on it (default `true`).
 - The two files of source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/hunger).
 - `oldHunger`: Whether or not hunger directly increases hunger or health (default `false`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBeaconBlockEntity.java)
+- `beaconsEnabled`: Whether or not beacons can give you status effects.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinConduitBlockEntity.java)
+- `conduitsEnabled`: Whether or not conduits can give you status effects.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBlock.java)
+- `iceSliding` Whether or not entities can slide on ice.
