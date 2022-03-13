@@ -365,7 +365,7 @@ This mod adds gamerules for toggling all structures and generation features. All
 
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinStructureSettings.java).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinMinecraftServer.java).
 - `bastionRemnantGeneration`: Whether or not to allow bastion remnants to generate.
 - `buriedTreasureGeneration`: Whether or not to allow buried treasure to generate.
 - `desertPyramidGeneration`: Whether or not to allow desert pyramids to generate.
@@ -427,7 +427,7 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `endSpawnPlatformGeneration`: Whether or not to allow the obsidian end spawn platform to generate.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinSpikeFeature%24EndSpike.java).
 - `endPillarCageGeneration`: Whether or not to allow iron bar cages to generate on two of the obsidian pillars.
-- The three files of source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/biomes)
+- The of source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinMinecraftServer.java)
 - `removeOverworldBiomes`: Toggling this on uses datapacks to keep only the plains and ocean biomes in the overworld.
 - `removeNetherBiomes`: Toggling this on uses datapacks to keep only the nether wastes biome in the overworld.
 - `removeEndBiomes`: Toggling this on uses datapacks to keep only the main end island biome in the end, removing chorus plant biomes.
