@@ -74,6 +74,5 @@ they just won't do anything. Below are all options in the latest stable release:
 - `mixin.spawn_limits`: Gamerules for changing limitations relating to spawning.
 - `mixin.spawning`: Gamerules for toggling whether certain entities can spawn.
 - `mixin.worldgen`: Gamerules for toggling whether certain world generation features are enabled.
-- `mixin.worldgen.biomes`: Gamerules for toggling whether biomes are disabled.
 
 If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/VanillaDisableMixinConfigPlugin.java).
