@@ -447,6 +447,51 @@ This mod adds gamerules to toggle player actions.
 - `playerCanBeInvisible`: Whether or not players can be invisible. This does not include crouching to hide nametag.
 
 
+## Redstone Gamerules
+
+This mod adds gamerules to toggle different redstone features.
+
+<br>
+
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRepeaterBlock.java).
+- `repeaterBaseDelay`: The base delay of a repeater per level in gameticks (default `2`).
+- `repeaterSignal`: The signal strength that a repeater outputs (default `15`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinComparatorBlock.java).
+- `comparatorBaseDelay`: The delay that comparators have in gameticks (default `2`).
+- `comparatorEnabled`: Whether or not comparators can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRedstoneTorchBlock.java).
+- `torchRedstoneSignal`: The signal strength that a redstone torch outputs (default `15`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRedStoneWireBlock.java).
+- `redstoneWireEnabled`: Whether or not redstone wire can power anything (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinDropperBlock.java).
+- `dropperEnabled`: Whether or not droppers can drop items (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinDispenserBlock.java).
+- `dispenserEnabled`: Whether or not dispensers can dispense items (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinDaylightDetectorBlock.java).
+- `daylightSensorEnabled`: Whether or not daylight sensors can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinButtonBlock.java).
+- `woodButtonPressDuration`: How long a wooden button stays pressed in gameticks (default `30`).
+- `stoneButtonPressDuration`: How long a stone button stays pressed in gameticks (default `20`).
+- `buttonEnabled`: Whether or not buttons can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinLeverBlock.java).
+- `leverEnabled`: Whether or not levers can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinLightningRodBlock.java).
+- `lightningRodEnabled`: Whether or not lightning rods can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinObserverBlock.java).
+- `observerDelay`: How long it takes for an observer to output a redstone signal in gameticks (default `2`).
+- `observerEnabled`: Whether or not an observer can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinPressurePlateBlock.java).
+- `pressurePlateEnabled`: Whether or not pressure plates can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinTargetBlock.java).
+- `targetBlockEnabled`: Whether or not target blocks can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinTrappedChestBlock.java).
+- `trappedChestEnabled`: Whether or not trapped chests can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinTripWireHookBlock.java).
+- `tripwireHookEnabled`: Whether or not tripwire hooks can output a redstone signal (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinPistonBaseBlock.java).
+- `pistonEnabled`: Whether or not pistons can extend and retract (default `true`).
+
+
 ## Misc GameRules
 
 A few gamerules that this mod adds do not fit into other categories, so they are in this one.

@@ -70,7 +70,8 @@ they just won't do anything. Below are all options in the latest stable release:
 - `mixin.misc`: Gamerules in the `VanillaDisable Misc` category.
 - `mixin.misc.hunger`: Gamerules for toggling old hunger.
 - `mixin.mob`: All other gamerules relating to mobs.
-- `mixin.player`: Gamerules for toggling player-related actions. 
+- `mixin.player`: Gamerules for toggling player-related actions.
+- `mixin.redstone`: Gamerules for toggline redstone features.
 - `mixin.spawn_limits`: Gamerules for changing limitations relating to spawning.
 - `mixin.spawning`: Gamerules for toggling whether certain entities can spawn.
 - `mixin.worldgen`: Gamerules for toggling whether certain world generation features are enabled.
