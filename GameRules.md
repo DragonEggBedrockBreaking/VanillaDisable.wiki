@@ -383,48 +383,31 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `ruinedPortalGeneration`: Whether or not to allow ruined portals to generate.
 - `shipwreckGeneration`: Whether or not to allow shipwrecks to generate.
 - `strongholdGeneration`: Whether or not to allow strongholds to generate.
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinBiomeGenerationSettings.java).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinBiomeGenerationSettings.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinSpikeFeature%24EndSpike.java).
 - `endVegetation`: Whether or not to allow end vegetation to generate.
 - `netherVegetation`: Whether or not to allow nether vegetation to generate.
 - `oceanVegetation`: Whether or not to allow ocean vegetation to generate.
+- `overworldVegetation`: Whether or not to allow overworld vegetation to generate.
 - `undergroundVegetation`: Whether or not to allow underground vegetation to generate.
 - `amethystGeodeGeneration`: Whether or not to allow amethyst geodes to generate.
 - `basaltBlackstoneGeneration`: Whether or not to allow basalt and blackstone to generate in the nether.
-- `bambooGeneration`: Whether or not to allow bamboo to generate in jungles.
-- `berryGeneration`: Whether or not to allow berry bushes to generate.
-- `cactusGeneration`: Whether or not to allow cacti to generate.
-- `deadBushGeneration`: Whether or not to allow dead bushes to generate.
 - `desertWellGeneration`: Whether or not to allow desert wells to generate.
 - `dripstoneGeneration`: Whether or not to allow dripstone to generate in caves.
 - `dungeonGeneration`: Whether or not to allow dungeons to generate.
-- `extraStoneTypeGeneration`: Whether or not to allow other stone types (e.g. andesite) to spawn
-- `flowerGeneration`: Whether or not to allow flowers to generate.
-- `forestRockGeneration`: Whether or not to allow forest rocks to generate (I still don't know what they are)...
+- `endFeatures`: Whether or not to allow end features to generate.
 - `fossilGeneration`: Whether or not to allow fossils to generate.
 - `glowstoneGeneration`: Whether or not to allow glowstone to generate.
-- `grassGeneration`: Whether or not to allow grass to generate.
 - `iceGeneration`: Whether or not to allow icebergs and ice spikes to generate.
 - `lavaLakeGeneration`: Whether or not to allow lava lakes to generate.
 - `magmaGeneration`: Whether or not to allow magma veins to generate.
-- `melonGeneration`: Whether or not to allow melons and pumpkins to generate.
-- `mushroomGeneration`: Whether or not to allow mushrooms to generate.
 - `netherFireGeneration`: Whether or not to allow fire to generate in the nether.
 - `netherOreGeneration`: Whether or not to allow ores to generate in the nether.
-- `netherSpringGeneration`: Whether or not to allow nether springs to generate.
-- `obsidianEndPillarGeneration`: Whether or not to allow obsidian end pillars to generate.
 - `oceanFloorGeneration`: Whether or not to allow ocean floors to generate.
 - `oreGeneration`: Whether or not to allow ores to generate.
-- `returnEndGatewayGeneration`: Whether or not to allow return end gateways to generate.
-- `smallEndIslandGeneration`: Whether or not to allow small end islands to generate.
 - `springGeneration`: Whether or not to allow springs to generate.
-- `sugarCaneGeneration`: Whether or not to allow sugar canes to generate.
 - `treeGeneration`: Whether or not to allow trees to generate.
-- `underwaterMagmaGeneration`: Whether or not to allow underwater magma to generate.
-- `villageMiscFeatureGeneration`: Whether or not to allow misc village features (like hay) to generate.
-- `vineGeneration`: Whether or not to allow vines to generate.
 - `wellGeneration`: Whether or not to allow desert wells to generate.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinServerLevel.java).
-- `endSpawnPlatformGeneration`: Whether or not to allow the obsidian end spawn platform to generate.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinSpikeFeature%24EndSpike.java).
 - `endPillarCageGeneration`: Whether or not to allow iron bar cages to generate on two of the obsidian pillars.
 - The of source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinMinecraftServer.java)
@@ -516,4 +499,12 @@ A few gamerules that this mod adds do not fit into other categories, so they are
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinConduitBlockEntity.java)
 - `conduitsEnabled`: Whether or not conduits can give you status effects.
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBlock.java)
-- `iceSliding` Whether or not entities can slide on ice.
+- `iceSliding`: Whether or not entities can slide on ice.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinLivingEntity.java).
+- `totemsEnabled`: Whether or not totems of undying work.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBowItem.java).
+- `bowSpamming`: Whether or not the player can spam their bow (cannot simply hold right click, must click fast).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinCrossbowItem.java).
+- `crossbowSpamming`: Whether or not the player can spam their crossbow (cannot simply hold right click, must click fast).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinSwordItem.java).
+- `creativeSwordCanBreakBlocks`: Whether or not swords can break blocks in creative mode.
