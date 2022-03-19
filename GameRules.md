@@ -495,16 +495,16 @@ A few gamerules that this mod adds do not fit into other categories, so they are
 - The two files of source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/hunger).
 - `oldHunger`: Whether or not hunger directly increases hunger or health (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBeaconBlockEntity.java)
-- `beaconsEnabled`: Whether or not beacons can give you status effects.
+- `beaconsEnabled`: Whether or not beacons can give you status effects (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinConduitBlockEntity.java)
-- `conduitsEnabled`: Whether or not conduits can give you status effects.
+- `conduitsEnabled`: Whether or not conduits can give you status effects (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBlock.java)
-- `iceSliding`: Whether or not entities can slide on ice.
+- `iceSliding`: Whether or not entities can slide on ice (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinLivingEntity.java).
-- `totemsEnabled`: Whether or not totems of undying work.
+- `totemsEnabled`: Whether or not totems of undying work (default `true`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBowItem.java).
-- `bowSpamming`: Whether or not the player can spam their bow (cannot simply hold right click, must click fast).
+- `bowSpamming`: Whether or not the player can spam their bow (cannot simply hold right click, must click fast) (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinCrossbowItem.java).
-- `crossbowSpamming`: Whether or not the player can spam their crossbow (cannot simply hold right click, must click fast).
+- `crossbowSpamming`: Whether or not the player can spam their crossbow (cannot simply hold right click, must click fast) (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinSwordItem.java).
-- `creativeSwordCanBreakBlocks`: Whether or not swords can break blocks in creative mode.
+- `creativeSwordCanBreakBlocks`: Whether or not swords can break blocks in creative mode (default `false`).
