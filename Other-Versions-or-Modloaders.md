@@ -1,6 +1,6 @@
 ## What this mod uses
 
-This mod currently uses the Fabric mod loader with yarn mappings. It aims to support the latest stable version (currently 1.18.1), and may support snapshots.
+This mod currently uses the Fabric mod loader with mojang mappings. It aims to support the latest stable version (currently 1.18.2), and may support snapshots on an unreleased branch.
 
 ## Why not Forge
 
@@ -8,11 +8,11 @@ This mod relies a lot on Mixin, which Fabric has better support for. Forge is a 
 
 ## Why not older versions
 
-Yes, I can use fabric for 1.14+, and legacy fabric for older versions. But, it takes time to develop features for one version, and to test for that version. Porting to multiple versions would mean I would have to port features (can be time consuming, since sometimes not only mappings are changed, but also other code - e.g. the names of the mob groups were changed in 1.13 and again in 1.16). I would also have to test all of those versions, and support all of those versions. Furthermore, Brachyura does not yet support Legacy Fabric or Rift (for 1.13.2 and below), and Gradle is significantly worse to use.
+Yes, I can use fabric for 1.14+, and legacy fabric for older versions. But, it takes time to develop features for one version, and to test for that version. Porting to multiple versions would mean I would have to port features (can be time consuming, since sometimes not only mappings are changed, but also other code - e.g. the names of the mob groups were changed in 1.13 and again in 1.16). I would also have to test all of those versions, and support all of those versions.
 
-## Why not Quilt
+## What about Quilt
 
-Quilt is still not released, and not supported by Brachura. Once it is released and works with Brachyura, I will switch to it, since it provides many benefits itself, has a better community, and Quilt Mappings are significantly better than Mojmap, Yarn, and MCP.
+There is a branch on the github repository that ports the mod to quilt. Currently, the fabric releases support both fabric and quilt. If you use it on fabric, you will get messages warning you of its deprecation (these do not occur if you use the mod on quilt). In 1.19, the mod will only get a release for quilt. The only reason the 1.19 snapshot branch is not on quilt is that qsl is not on quilt.
 
 ## Why not a Carpet extension
 

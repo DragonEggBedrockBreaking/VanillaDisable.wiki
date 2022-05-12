@@ -65,6 +65,7 @@ they just won't do anything. Below are all options in the latest stable release:
 - `mixin.despawning`: Gamerules for toggling whether certain entities can despawn, and how far away.
 - `mixin.effects`: Gamerules for toggling whether certain effects are enabled.
 - `mixin.enchantments`: Gamerules for toggling whether certain enchantments are enabled.
+- `mixin.enchantments.enchantment_conflicts`: Gamerules for toggling whether certain enchantments conflict (e.g. infinity + mending).
 - `mixin.fluids`: Gamerules for configuring fluids.
 - `mixin.knockback`: Gamerules for toggling whether certain knockback types are enabled.
 - `mixin.misc`: Gamerules in the `VanillaDisable Misc` category.
@@ -76,4 +77,4 @@ they just won't do anything. Below are all options in the latest stable release:
 - `mixin.spawning`: Gamerules for toggling whether certain entities can spawn.
 - `mixin.worldgen`: Gamerules for toggling whether certain world generation features are enabled.
 
-If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/1.18/src/main/java/uk/debb/vanilla_disable/mixin/VanillaDisableMixinConfigPlugin.java).
+If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/VanillaDisableMixinConfigPlugin.java).

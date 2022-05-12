@@ -311,6 +311,8 @@ This mod adds gamerules for toggling all status effects, e.g. from potions or mo
 - `waterBreathingEffect`: Whether or not the water breathing effect works.
 - `weaknessEffect`: Whether or not the weakness effect works.
 - `witherEffect`: Whether or not the wither effect works.
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/effects/MixinMilkBucketItem.java).
+- `milkClearsEffects`: Whether or not milk clears effects.
 
 ## Enchantment GameRules
 
@@ -358,6 +360,14 @@ This mod adds gamerules for toggling all enchantments. All enchantments are enab
 - `unbreakingEnchantment`: Whether or not the unbreaking enchantment is enabled.
 - `bindingCurse`: Whether or not the binding curse is enabled.
 - `vanishingCurse`: Whether or not the vanishing curse is enabled.
+- The source code for the following gamerules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/trunk/src/main/java/uk/debb/vanilla_disable/mixin/enchantments/enchantment_conflicts).
+- `bootEnchantmentConflicts`: Toggle conflicts between depth strider and frost walker.
+- `bowEnchantmentConflicts`: Toggle conflicts between infinity and mending.
+- `crossbowEnchantmentConflicts`: Toggle conflicts between multishot and piercing.
+- `damageEnchantmentConflicts`: Toggle conflicts between sharpness, smite, and bane of arthropods.
+- `miningEnchantmentConflicts`: Toggle conflicts between fortune and silk touch.
+- `protectionEnchantmentConflicts`: Toggle conflicts between protection, blast protection, fire protection, and projectile protection.
+- `tridentEnchantmentConflicts`: Toggle conflicts between riptide and loyalty/channeling.
 
 ## WorldGen GameRules
 
@@ -508,3 +518,7 @@ A few gamerules that this mod adds do not fit into other categories, so they are
 - `crossbowSpamming`: Whether or not the player can spam their crossbow (cannot simply hold right click, must click fast) (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinSwordItem.java).
 - `creativeSwordCanBreakBlocks`: Whether or not swords can break blocks in creative mode (default `false`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBuddingAmethystBlock.java).
+- `pushableBuddingAmethyst`: Whether or not budding amethyst blocks can be pushed by pistons (default `false`).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinChestBlock.java), [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEnderChestBlock.java), and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinShulkerBoxBlock.java).
+- `containerOpeningBlocked`: Whether or not blocks or cats above containers block them (default `true`).
