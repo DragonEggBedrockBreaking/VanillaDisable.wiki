@@ -520,5 +520,5 @@ A few gamerules that this mod adds do not fit into other categories, so they are
 - `creativeSwordCanBreakBlocks`: Whether or not swords can break blocks in creative mode (default `false`).
 - The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBuddingAmethystBlock.java).
 - `pushableBuddingAmethyst`: Whether or not budding amethyst blocks can be pushed by pistons (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinChestBlock.java), [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEnderChestBlock.java), and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinShulkerBoxBlock.java).
+- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/misc/container).
 - `containerOpeningBlocked`: Whether or not blocks or cats above containers block them (default `true`).

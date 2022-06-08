@@ -69,6 +69,7 @@ they just won't do anything. Below are all options in the latest stable release:
 - `mixin.fluids`: Gamerules for configuring fluids.
 - `mixin.knockback`: Gamerules for toggling whether certain knockback types are enabled.
 - `mixin.misc`: Gamerules in the `VanillaDisable Misc` category.
+- `mixin.misc.container`: Gamerules for toggling container opening limits.
 - `mixin.misc.hunger`: Gamerules for toggling old hunger.
 - `mixin.mob`: All other gamerules relating to mobs.
 - `mixin.player`: Gamerules for toggling player-related actions.
