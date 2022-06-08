@@ -417,6 +417,7 @@ This mod adds gamerules for toggling all structures and generation features. All
 - `netherOreGeneration`: Whether or not to allow ores to generate in the nether.
 - `oceanFloorGeneration`: Whether or not to allow ocean floors to generate.
 - `oreGeneration`: Whether or not to allow ores to generate.
+- `sculkGeneration`: Whether or not to allow sculk patches to generate.
 - `springGeneration`: Whether or not to allow springs to generate.
 - `treeGeneration`: Whether or not to allow trees to generate.
 - `wellGeneration`: Whether or not to allow desert wells to generate.
