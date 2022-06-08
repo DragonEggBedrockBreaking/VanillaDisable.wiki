@@ -161,12 +161,12 @@ This mod has gamerules for toggling each vanilla command, except for `/gamerule`
 - `kickCommand`: Toggle whether the `/kick` command works
 - `killCommand`: Toggle whether the `/kill` command works
 - `listCommand`: Toggle whether the `/list` command works
-- `locateBiomeCommand`: Toggle whether the `/locatebiome` command works
 - `locateCommand`: Toggle whether the `/locate` command works
 - `lootCommand`: Toggle whether the `/loot` command works
 - `meCommand`: Toggle whether the `/me` command works
 - `messageCommand`: Toggle whether the `/msg` command works
 - `particleCommand`: Toggle whether the `/particle` command works
+- `placeCommand`: Toggle whether the `/place` command works
 - `playSoundCommand`: Toggle whether the `/playsound` command works
 - `publishCommand`: Toggle whether the `/publish` command works
 - `raidCommand`: Toggle whether the `/raid` command works
@@ -284,6 +284,7 @@ This mod adds gamerules for toggling all status effects, e.g. from potions or mo
 - `badOmenEffect`: Whether or not the bad omen effect works.
 - `blindnessEffect`: Whether or not the blindness effect works.
 - `conduitPowerEffect`: Whether or not the conduit power effect works.
+- `darknessEffect`: Whether or not the darkness effect works.
 - `dolphinsGraceEffect`: Whether or not the dolphins grace effect works.
 - `fireResistanceEffect`: Whether or not the fire resistance effect works.
 - `glowingEffect`: Whether or not the glowing effect works.
@@ -356,6 +357,7 @@ This mod adds gamerules for toggling all enchantments. All enchantments are enab
 - `smiteEnchantment`: Whether or not the smite enchantment is enabled.
 - `soulSpeedEnchantment`: Whether or not the soul speed enchantment is enabled.
 - `sweepingEnchantment`: Whether or not the sweeping enchantment is enabled.
+- `swiftSneakEnchantment`: Whether or not the swift sneak enchantment is enabled.
 - `thornsEnchantment`: Whether or not the thorns enchantment is enabled.
 - `unbreakingEnchantment`: Whether or not the unbreaking enchantment is enabled.
 - `bindingCurse`: Whether or not the binding curse is enabled.
@@ -376,6 +378,7 @@ This mod adds gamerules for toggling all structures and generation features. All
 <br>
 
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinMinecraftServer.java).
+- `ancientCityGeneration`: Whether or not to allow ancient cities to generate.
 - `bastionRemnantGeneration`: Whether or not to allow bastion remnants to generate.
 - `buriedTreasureGeneration`: Whether or not to allow buried treasure to generate.
 - `desertPyramidGeneration`: Whether or not to allow desert pyramids to generate.
@@ -453,7 +456,7 @@ This mod adds gamerules to toggle different redstone features.
 - `comparatorBaseDelay`: The delay that comparators have in gameticks (default `2`).
 - `comparatorEnabled`: Whether or not comparators can output a redstone signal (default `true`).
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRedstoneTorchBlock.java).
-- `torchRedstoneSignal`: The signal strength that a redstone torch outputs (default `15`).
+- `redstoneTorchEnabled`: Whether or not redstone torches can power anything (default `true`).
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRedStoneWireBlock.java).
 - `redstoneWireEnabled`: Whether or not redstone wire can power anything (default `true`).
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinDropperBlock.java).
@@ -483,6 +486,7 @@ This mod adds gamerules to toggle different redstone features.
 - `tripwireHookEnabled`: Whether or not tripwire hooks can output a redstone signal (default `true`).
 - The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinPistonBaseBlock.java).
 - `pistonEnabled`: Whether or not pistons can extend and retract (default `true`).
+- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinSculkSensorBlock.java).
 
 
 ## Misc GameRules
