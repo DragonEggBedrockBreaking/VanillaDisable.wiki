@@ -4,7 +4,7 @@ This mod currently uses the Quilt mod loader with mojang mappings. It aims to su
 
 ## Why not Fabric
 
-There are reasons that I will not go into in this wiki, you can try to research why Quilt was originally formed, and that's the reasons I am using Quilt for this mod. There is no technical reason for it, only political.
+There are reasons that I will not go into in this wiki, you can try to research why Quilt was originally formed, and that's the reasons I am using Quilt for this mod.
 
 ## Why not Forge
 
