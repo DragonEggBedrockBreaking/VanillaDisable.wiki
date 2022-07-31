@@ -4,11 +4,11 @@ This mod currently uses the Quilt mod loader with mojang mappings. It aims to su
 
 ## Why not Fabric
 
-There are reasons that I will not go into in this wiki, you can try to research why Quilt was originally formed, and that's the reasons I am using Quilt for this mod.
+Quilt has many features that build upon Fabric, without breaking compatibility with most Fabric mods. This mod does not yet use any of those Quilt-exclusive features, since projects like QuiltFlower also run on Fabric, however with upcoming technologies like Chasm, this mod will definitely start diverging from Fabric at some point on the future.
 
 ## Why not Forge
 
-This mod relies a lot on Mixin, which Fabric has better support for. Forge is a heavier modloader, and is more diffiult to work with. Yarn mappings are not available on forge - I would have to use either the badly licensed MCP mappings, or the badly made official "Mojmap" mappings. Furthermore, Brachyura does not yet support Forge, and Gradle is significantly worse to use. Others are free to port my mod to Forge so long as they follow my license. I would prefer if they informed me about it, either when they started making it, or after they released it.
+This mod relies a lot on Mixin, which Fabric and Quilt have better support for. Forge is a heavier modloader, and is more diffiult to work with. Additionally, Brachyura does not yet support Forge, and Gradle is significantly worse to use. Others are free to port my mod to Forge so long as they follow my license. I would prefer if they informed me about it, though.
 
 ## Why not older versions
 
@@ -16,4 +16,4 @@ It takes time to develop features for one version, and to test for that version.
 
 ## Why not a Carpet extension
 
-I am aware that Carpet mod exists. I strongly support and enjoy its `/carpet` command system, and use both it and many other Carpet extensions when I play. But, carpet extensions rely on Carpet. This either means using JiJ, which would significantly increase jar size a dependency, most of which the mod doesn't even use, or asking the players to download it, causing inconveniences for those who may've missed the instruction to do so. In both cases, this mod depends on another mod - not a library. It has its own features, which one may not want or use. It is, in my opinion, unnecessary fluff, for a mod that already has an extremely large number of gamerules. Furthermore, there are some mods that are incompatible with Carpet, or sometimes become incompatible and fix it. This is extra compatibility that I have to support and deal with, which I do not wish to do. Finally, there are gamerules in this mod for worldgen features - these need to be toggled before initial world generation, which is easy with the new gamerule gui, but is more difficult (not impossible) with carpet, in short requiring them to be set in another world, then copied over through a text file.
+I am aware that Carpet mod exists. I strongly support and enjoy its `/carpet` command system, and use both it and many other Carpet extensions when I play. But, carpet extensions rely on Carpet. This either means using JiJ, which would significantly increase jar size a dependency, most of which the mod doesn't even use, or asking the players to download it, causing inconveniences for those who may've missed the instruction to do so. In both cases, this mod depends on another mod - not a library. It has its own features, which one may not want or use. Furthermore, there are some mods that are incompatible with Carpet, or sometimes become incompatible and fix it. This is extra compatibility that I have to support and deal with, which I do not wish to do. Finally, there are gamerules in this mod for worldgen features - these need to be toggled before initial world generation, which is easy with the new gamerule gui, but is much more difficult and unintuitive with carpet.

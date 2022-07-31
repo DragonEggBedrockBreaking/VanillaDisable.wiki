@@ -1,6 +1,6 @@
 # Build System
 
-This mod uses the relatively new Brachyura build system, which is faster, less buggy, and more minecraft-oriented. This build system is currently also being used by a very popular mod called Iris. The way to develop with my mod is simple.
+This mod uses the Brachyura build system, which is faster, less buggy, and more minecraft-oriented. This build system is currently also being used by a very popular mod called Iris. The way to develop with my mod is simple.
 
 ### Prequisites
 
