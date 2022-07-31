@@ -78,4 +78,4 @@ they just won't do anything. Below are all options in the latest stable release:
 - `mixin.spawning`: Gamerules for toggling whether certain entities can spawn.
 - `mixin.worldgen`: Gamerules for toggling whether certain world generation features are enabled.
 
-If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin/VanillaDisableMixinConfigPlugin.java).
+If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin_plugins/CaffeineConfigMixinConfigPlugin.java).
