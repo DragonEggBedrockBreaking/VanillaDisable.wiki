@@ -1,6 +1,6 @@
 ## What is this??
 
-[CaffeineConfig](https://github.com/altrisi/CaffeineConfig) is a mod that allows you, or other mods,
+[CaffeineMC's Mixin-Config](https://github.com/CaffeineMC/mixin-config) is a mod that allows you, or other mods,
 to disable certain features in this mod.
 
 ## How and when do I use it?
@@ -17,22 +17,6 @@ For example, if I wanted to disable the knockback mixins, I would do:
 ```properties
 mixin.knockback=false
 ```
-
-Super-options supercede sub-options, so this here:
-```properties
-mixin.worldgen=false
-```
-...is the same as this here:
-```properties
-mixin.worldgen=false
-mixin.worldgen.biomes=false
-```
-And in this here:
-```properties
-mixin.worldgen=false
-mixin.worldgen.biomes=true
-```
-The second line is ignored.
 
 ## How do I use this inside my mod?
 
@@ -57,25 +41,34 @@ For example, for knockback and damage, it would be:
 
 ## What options can I disable?
 
-You can disable any gamerule category's code. Note that the gamerules will still exist,
-they just won't do anything. Below are all options in the latest stable release:
+You can disable any gamerule category's code, and stop the gamerules from being registered.
+Below are all options in the latest stable release:
 
+- `mixin.advancement`: Gamerules for toggling all advancements.
+- `mixin.ai`: Gamerules for toggling the AI of different mobs.
+- `mixin.arrow`: Gamerules for toggling different types of arrow variants.
+- `mixin.blocks`: Gamerules for toggling various properties of most blocks.
 - `mixin.commands`: Gamerules for toggling whether certain commands are enabled.
 - `mixin.damage`: Gamerules for toggling whether certain damage types are enabled.
+- `mixin.death`: Gamerules for toggling whether certain damage types can kill the player.
 - `mixin.despawning`: Gamerules for toggling whether certain entities can despawn, and how far away.
+- `mixin.dispenser`: Gamerules for toggline different special behaviours of dispensers.
 - `mixin.effects`: Gamerules for toggling whether certain effects are enabled.
 - `mixin.enchantments`: Gamerules for toggling whether certain enchantments are enabled.
-- `mixin.enchantments.enchantment_conflicts`: Gamerules for toggling whether certain enchantments conflict (e.g. infinity + mending).
-- `mixin.fluids`: Gamerules for configuring fluids.
+- `mixin.entity`: Gamerules for toggling whether certain entities' features are enabled.
+- `mixin.fluids`: Gamerules for configuring fluids' properties.
+- `mixin.food`: Gamerules for editing the effects of eating foods, and how they are eaten.
+- `mixin.items`: Gamerules for toggling the ability to use many items.
 - `mixin.knockback`: Gamerules for toggling whether certain knockback types are enabled.
-- `mixin.misc`: Gamerules in the `VanillaDisable Misc` category.
-- `mixin.misc.container`: Gamerules for toggling container opening limits.
-- `mixin.misc.hunger`: Gamerules for toggling old hunger.
-- `mixin.mob`: All other gamerules relating to mobs.
+- `mixin.misc`: Miscellaneous gamerules.
+- `mixin.mobs`: Gamerules for toggling different features related to mobs, not covered by other categories.
+- `mixin.mob_toggles`: Gamerules for toggling whether different mobs can exist.
 - `mixin.player`: Gamerules for toggling player-related actions.
+- `mixin.potions`: Gamerules for toggling all of the types of potions.
 - `mixin.redstone`: Gamerules for toggline redstone features.
 - `mixin.spawn_limits`: Gamerules for changing limitations relating to spawning.
 - `mixin.spawning`: Gamerules for toggling whether certain entities can spawn.
-- `mixin.worldgen`: Gamerules for toggling whether certain world generation features are enabled.
+- `mixin.stats`: Gamerules for toggling different types of player statistics.
+- `mixin.worldgen`: Gamerules for toggling whether certain world features, structures, or biomes are enabled.
 
 If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin_plugins/CaffeineConfigMixinConfigPlugin.java).
