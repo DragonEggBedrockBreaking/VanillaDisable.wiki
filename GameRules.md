@@ -2,7 +2,7 @@
 
 This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG, therefore should be reported. This mod currently adds **876** new gamerules.
 
-Below are the features found on v2.1.0. [Here is a link](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.1.0) to the source code of all of the features, as they are in that version. The `trunk` branch is the main **development** branch, and on that branch, gamerules may have been removed, added, or modified, so this list only applies to the latest release. If you wish to contribute to the project, it may be necessary to read through the development source code to see what gamerules exist there.
+Below are the features found on v2.1.0. [Here is a link](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.1.0-1.19.1) to the source code of all of the features, as they are in that version. The `trunk` branch is the main **development** branch, and on that branch, gamerules may have been removed, added, or modified, so this list only applies to the latest release. If you wish to contribute to the project, it may be necessary to read through the development source code to see what gamerules exist there.
 
 ## Working with GameRules
 
