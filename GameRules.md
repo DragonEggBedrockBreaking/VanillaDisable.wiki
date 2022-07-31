@@ -1,529 +1,1027 @@
 # GameRules
 
-This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG and MUST be reported. This mod currently adds 347 new gamerules.
+This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG, therefore should be reported. This mod currently adds **876** new gamerules.
+
+Below are the features found on v2.1.0. [Here is a link](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.1.0) to the source code of all of the features, as they are in that version. The `trunk` branch is the main **development** branch, and on that branch, gamerules may have been removed, added, or modified, so this list only applies to the latest release. If you wish to contribute to the project, it may be necessary to read through the development source code to see what gamerules exist there.
+
+## Working with GameRules
+
+Before you see the list, you should know how to work with the gamerules, in case this is your first time using them.
+
+To toggle GameRules before world creation, you need to open the menu on the world creation screen. On the left are the GameRule names. Hover your mouse over them to see a description (not all vanilla GameRules have a description, but all added by this mod do). On the right are the default values of the GameRules. If the GameRule is a boolean, click on the button to toggle between `true` and `false`. If it is an integer, click on the box, and edit the number there.
+
+GameRules inside the world use commands. To get the current value of a GameRule, run the command `/gamerule gameruleName`. If you wish to change the value of the gamerule, run the command `/gamerule gameruleName newValue`. Integer gamerules may have limits (e.g. must be between 1 and 15). If you try to set those to a value outside of that range, you will get an error that will state this limit.
 
 ## Damage GameRules
 
-This mod has many gamerules for toggling different types of damage. Vanilla has `fireDamage` for damage from fire, lava, magma, etc., `drowningDamage` for damage from drowning, `freezingDamage` for damage from freezing from the new 1.17 powdered snow, and `fallDamage` for fall damage. The rest are from this mod. These gamerules only apply to damage dealt to players. All of these are `true` by default.
-
 <br>
 
-- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/damage/MixinPlayer.java).
-- `damageEnabled`: Whether or not damage is enabled at all.
-- `projectileDamage`: Damage from projectiles, like arrows from bows.
-- `explosionDamage`: Damage from explosions, like tnt, end crystals, and beds in the nether.
-- `fallingBlockDamage`: Damage from falling blocks, like sand and gravel.
-- `voidDamage`: Damage from the void. This also toggles the `/kill` command.
-- `magicDamage`: Damage from magic, like instant damage and poison potions.
-- `creativePlayerDamage`: Damage from players in creative mode.
-- `lightningDamage`: Damage from lightning (not from the fire it places).
-- `wallDamage`: Damage from being crushed inside a wall.
-- `crammingDamage`: Damage from being crammed by entities - usually 24 or more, although this is changeable.
-- `starvationDamage`: Damage from being starved - only applies to normal mode and hard mode.
-- `cactusDamage`: Damage from cacti.
-- `flyIntoWallDamage`: Damage from flying into a wall with an elytra.
-- `witherDamage`: Damage directly from withers and wither roses. Wither skulls damage through `projectileDamage`.
-- `anvilDamage`: Damage from anvils falling on a player.
-- `dragonDamage`: Damage from a dragon's breath area effect cloud.
-- `sweetBerryBushDamage`: Damage from sweet berry bushes.
-- `fallingStalactiteDamage`: Damage from falling stalactites.
+- `damageEnabled`: Deal damage
+- `projectileDamage`: Deal damage from projectiles
+- `explosionDamage`: Deal damage from explosions
+- `fallingBlockDamage`: Deal damage from falling blocks
+- `voidDamage`: Deal damage from the void
+- `magicDamage`: Deal damage from magic
+- `creativePlayerDamage`: Deal damage from creative players
+- `lightningDamage`: Deal damage from lightning
+- `wallDamage`: Deal damage from suffocation in walls
+- `crammingDamage`: Deal damage from cramming
+- `starvationDamage`: Deal damage from starvation
+- `cactusDamage`: Deal damage from cacti
+- `flyIntoWallDamage`: Deal damage from flying into walls
+- `witherDamage`: Deal damage from withers
+- `anvilDamage`: Deal damage from anvils
+- `dragonDamage`: Deal damage from dragons
+- `sweetBerryBushDamage`: Deal damage from sweet berry bushes
+- `fallingStalactiteDamage`: Deal damage from falling stalactites
 
 ## Knockback GameRules
 
-This mod has many gamerules for toggling different types of damage. These gamerules only apply to knockback dealt to players. All of these are `true` by default.
-
 <br>
 
-- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinLivingEntity.java).
-- `knockbackEnabled`: Whether or not knockback is enabled at all.
-- `fireballKnockback`: Knockback from big fireballs that are shot by ghasts.
-- `witherSkullKnockback`: Knockback from skulls shot by withers.
-- `dragonKnockback`: Knockback from the ender dragon.
-- `arrowKnockback`: Knockback from arrows, for example from skeletons.
-- `tridentKnockback`: Knockback from tridents, for example from drowned.
-- `llamaSpitKnockback`: Knockback from llamas spitting at you.
-- `shulkerBulletKnockback`: Knockback and the levitation effect from shulker bullets.
-- `mobAttackKnockback`: Knockback from mobs attacking you with melee hits, e.g. zombies.
-- `playerAttackKnockback`: Knockback from players attacking you with melee hits, e.g. with a sword.
-- The code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/knockback/MixinServerGamePacketListenerImpl.java).
-- `explosionKnockback`: Knockback from explosions (disabling this requires `explosionDamage` to be disabled).
+- `knockbackEnabled`: Apply knockback
+- `fireballKnockback`: Apply knockback from ghast fireballs
+- `witherSkullKnockback`: Apply knockback from wither skulls
+- `dragonKnockback`: Apply knockback from ender dragons
+- `arrowKnockback`: Apply knockback from arrows
+- `tridentKnockback`: Apply knockback from tridents
+- `llamaSpitKnockback`: Apply knockback from llama spit
+- `shulkerBulletKnockback`: Apply knockback from shulker bullets
+- `mobAttackKnockback`: Apply knockback from general mobs attacking
+- `playerAttackKnockback`: Apply knockback from players attacking
+- `explosionKnockback`: Apply knockback from explosions
 
 ## Spawning GameRules
 
-This mod has many gamerules for toggling different mob groups spawning. Vanilla has `doMobSpawning` for toggling all mobs spawning, and `doInsomnia` for phantoms. The rest are from this mod. All of these are `true` by default.
-
 <br>
 
-- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinNaturalSpawner.java).
-- `monsterSpawning`: Spawn monsters (hostile mobs).
-- `creatureSpawning`: Spawn creatures (animals).
-- `ambientSpawning`: Spawn ambient mobs (bats).
-- `axolotlSpawning`: Spawn axolotls.
-- `glowsquidSpawning`: Spawn glowsquids.
-- `waterCreatureSpawning`: Spawn water creatures (dolphins and squids).
-- `waterAmbientSpawning`: Spawn ambient water mobs (fish).
-- The source code for the following rules is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinBaseSpawner.java)
-- `spawnersEnabled`: Mob spawners being enabled.
-- `pigSpawners`: Pig (default) spawners working.
-- `caveSpiderSpawners`: Cave spider (mineshaft) spawners working.
-- `silverfishSpawners`: Silverfish (stronghold) spawners working.
-- `zombieSpawners`: Zombie (dungeon) spawners working.
-- `skeletonSpawners`: Skeleton (dungeon) spawners working.
-- `blazeSpawners`: Blaze (nether fortress) spawners working.
-- `spiderSpawners`: Spider (dungeon) spawners working.
-- `magmaCubeSpawners`: Magma cube (bastion) spawners working.
-- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinEntityType.java).
-- `spawnEggs`: Spawn eggs working.
-- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/spawning/MixinBreedGoal.java)
-- `animalBreeding`: Animals (and also hoglins and villagers) being able to be bred.
+- `monsterSpawning`: Toggle monsters spawning
+- `creatureSpawning`: Toggle creatures spawning
+- `ambientSpawning`: Toggle ambient mobs spawning
+- `axolotlSpawning`: Toggle axolotls spawning
+- `glowsquidSpawning`: Toggle glowsquids spawning
+- `waterCreatureSpawning`: Toggle water creatures spawning
+- `waterAmbientSpawning`: Toggle water ambient mobs spawning
+- `spawnersEnabled`: Toggle mob spawners
+- `pigSpawners`: Toggle mob spawners with pigs
+- `caveSpiderSpawners`: Toggle mob spawners with cave spiders
+- `silverfishSpawners`: Remove mob spawners with silverfish
+- `zombieSpawners`: Toggle mob spawners with zombies
+- `skeletonSpawners`: Toggle mob spawners with skeletons
+- `blazeSpawners`: Toggle mob spawners with blazes
+- `spiderSpawners`: Toggle mob spawners with spiders
+- `magmaCubeSpawners`: Toggle mob spawners with magma cubes
+- `animalBreeding`: Toggle animal breeding
 
 ## Despawning GameRules
 
-This mod has many gamerules for toggling different mob groups despawning, and how far away they can, and will despawn.
+<br>
+
+- `minSpawnDistance`: How far away from the player mobs can spawn
+- `monstersDespawn`: Toggle monsters despawning
+- `creaturesDespawn`: Toggle creatures despawning
+- `ambientDespawn`: Toggle ambient mobs despawning
+- `axolotlsDespawn`: Toggle axolotls despawning
+- `glowsquidsDespawn`: Toggle glowsquids despawning
+- `waterCreaturesDespawn`: Toggle water creatures despawning
+- `waterAmbientDespawn`: Toggle ambient water mobs despawning
+- `monsterMaxDespawn`: Range where monsters instantly despawn outside
+- `creatureMaxDespawn`: Range where creatures instantly despawn outside
+- `ambientMaxDespawn`: Range where ambient mobs instantly despawn outside
+- `axolotlMaxDespawn`: Range where axolotls instantly despawn outside
+- `glowsquidMaxDespawn`: Range where glowsquids instantly despawn outside
+- `waterCreatureMaxDespawn`: Range where water creatures instantly despawn outside
+- `waterAmbientMaxDespawn`: Range where ambient water mobs instantly despawn outside
+- `monsterMinDespawn`: Range where monsters cannot despawn inside
+- `creatureMinDespawn`: Range where creatures cannot despawn inside
+- `ambientMinDespawn`: Range where ambient mobs cannot despawn inside
+- `axolotlMinDespawn`: Range where axolotls cannot despawn inside
+- `glowsquidMinDespawn`: Range where glowsquids cannot despawn inside
+- `waterCreatureMinDespawn`: Range where water creatures cannot despawn inside
+- `waterAmbientMinDespawn`: Range where ambient water mobs cannot despawn inside
+- `itemDespawnTime`: How long items take to despawn
+- `enderPearlsDespawnOnDeath`: Whether ender pearls despawn when the owner dies
+
+## Spawn Limit GameRules
 
 <br>
 
-- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinNaturalSpawner.java).
-- `minSpawnDistance`: How far away mobs start to spawn (default `24`).
-- The two files of source code for the following rules are [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinMob.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinMobCategory.java).
-- `monstersDespawn`: Whether or not monsters (hostile mobs) despawn (default `true`).
-- `creaturesDespawn`: Whether or not creatures (animals) despawn (default `false`).
-- `ambientDespawn`: Whether or not ambient mobs (bats) despawn (default `true`).
-- `axolotlsDespawn`: Whether or not axolotls despawn (default `true`).
-- `glowsquidsDespawn`: Whether or not glowsquids despawn (default `true`).
-- `waterCreaturesDespawn`: Whether or not water creatures (squids and dolphins) despawn (default `true`).
-- `waterAmbientDespawn`: Whether or not ambient water mobs (fish) despawn (default `true`).
-- `monsterMaxDespawn`: How far away monsters will instantly despawn, if they can (default `128`).
-- `creatureMaxDespawn`: How far away creatures will instantly despawn, if they can (default `128`).
-- `ambientMaxDespawn`: How far away ambient mobs will instantly despawn, if they can (default `128`).
-- `axolotlMaxDespawn`: How far away axolotls will instantly despawn, if they can (default `128`).
-- `glowsquidMaxDespawn`: How far away glowsquids will instantly despawn, if they can (default `128`).
-- `waterCreatureMaxDespawn`: How far away water creatures will instantly despawn, if they can (default `128`).
-- `waterAmbientMaxDespawn`: How far away ambient water mobs will instantly despawn, if they can (default `64`).
-- `monsterMinDespawn`: How far away monsters start to despawn, if they can (default `32`).
-- `creatureMinDespawn`: How far away creatures start to despawn, if they can (default `32`).
-- `ambientMinDespawn`: How far away ambient mobs start to despawn, if they can (default `32`).
-- `axolotlMinDespawn`: How far away axolotls start to despawn, if they can (default `32`).
-- `glowsquidMinDespawn`: How far away glowsquids start to despawn, if they can (default `32`).
-- `waterCreatureMinDespawn`: How far away water creatures start to despawn, if they can (default `32`).
-- `waterAmbientMinDespawn`: How far away ambient water mobs start to despawn, if they can (default `32`).
-- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinItemEntity.java)
-- `itemDespawnTime`: How long it takes for items to despawn, in seconds (default `300`).
-- The source code for the following rule is [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/despawning/MixinThrownEnderpearl.java).
-- `enderPearlsDespawnOnDeath`: Whether or not ender pearls despawn when a player dies (default `true`).
-
-## Mob Spawning Limit GameRules
-
-This mod has many gamerules for changing how many mobs maximum can spawn (this is called a mob cap).
-
-<br>
-
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/MixinMobCategory.java).
-- `monsterMobCap`: How many monsters can spawn in total, if they can at all (default `70`).
-- `creatureMobCap`: How many creatures can spawn in total, if they can at all (default `10`).
-- `ambientMobCap`: How many ambient mobs can spawn in total, if they can at all (default `15`).
-- `axolotlMobCap`: How many axolotls can spawn in total, if they can at all (default `5`).
-- `glowsquidMobCap`: How many glowsquids can spawn in total, if they can at all (default `6`).
-- `waterCreatureMobCap`: How many water creatures can spawn in total, if they can at all (default `5`).
-- `waterAmbientMobCap`: How many ambient water mobs can spawn in total, if they can at all (default `20`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/spawn_limits/MixinMonster.java).
-- `monsterMaxLightLevel`: The maximum light level at which monsters can spawn, if they can at all (default `0`).
+- `monsterMobcap`: Maximum number of monsters that can spawn
+- `creatureMobcap`: Maximum number of creatures that can spawn
+- `ambientMobcap`: Maximum number of ambient mobs that can spawn
+- `axolotlMobcap`: Maximum number of axolotls that can spawn
+- `glowsquidMobcap`: Maximum number of glowsquids that can spawn
+- `waterCreatureMobcap`: Maximum number of water creatures that can spawn
+- `waterAmbientMobcap`: Maximum number of ambient water mobs that can spawn
+- `monsterMaxLightLevel`: The light level at which most monsters can spawn
 
 ## Command GameRules
 
-This mod has gamerules for toggling each vanilla command, except for `/gamerule` itself. All commands are enabled by default. Commands that only work on dedicated servers can only be toggled on dedicated servers - the gamerules for those commands (which are labelled as such) will do nothing in singleplayer.
-
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/commands/MixinCommands.java).
-- `commandsEnabled`: Toggle whether commands are enabled
-- `advancementCommand`: Toggle whether the `/advancement` command works
-- `attributeCommand`: Toggle whether the `/attribute` command works
-- `bossBarCommand`: Toggle whether the `/bossbar` command works
-- `chaseCommand`: Toggle whether the `/chase` command works
-- `clearCommand`: Toggle whether the `/clear` command works
-- `cloneCommand`: Toggle whether the `/clone` command works
-- `datapackCommand`: Toggle whether the `/datapack` command works
-- `dataCommand`: Toggle whether the `/data` command works
-- `difficultyCommand`: Toggle whether the `/difficulty` command works
-- `effectCommand`: Toggle whether the `/effect` command works
-- `enchantCommand`: Toggle whether the `/enchant` command works
-- `executeCommand`: Toggle whether the `/execute` command works
-- `experienceCommand`: Toggle whether the `/experience` command works
-- `fillCommand`: Toggle whether the `/fill` command works
-- `forceLoadCommand`: Toggle whether the `/forceload` command works
-- `functionCommand`: Toggle whether the `/function` command works
-- `gameModeCommand`: Toggle whether the `/gamemode` command works
-- `giveCommand`: Toggle whether the `/give` command works
-- `helpCommand`: Toggle whether the `/help` command works
-- `itemCommand`: Toggle whether the `/item` command works
-- `jfrCommand`: Toggle whether the `/jfr` command works
-- `kickCommand`: Toggle whether the `/kick` command works
-- `killCommand`: Toggle whether the `/kill` command works
-- `listCommand`: Toggle whether the `/list` command works
-- `locateCommand`: Toggle whether the `/locate` command works
-- `lootCommand`: Toggle whether the `/loot` command works
-- `meCommand`: Toggle whether the `/me` command works
-- `messageCommand`: Toggle whether the `/msg` command works
-- `particleCommand`: Toggle whether the `/particle` command works
-- `placeCommand`: Toggle whether the `/place` command works
-- `playSoundCommand`: Toggle whether the `/playsound` command works
-- `publishCommand`: Toggle whether the `/publish` command works
-- `raidCommand`: Toggle whether the `/raid` command works
-- `recipeCommand`: Toggle whether the `/recipe` command works
-- `reloadCommand`: Toggle whether the `/reload` command works
-- `resetChunksCommand`: Toggle whether the `/resetchunks` command works
-- `sayCommand`: Toggle whether the `/say` command works
-- `scheduleCommand`: Toggle whether the `/schedule` command works
-- `scoreboardCommand`: Toggle whether the `/scoreboard` command works
-- `seedCommand`: Toggle whether the `/seed` command works
-- `setBlockCommand`: Toggle whether the `/setblock` command works
-- `setWorldSpawnCommand`: Toggle whether the `/setworldspawn` command works
-- `spawnPointCommand`: Toggle whether the `/spawnpoint` command works
-- `spectateCommand`: Toggle whether the `/spectate` command works
-- `spreadPlayersCommand`: Toggle whether the `/spreadplayers` command works
-- `stopSoundCommand`: Toggle whether the `/stopsound` command works
-- `summonCommand`: Toggle whether the `/summon` command works
-- `tagCommand`: Toggle whether the `/tag` command works
-- `teamCommand`: Toggle whether the `/team` command works
-- `teamMsgCommand`: Toggle whether the `/teams` command works
-- `teleportCommand`: Toggle whether the `/teleport` command works
-- `tellRawCommand`: Toggle whether the `/tellraw` command works
-- `timeCommand`: Toggle whether the `/time` command works
-- `titleCommand`: Toggle whether the `/title` command works
-- `triggerCommand`: Toggle whether the `/trigger` command works
-- `weatherCommand`: Toggle whether the `/weather` command works
-- `worldBorderCommand`: Toggle whether the `/worldborder` command works
+- `commandsEnabled`: Whether commands are enabled
+- `advancementCommand`: Toggle the `/advancement` command
+- `attributeCommand`: Toggle the `/attribute` command
+- `bossBarCommand`: Toggle the `/bossbar` command
+- `chaseCommand`: Toggle the `/chase` command
+- `clearCommand`: Toggle the `/clear` command
+- `cloneCommand`: Toggle the `/clone` command
+- `datapackCommand`: Toggle the `/datapack` command
+- `dataCommand`: Toggle the `/data` command
+- `difficultyCommand`: Toggle the `/difficulty` command
+- `effectCommand`: Toggle the `/effect` command
+- `enchantCommand`: Toggle the `/enchant` command
+- `executeCommand`: Toggle the `/execute` command
+- `experienceCommand`: Toggle the `/experience` command
+- `fillCommand`: Toggle the `/fill` command
+- `forceLoadCommand`: Toggle the `/forceload` command
+- `functionCommand`: Toggle the `/function` command
+- `gameModeCommand`: Toggle the `/gamemode` command
+- `giveCommand`: Toggle the `/give` command
+- `helpCommand`: Toggle the `/help` command
+- `itemCommand`: Toggle the `/item` command
+- `jfrCommand`: Toggle the `/jfr` command
+- `kickCommand`: Toggle the `/kick` command
+- `killCommand`: Toggle the `/kill` command
+- `listCommand`: Toggle the `/list` command
+- `locateCommand`: Toggle the `/locate` command
+- `lootCommand`: Toggle the `/loot` command
+- `meCommand`: Toggle the `/me` command
+- `messageCommand`: Toggle the `/msg` command
+- `particleCommand`: Toggle the `/particle` command
+- `placeCommand`: Toggle the `/place` command
+- `playSoundCommand`: Toggle the `/playsound` command
+- `publishCommand`: Toggle the `/publish` command
+- `raidCommand`: Toggle the `/raid` command
+- `recipeCommand`: Toggle the `/recipe` command
+- `reloadCommand`: Toggle the `/reload` command
+- `resetChunksCommand`: Toggle the `/resetchunks` command
+- `sayCommand`: Toggle the `/say` command
+- `scheduleCommand`: Toggle the `/schedule` command
+- `scoreboardCommand`: Toggle the `/scoreboard` command
+- `seedCommand`: Toggle the `/seed` command
+- `setBlockCommand`: Toggle the `/setblock` command
+- `setWorldSpawnCommand`: Toggle the `/setworldspawn` command
+- `spawnPointCommand`: Toggle the `/spawnpoint` command
+- `spectateCommand`: Toggle the `/spectate` command
+- `spreadPlayersCommand`: Toggle the `/spreadplayers` command
+- `stopSoundCommand`: Toggle the `/stopsound` command
+- `summonCommand`: Toggle the `/summon` command
+- `tagCommand`: Toggle the `/tag` command
+- `teamCommand`: Toggle the `/team` command
+- `teamMsgCommand`: Toggle the `/teams` command
+- `teleportCommand`: Toggle the `/teleport` command
+- `tellRawCommand`: Toggle the `/tellraw` command
+- `timeCommand`: Toggle the `/time` command
+- `titleCommand`: Toggle the `/title` command
+- `triggerCommand`: Toggle the `/trigger` command
+- `weatherCommand`: Toggle the `/weather` command
+- `worldBorderCommand`: Toggle the `/worldborder` command
 
 <br> **The following commands only work on dedicated servers:** <br>
 
-- `banDedicatedCommand`: Toggle whether the `/ban` command works on dedicated servers
-- `banIpDedicatedCommand`: Toggle whether the `/ban-ip` command works on dedicated servers
-- `banListDedicatedCommand`: Toggle whether the `/banlist` command works on dedicated servers
-- `deOpDedicatedCommand`: Toggle whether the `/deop` command works on dedicated servers
-- `opDedicatedCommand`: Toggle whether the `/op` command works on dedicated servers
-- `pardonDedicatedCommand`: Togglethe `/pardon` command works on dedicated servers
-- `pardonIpDedicatedCommand`: Toggle whether the `/pardon-ip` command works on dedicated servers
-- `perfDedicatedCommand`: Toggle whether the `/perf` command works on dedicated servers
-- `saveAllDedicatedCommand`: Toggle whether the `/save-all` command works on dedicated servers
-- `saveOffDedicatedCommand`: Toggle whether the `/save-off` command works on dedicated servers
-- `saveOnDedicatedCommand`: Toggle whether the `/save-on` command works on dedicated servers
-- `setIdleTimeoutDedicatedCommand`: Toggle whether the `/setidletimeout` command works on dedicated servers
-- `stopDedicatedCommand`: Toggle whether the `/stop` command works on dedicated servers
-- `whitelistDedicatedCommand`: Toggle whether the `/whitelist` command works on dedicated servers
+- `banDedicatedCommand`: Toggle the `/ban` command on dedicated servers
+- `banIpDedicatedCommand`: Toggle the `/ban-ip on dedicated servers` command
+- `banListDedicatedCommand`: Toggle the `/banlist` command on dedicated servers
+- `deOpDedicatedCommand`: Toggle the `/deop` command on dedicated servers
+- `opDedicatedCommand`: Toggle the `/op` command on dedicated servers
+- `pardonDedicatedCommand`: Toggle the `/pardon` command on dedicated servers
+- `pardonIpDedicatedCommand`: Toggle the `/pardon-ip on dedicated servers` command
+- `perfDedicatedCommand`: Toggle the `/perf` command on dedicated servers
+- `saveAllDedicatedCommand`: Toggle the `/save-all on dedicated servers` command
+- `saveOffDedicatedCommand`: Toggle the `/save-off on dedicated servers` command
+- `saveOnDedicatedCommand`: Toggle the `/save-on on dedicated servers` command
+- `setIdleTimeoutDedicatedCommand`: Toggle the `/setidletimeout` command on dedicated servers
+- `stopDedicatedCommand`: Toggle the `/stop` command on dedicated servers
+- `whitelistDedicatedCommand`: Toggle the `/whitelist` command on dedicated servers
 
 ## Fluid GameRules
 
-This mod has many gamerules for changing different properties of vanilla fluids.
-
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinWaterFluid.java).
-- `waterReachesFar`: Whether or not water can reach up to 8 blocks, or only up to 4 (default `true`).
-- `waterFlowSpeed`: The speed at which water can flow (default `5`).
-- `infiniteWater`: Whether or not water can be made into an infinite source (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinLavaFluid.java).
-- `lavaReachesFar`: Whether or not lava can reach up to 8 blocks in the overworld/end, or only up to 4 (default `false`).
-- `lavaReachesFarInNether`: Whether or not lava can reach up to 8 blocks in the nether, or only up to 4 (default `true`).
-- `lavaFlowSpeed`: The speed at which lava can flow in the overworld/end (default `30`).
-- `lavaFlowSpeedNether`: The speed at which lava can flow in the nether (default `10`).
-- `infiniteLava`: Whether or not lava can be made into an infinite source (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinBucketItem.java).
-- `waterPlaceableInNether`: Whether or not water can be placed in the nether (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/fluids/MixinEntity.java).
-- `bubbleColumnsEnabled`: Whether or not bubble columns are enabled (default `true`).
+- `infiniteWater`: Toggle infinite water
+- `infiniteLava`: Toggle infinite lava
+- `waterReachesFar`: Whether water flows for 4 blocks or 8
+- `lavaReachesFar`: Whether lava flows for 4 blocks or 8
+- `lavaReachesFarInNether`: Whether lava flows for 4 blocks or 8 in the nether
+- `waterFlowSpeed`: How fast water flows
+- `lavaFlowSpeed`: How fast lava flows
+- `lavaFlowSpeedNether`: How fast lava flows in the nether
+- `waterPlaceableInNether`: Toggle placing water in the nether
+- `bubbleColumnsEnabled`: Toggle bubble columns
 
 ## Mob GameRules
 
-This mod adds gamerules for changing other properties of mobs, that don't fit into to the aforementioned categories.
+<br>
+
+- `curableZillagers`: Toggle zombie villager villager curing
+- `villagersConvertToZillagers`: Toggle villager -> zombie villager conversion
+- `villagersConvertToWitches`: Toggle villager -> witch conversion
+- `piglinsConvertToZiglins`: Toggle piglin -> zombified piglin conversion
+- `hoglinsConvertToZoglins`: Toggle hoglin -> zoglin conversion
+- `husksConvertToZombies`: Toggle husk -> zombie conversion
+- `zombiesConvertToDrowned`: Toggle zombie -> drowned conversion
+- `skeletonsConvertToStrays`: Toggle skeleton -> stray conversion
+- `pigsBreedWithWheat`: Whether pigs breed with carrots/potatoes/beetroot, or with wheat
+- `mobsBurnInSunlight`: Toggle some mobs burning in sunlight
+- `dragonFireballs`: Toggle dragon fireballs
+- `fireAspectIgnitesCreepers`: Toggle fire aspect igniting creepers
+
+## Mob Toggle GameRules
 
 <br>
 
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinZombieVillager.java).
-- `curableZillagers`: Toggle whether zombie villagers can be cured (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinZombie.java).
-- `villagersConvertToZillagers`: Toggle whether villagers *can* be converted into zombie villagers (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinVillager.java).
-- `villagersConvertToWitches`: Toggle whether villagers convert to witches when struck by lightning (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinAbstractPiglin.java).
-- `piglinsConvertToZiglins`: Toggle whether piglins convert to zombified piglins when put in the overworld (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinHoglin.java).
-- `hoglinsConvertToZoglins`: Toggle whether hoglins convert to zoglins when put in the overworld (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinHuskEntity.java).
-- `husksConvertToZombies`: Toggle whether husks convert into zombies when submerged in water (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinZombie.java).
-- `zombiesConvertToDrowned`: Toggle whether zombies convert into drowned when submerged in water (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinSkeleton.java).
-- `skeletonsConvertToStrays`: Toggle whether skeletons convert into strays when in powdered snow (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinAbstractVillager.java).
-- `infiniteTrading`: Toggle whether players can infinitely trade with villagers (default `false`).
-**If true, after trades lock up, close and reopen the villager gui to make them unlock again.**
-- `villagerTradingEnabled`: Toggle whether players can trade with villagers (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPiglinAi.java).
-- `piglinBarteringEnabled`: Toggle whether players can barter with piglins (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinWitherBoss.java).
-- `witherSpawns`: Toggle whether withers can spawn (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPig.java).
-- `pigsBreedWithWheat`: Toggle whether pigs breed with wheat like other mobs, or carrots/potatoes/beetroot like normal.
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinMob.java).
-- `mobsBurnInSunlight`: Toggle whether some hostile mobs burn in sunlight.
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinDragonStrafePlayerPhase.java).
-- `dragonFireballs`: Toggle whether the ender dragon can use its fireball breathing attack.
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/mob/MixinPlayer.java)
-- `fireAspectIgnitesCreepers`: Toggle whether the fire aspect enchantment ignites creepers to explode when hit.
+- `allaysEnabled`: Toggle allays being enabled (existing allays will disappear).
+- `batsEnabled`: Toggle bats being enabled (existing bats will disappear).
+- `catsEnabled`: Toggle cats being enabled (existing cats will disappear).
+- `chickensEnabled`: Toggle chickens being enabled (existing chickens will disappear).
+- `codsEnabled`: Toggle cod being enabled (existing cods will disappear).
+- `cowsEnabled`: Toggle cows being enabled (existing cows will disappear).
+- `donkeysEnabled`: Toggle donkeys being enabled (existing donkeys will disappear).
+- `foxesEnabled`: Toggle foxes being enabled (existing foxes will disappear).
+- `frogsEnabled`: Toggle frogs being enabled (existing frogs will disappear).
+- `horsesEnabled`: Toggle horses being enabled (existing horses will disappear).
+- `mooshroomsEnabled`: Toggle mooshrooms being enabled (existing mooshrooms will disappear).
+- `mulesEnabled`: Toggle mules being enabled (existing mules will disappear).
+- `ocelotsEnabled`: Toggle ocelots being enabled (existing ocelots will disappear).
+- `parrotsEnabled`: Toggle parrots being enabled (existing parrots will disappear).
+- `pigsEnabled`: Toggle pigs being enabled (existing pigs will disappear).
+- `pufferfishEnabled`: Toggle pufferfish being enabled (existing pufferfish will disappear).
+- `rabbitsEnabled`: Toggle rabbits being enabled (existing rabbits will disappear).
+- `salmonsEnabled`: Toggle salmons being enabled (existing salmons will disappear).
+- `sheepEnabled`: Toggle sheep being enabled (existing sheep will disappear).
+- `skeletonHorsesEnabled`: Toggle skeleton horses spawning being enabled (existing skeleton horses will disappear).
+- `snowGolemsEnabled`: Toggle snow golems being enabled (existing snow golems will disappear).
+- `squidsEnabled`: Toggle squids being enabled (existing squids will disappear).
+- `stridersEnabled`: Toggle striders being enabled (existing striders will disappear).
+- `tadpolesEnabled`: Toggle tadpoles being enabled (existing tadpoles will disappear).
+- `tropicalFishEnabled`: Toggle tropical fish being enabled (existing tropical fish will disappear).
+- `turtlesEnabled`: Toggle turtles being enabled (existing turtles will disappear).
+- `villagersEnabled`: Toggle villagers being enabled (existing villagers will disappear).
+- `wanderingTradersEnabled`: Toggle wandering traders being enabled (existing wandering traders will disappear).
+- `beesEnabled`: Toggle bees being enabled (existing bees will disappear).
+- `caveSpidersEnabled`: Toggle cave spiders being enabled (existing cave spiders will disappear).
+- `dolphinsEnabled`: Toggle dolphins being enabled (existing dolphins will disappear).
+- `endermenEnabled`: Toggle endermen being enabled (existing endermen will disappear).
+- `goatsEnabled`: Toggle goats being enabled (existing goats will disappear).
+- `ironGolemsEnabled`: Toggle iron golems being enabled (existing iron golems will disappear).
+- `llamasEnabled`: Toggle llamas being enabled (existing llamas will disappear).
+- `pandasEnabled`: Toggle pandas being enabled (existing pandas will disappear).
+- `piglinsEnabled`: Toggle piglins being enabled (existing piglins will disappear).
+- `polarBearsEnabled`: Toggle polar bears being enabled (existing polar bears will disappear).
+- `spidersEnabled`: Toggle spiders being enabled (existing spiders will disappear).
+- `traderLlamasEnabled`: Toggle trader llamas being enabled (existing trader llamas will disappear).
+- `wolvesEnabled`: Toggle wolves being enabled (existing wolves will disappear).
+- `zombifiedPiglinsEnabled`: Toggle zombified piglins being enabled (existing zombified piglins will disappear).
+- `blazesEnabled`: Toggle blazes being enabled (existing blazes will disappear).
+- `creepersEnabled`: Toggle creepers being enabled (existing creepers will disappear).
+- `drownedEnabled`: Toggle drowned being enabled (existing drowned will disappear).
+- `elderGuardiansEnabled`: Toggle elder guardians being enabled (existing elder guardians will disappear).
+- `endermitesEnabled`: Toggle endermites being enabled (existing endermites will disappear).
+- `evokersEnabled`: Toggle evokers being enabled (existing evokers will disappear).
+- `ghastsEnabled`: Toggle ghasts being enabled (existing ghasts will disappear).
+- `guardiansEnabled`: Toggle guardians being enabled (existing guardians will disappear).
+- `hoglinsEnabled`: Toggle hoglins being enabled (existing hoglins will disappear).
+- `husksEnabled`: Toggle husks being enabled (existing husks will disappear).
+- `magmaCubesEnabled`: Toggle magma cubes being enabled (existing magma cubes will disappear).
+- `phantomsEnabled`: Toggle phantoms being enabled (existing phantoms will disappear).
+- `piglinBrutesEnabled`: Toggle piglin brutes being enabled (existing piglin brutes will disappear).
+- `pillagersEnabled`: Toggle pillagers being enabled (existing pillagers will disappear).
+- `ravagersEnabled`: Toggle ravagers being enabled (existing ravagers will disappear).
+- `shulkersEnabled`: Toggle shulkers being enabled (existing shulkers will disappear).
+- `silverfishEnabled`: Toggle silverfish being enabled (existing silverfish will disappear).
+- `skeletonsEnabled`: Toggle skeletons being enabled (existing skeletons will disappear).
+- `slimesEnabled`: Toggle slimes being enabled (existing slimes will disappear).
+- `straysEnabled`: Toggle strays being enabled (existing strays will disappear).
+- `vexesEnabled`: Toggle vexes being enabled (existing vexes will disappear).
+- `vindicatorsEnabled`: Toggle vindicators being enabled (existing vindicators will disappear).
+- `wardensEnabled`: Toggle wardens being enabled (existing wardens will disappear).
+- `witchesEnabled`: Toggle witches being enabled (existing witches will disappear).
+- `witherSkeletonsEnabled`: Toggle wither skeletons being enabled (existing wither skeletons will disappear).
+- `zoglinsEnabled`: Toggle zoglins being enabled (existing zoglins will disappear).
+- `zombiesEnabled`: Toggle zombie being enabled (existing zombies will disappear).
+- `zombieVillagersEnabled`: Toggle zombie villagers being enabled (existing zombie villagers will disappear).
+- `dragonsEnabled`: Toggle ender dragons being enabled (existing dragons will disappear)
+- `withersEnabled`: Toggle withers being enabled (existing withers will disappear)
 
 ## Effect GameRules
 
-This mod adds gamerules for toggling all status effects, e.g. from potions or mobs. All effects are enabled by default.
-
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/effects/MixinLivingEntity.java).
-- `effectsEnabled`: Whether or not effects are enabled.
-- `absorptionEffect`: Whether or not the absorption effect works.
-- `badOmenEffect`: Whether or not the bad omen effect works.
-- `blindnessEffect`: Whether or not the blindness effect works.
-- `conduitPowerEffect`: Whether or not the conduit power effect works.
-- `darknessEffect`: Whether or not the darkness effect works.
-- `dolphinsGraceEffect`: Whether or not the dolphins grace effect works.
-- `fireResistanceEffect`: Whether or not the fire resistance effect works.
-- `glowingEffect`: Whether or not the glowing effect works.
-- `hasteEffect`: Whether or not the haste effect works.
-- `healthBoostEffect`: Whether or not the health boost effect works.
-- `hungerEffect`: Whether or not the hunger effect works.
-- `instantDamageEffect`: Whether or not the instant damage effect works.
-- `instantHealthEffect`: Whether or not the instant health effect works.
-- `invisibilityEffect`: Whether or not the invisibility effect works.
-- `jumpBoostEffect`: Whether or not the jump boost effect works.
-- `levitationEffect`: Whether or not the levitation effect works.
-- `luckEffect`: Whether or not the luck effect works.
-- `miningFatigueEffect`: Whether or not the mining fatigue effect works.
-- `nauseaEffect`: Whether or not the nausea effect works.
-- `nightVisionEffect`: Whether or not the night vision effect works.
-- `poisonEffect`: Whether or not the poison effect works.
-- `regenerationEffect`: Whether or not the regeneration effect works.
-- `resistanceEffect`: Whether or not the resistance effect works.
-- `saturationEffect`: Whether or not the saturation effect works.
-- `slownessEffect`: Whether or not the slowness effect works.
-- `slowFallingEffect`: Whether or not the slow falling effect works.
-- `speedEffect`: Whether or not the speed effect works.
-- `strengthEffect`: Whether or not the strength effect works.
-- `unluckEffect`: Whether or not the unlucky effect works.
-- `waterBreathingEffect`: Whether or not the water breathing effect works.
-- `weaknessEffect`: Whether or not the weakness effect works.
-- `witherEffect`: Whether or not the wither effect works.
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/effects/MixinMilkBucketItem.java).
-- `milkClearsEffects`: Whether or not milk clears effects.
+- `effectsEnabled`: Whether effects are enabled
+- `absorptionEffect`: Toggle the absorption effect
+- `badOmenEffect`: Toggle the bad omen effect
+- `blindnessEffect`: Toggle the blindness effect
+- `conduitPowerEffect`: Toggle the conduit power effect
+- `darknessEffect`: Toggle the darkness effect
+- `dolphinsGraceEffect`: Toggle the dolphins grace effect
+- `fireResistanceEffect`: Toggle the fire resistance effect
+- `glowingEffect`: Toggle the glowing effect
+- `hasteEffect`: Toggle the haste effect
+- `healthBoostEffect`: Toggle the health boost effect
+- `hungerEffect`: Toggle the hunger effect
+- `instantDamageEffect`: Toggle the instant damage effect
+- `instantHealthEffect`: Toggle the instant health effect
+- `invisibilityEffect`: Toggle the invisibility effect
+- `jumpBoostEffect`: Toggle the jump boost effect
+- `levitationEffect`: Toggle the levitation effect
+- `luckEffect`: Toggle the luck effect
+- `miningFatigueEffect`: Toggle the mining fatigue effect
+- `nauseaEffect`: Toggle the nausea effect
+- `nightVisionEffect`: Toggle the night vision effect
+- `poisonEffect`: Toggle the poison effect
+- `regenerationEffect`: Toggle the regeneration effect
+- `resistanceEffect`: Toggle the resistance effect
+- `saturationEffect`: Toggle the saturation effect
+- `slownessEffect`: Toggle the slowness effect
+- `slowFallingEffect`: Toggle the slow falling effect
+- `speedEffect`: Toggle the speed effect
+- `strengthEffect`: Toggle the strength effect
+- `unluckEffect`: Toggle the unlucky effect
+- `waterBreathingEffect`: Toggle the water breathing effect
+- `weaknessEffect`: Toggle the weakness effect
+- `witherEffect`: Toggle the wither effect
 
 ## Enchantment GameRules
 
-This mod adds gamerules for toggling all enchantments. All enchantments are enabled by default.
+<br>
+
+- `enchantmentsEnabled`: Whether enchantments are enabled
+- `aquaAffinityEnchantment`: Toggle the aqua affinity enchantment
+- `baneOfArthropodsEnchantment`: Toggle the bane of arthropods enchantment
+- `blastProtectionEnchantment`: Toggle the blast protection enchantment
+- `channelingEnchantment`: Toggle the channeling enchantment
+- `depthStriderEnchantment`: Toggle the depth strider enchantment
+- `efficiencyEnchantment`: Toggle the efficiency enchantment
+- `featherFallingEnchantment`: Toggle the feather falling enchantment
+- `fireAspectEnchantment`: Toggle the fire aspect enchantment
+- `fireProtectionEnchantment`: Toggle the fire protection enchantment
+- `flameEnchantment`: Toggle the flame enchantment
+- `fortuneEnchantment`: Toggle the fortune enchantment
+- `frostWalkerEnchantment`: Toggle the frost walker enchantment
+- `impalingEnchantment`: Toggle the impaling enchantment
+- `infinityEnchantment`: Toggle the infinity enchantment
+- `knockbackEnchantment`: Toggle the knockback enchantment
+- `lootingEnchantment`: Toggle the looting enchantment
+- `loyaltyEnchantment`: Toggle the loyalty enchantment
+- `luckOfTheSeaEnchantment`: Toggle the luck of the sea enchantment
+- `lureEnchantment`: Toggle the lure enchantment
+- `mendingEnchantment`: Toggle the mending enchantment
+- `multishotEnchantment`: Toggle the multishot enchantment
+- `piercingEnchantment`: Toggle the piercing enchantment
+- `powerEnchantment`: Toggle the power enchantment
+- `projectileProtectionEnchantment`: Toggle the projectile protection enchantment
+- `protectionEnchantment`: Toggle the protection enchantment
+- `punchEnchantment`: Toggle the punch enchantment
+- `quickChargeEnchantment`: Toggle the quick charge enchantment
+- `respirationEnchantment`: Toggle the respiration enchantment
+- `riptideEnchantment`: Toggle the riptide enchantment
+- `sharpnessEnchantment`: Toggle the sharpness enchantment
+- `silkTouchEnchantment`: Toggle the silk touch enchantment
+- `smiteEnchantment`: Toggle the smite enchantment
+- `soulSpeedEnchantment`: Toggle the soul speed enchantment
+- `sweepingEnchantment`: Toggle the sweeping enchantment
+- `swiftSneakEnchantment`: Toggle the swift sneak enchantment
+- `thornsEnchantment`: Toggle the thorns enchantment
+- `unbreakingEnchantment`: Toggle the unbreaking enchantment
+- `bindingCurse`: Toggle binding the curse
+- `vanishingCurse`: Toggle the vanishing curse
+- `bootEnchantmentConflicts`: Toggle depth strider and frost walker conflicting
+- `bowEnchantmentConflicts`: Toggle infinity and mending conflicting
+- `crossbowEnchantmentConflicts`: Toggle multishot and piercing conflicting
+- `damageEnchantmentConflicts`: Toggle sharpness, smite, and bane of arthropods conflicting
+- `miningEnchantmentConflicts`: Toggle fortune and silk touch conflicting
+- `protectionEnchantmentConflicts`: Toggle the protection enchantments conflicting
+- `tridentEnchantmentConflicts`: Toggle riptide conflicting with loyalty and channeling
+
+## Worldgen GameRules
 
 <br>
 
-- The source code for the following gamerules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/enchantments/MixinEnchantmentHelper.java).
-- `enchantmentsEnabled`: Whether or not enchantments are enabled.
-- `aquaAffinityEnchantment`: Whether or not the aqua affinity enchantment is enabled.
-- `baneOfArthropodsEnchantment`: Whether or not the bane of arthropods enchantment is enabled.
-- `blastProtectionEnchantment`: Whether or not the blast protection enchantment is enabled.
-- `channelingEnchantment`: Whether or not the channeling enchantment is enabled.
-- `depthStriderEnchantment`: Whether or not the depth strider enchantment is enabled.
-- `efficiencyEnchantment`: Whether or not the efficiency enchantment is enabled.
-- `featherFallingEnchantment`: Whether or not the feather falling enchantment is enabled.
-- `fireAspectEnchantment`: Whether or not the fire aspect enchantment is enabled.
-- `fireProtectionEnchantment`: Whether or not the fire protection enchantment is enabled.
-- `flameEnchantment`: Whether or not the flame enchantment is enabled.
-- `fortuneEnchantment`: Whether or not the fortune enchantment is enabled.
-- `frostWalkerEnchantment`: Whether or not the frost walker enchantment is enabled.
-- `impalingEnchantment`: Whether or not the impaling enchantment is enabled.
-- `infinityEnchantment`: Whether or not the infinity enchantment is enabled.
-- `knockbackEnchantment`: Whether or not the knockback enchantment is enabled.
-- `lootingEnchantment`: Whether or not the looting enchantment is enabled.
-- `loyaltyEnchantment`: Whether or not the loyalty enchantment is enabled.
-- `luckOfTheSeaEnchantment`: Whether or not the luck of the sea enchantment is enabled.
-- `lureEnchantment`: Whether or not the lure enchantment is enabled.
-- `mendingEnchantment`: Whether or not the mending enchantment is enabled.
-- `multishotEnchantment`: Whether or not the multishot enchantment is enabled.
-- `piercingEnchantment`: Whether or not the piercing enchantment is enabled.
-- `powerEnchantment`: Whether or not the power enchantment is enabled.
-- `projectileProtectionEnchantment`: Whether or not the projectile protection enchantment is enabled.
-- `protectionEnchantment`: Whether or not the protection enchantment is enabled.
-- `punchEnchantment`: Whether or not the punch enchantment is enabled.
-- `quickChargeEnchantment`: Whether or not the quick charge enchantment is enabled.
-- `respirationEnchantment`: Whether or not the respiration enchantment is enabled.
-- `riptideEnchantment`: Whether or not the riptide enchantment is enabled.
-- `sharpnessEnchantment`: Whether or not the sharpness enchantment is enabled.
-- `silkTouchEnchantment`: Whether or not the silk touch enchantment is enabled.
-- `smiteEnchantment`: Whether or not the smite enchantment is enabled.
-- `soulSpeedEnchantment`: Whether or not the soul speed enchantment is enabled.
-- `sweepingEnchantment`: Whether or not the sweeping enchantment is enabled.
-- `swiftSneakEnchantment`: Whether or not the swift sneak enchantment is enabled.
-- `thornsEnchantment`: Whether or not the thorns enchantment is enabled.
-- `unbreakingEnchantment`: Whether or not the unbreaking enchantment is enabled.
-- `bindingCurse`: Whether or not the binding curse is enabled.
-- `vanishingCurse`: Whether or not the vanishing curse is enabled.
-- The source code for the following gamerules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/enchantments/enchantment_conflicts).
-- `bootEnchantmentConflicts`: Toggle conflicts between depth strider and frost walker.
-- `bowEnchantmentConflicts`: Toggle conflicts between infinity and mending.
-- `crossbowEnchantmentConflicts`: Toggle conflicts between multishot and piercing.
-- `damageEnchantmentConflicts`: Toggle conflicts between sharpness, smite, and bane of arthropods.
-- `miningEnchantmentConflicts`: Toggle conflicts between fortune and silk touch.
-- `protectionEnchantmentConflicts`: Toggle conflicts between protection, blast protection, fire protection, and projectile protection.
-- `tridentEnchantmentConflicts`: Toggle conflicts between riptide and loyalty/channeling.
+- `ancientCityGeneration`: Toggle ancient city generation
+- `bastionRemnantGeneration`: Toggle bastion remnant generation
+- `buriedTreasureGeneration`: Toggle buried treasure generation
+- `desertPyramidGeneration`: Toggle desert pyramid generation
+- `endCityGeneration`: Toggle end city generation
+- `endSpikeGeneration`: Toggle obsidian end spike generation
+- `fortressGeneration`: Toggle fortress generation
+- `iglooGeneration`: Toggle igloo generation
+- `junglePyramidGeneration`: Toggle jungle pyramid generation
+- `mansionGeneration`: Toggle woodland mansion generation
+- `mineshaftGeneration`: Toggle mineshaft generation
+- `monumentGeneration`: Toggle ocean monument generation
+- `netherFossilGeneration`: Toggle nether fossil generation
+- `oceanRuinGeneration`: Toggle ocean ruin generation
+- `pillagerOutpostGeneration`: Toggle pillager outpost generation
+- `ruinedPortalGeneration`: Toggle ruined portal generation
+- `shipwreckGeneration`: Toggle shipwreck generation
+- `strongholdGeneration`: Toggle stronghold generation
+- `swampHutGeneration`: Toggle witch hut generation
+- `villageGeneration`: Toggle village generation
+- `endVegetation`: Toggle end vegetation generation
+- `netherVegetation`: Toggle nether vegetation generation
+- `oceanVegetation`: Toggle ocean vegetation generation
+- `overworldVegetation`: Toggle overworld vegetation generation
+- `undergroundVegetation`: Toggle underground vegetation generation
+- `amethystGeodeGeneration`: Toggle amethyst geode generation
+- `basaltBlackstoneGeneration`: Toggle basalt/blackstone generation in the nether
+- `desertWellGeneration`: Toggle desert well generation
+- `dripstoneGeneration`: Toggle dripstone generation in caves
+- `dungeonGeneration`: Toggle dungeon generation
+- `endFeaturesGeneration`: Toggle end feature generation
+- `fossilGeneration`: Toggle fossil generation
+- `glowstoneGeneration`: Toggle glowstone generation
+- `iceGeneration`: Toggle icebergs and ice spike generation
+- `lavaLakeGeneration`: Toggle lava lake generation
+- `magmaGeneration`: Toggle magma block generation in the nether
+- `netherFireGeneration`: Toggle fire generation in the nether
+- `netherOreGeneration`: Toggle ore generation in the nether
+- `oceanFloorGeneration`: Toggle ocean floor generation
+- `oreGeneration`: Toggle ore generation
+- `sculkGeneration`: Toggle skulk vein/patch generation
+- `springGeneration`: Toggle spring generation
+- `treeGeneration`: Toggle tree generation
+- `endPillarCageGeneration`: Toggle obsidian pillar cage generation
+- `removeOverworldBiomes`: Toggle removal of overworld biomes
+- `removeNetherBiomes`: Toggle removal of nether biomes
+- `removeEndBiomes`: Toggle removal of end biomes
 
-## WorldGen GameRules
-
-This mod adds gamerules for toggling all structures and generation features. All structures and features are enabled by default.
+## Player GameRules
 
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinMinecraftServer.java).
-- `ancientCityGeneration`: Whether or not to allow ancient cities to generate.
-- `bastionRemnantGeneration`: Whether or not to allow bastion remnants to generate.
-- `buriedTreasureGeneration`: Whether or not to allow buried treasure to generate.
-- `desertPyramidGeneration`: Whether or not to allow desert pyramids to generate.
-- `endCityGeneration`: Whether or not to allow end cities to generate.
-- `endSpikeGeneration`: Whether or not to allow obsidian end spikes to generate.
-- `fortressGeneration`: Whether or not to allow fortresses to generate.
-- `iglooGeneration`: Whether or not to allow igloos to generate.
-- `junglePyramidGeneration`: Whether or not to allow jungle pyramids to generate.
-- `mansionGeneration`: Whether or not to allow woodland mansions to generate.
-- `mineshaftGeneration`: Whether or not to allow mineshafts to generate.
-- `monumentGeneration`: Whether or not to allow ocean monuments to generate.
-- `netherFossilGeneration`: Whether or not to allow nether fossils to generate.
-- `oceanRuinGeneration`: Whether or not to allow ocean ruins to generate.
-- `pillagerOutpostGeneration`: Whether or not to allow pillager outposts to generate.
-- `ruinedPortalGeneration`: Whether or not to allow ruined portals to generate.
-- `shipwreckGeneration`: Whether or not to allow shipwrecks to generate.
-- `strongholdGeneration`: Whether or not to allow strongholds to generate.
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinBiomeGenerationSettings.java) and [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinSpikeFeature%24EndSpike.java).
-- `endVegetation`: Whether or not to allow end vegetation to generate.
-- `netherVegetation`: Whether or not to allow nether vegetation to generate.
-- `oceanVegetation`: Whether or not to allow ocean vegetation to generate.
-- `overworldVegetation`: Whether or not to allow overworld vegetation to generate.
-- `undergroundVegetation`: Whether or not to allow underground vegetation to generate.
-- `amethystGeodeGeneration`: Whether or not to allow amethyst geodes to generate.
-- `basaltBlackstoneGeneration`: Whether or not to allow basalt and blackstone to generate in the nether.
-- `desertWellGeneration`: Whether or not to allow desert wells to generate.
-- `dripstoneGeneration`: Whether or not to allow dripstone to generate in caves.
-- `dungeonGeneration`: Whether or not to allow dungeons to generate.
-- `endFeatures`: Whether or not to allow end features to generate.
-- `fossilGeneration`: Whether or not to allow fossils to generate.
-- `glowstoneGeneration`: Whether or not to allow glowstone to generate.
-- `iceGeneration`: Whether or not to allow icebergs and ice spikes to generate.
-- `lavaLakeGeneration`: Whether or not to allow lava lakes to generate.
-- `magmaGeneration`: Whether or not to allow magma veins to generate.
-- `netherFireGeneration`: Whether or not to allow fire to generate in the nether.
-- `netherOreGeneration`: Whether or not to allow ores to generate in the nether.
-- `oceanFloorGeneration`: Whether or not to allow ocean floors to generate.
-- `oreGeneration`: Whether or not to allow ores to generate.
-- `sculkGeneration`: Whether or not to allow sculk patches to generate.
-- `springGeneration`: Whether or not to allow springs to generate.
-- `treeGeneration`: Whether or not to allow trees to generate.
-- `wellGeneration`: Whether or not to allow desert wells to generate.
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinServerLevel.java).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinSpikeFeature%24EndSpike.java).
-- `endPillarCageGeneration`: Whether or not to allow iron bar cages to generate on two of the obsidian pillars.
-- The of source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/worldgen/MixinMinecraftServer.java)
-- `removeOverworldBiomes`: Toggling this on uses datapacks to keep only the plains and ocean biomes in the overworld.
-- `removeNetherBiomes`: Toggling this on uses datapacks to keep only the nether wastes biome in the overworld.
-- `removeEndBiomes`: Toggling this on uses datapacks to keep only the main end island biome in the end, removing chorus plant biomes.
+- `playerCanBeOnFire`: Whether players can be on fire
+- `playerCanSprint`: Whether players can sprint
+- `playerCanCrouch`: Whether players can crouch
+- `playerCanSwim`: Whether players can swim
+- `playerCanJump`: Whether players can jump
+- `playerCanBeInvisible`: Whether players can be invisible
 
-## Player Gamerules
-
-This mod adds gamerules to toggle player actions.
+## Redstone GameRules
 
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/player/MixinEntity.java)
-- `playerCanBeOnFire`: Whether or not players can be on fire.
-- `playerCanSprint`: Whether or not players can sprint.
-- `playerCanCrouch`: Whether or not players can crouch. This includes crouching to stop slime block bouncing, and to hide nametags, etc.
-- `playerCanSwim`: Whether or not players can swim.
-- `playerCanJump`: Whether or not players can jump.
-- `playerCanBeInvisible`: Whether or not players can be invisible. This does not include crouching to hide nametag.
+- `repeaterBaseDelay`: Delay of a repeater per level
+- `repeaterSignal`: Signal strength of a repeater
+- `comparatorBaseDelay`: Delay of a comparator
+- `comparatorEnabled`: Toggle comparators being enabled
+- `redstoneTorchEnabled`: Toggle redstone torches being enabled
+- `redstoneWireEnabled`: Toggle redstone wire being enabled
+- `dropperEnabled`: Toggle droppers being enabled
+- `dispenserEnabled`: Toggle dispensers being enabled
+- `daylightSensorEnabled`: Toggle daylight sensors being enabled
+- `woodButtonPressDuration`: Time to press a wooden button
+- `stoneButtonPressDuration`: Time to press a stone button
+- `buttonEnabled`: Toggle buttons being enabled
+- `leverEnabled`: Toggle levers being enabled
+- `lightningRodEnabled`: Toggle lightning rods being enabled
+- `observerDelay`: Delay before observer activates
+- `observerDuration`: Duration of observer activation
+- `observerEnabled`: Toggle observers being enabled
+- `pressurePlateEnabled`: Toggle pressure plates being enabled
+- `targetBlockEnabled`: Toggle target blocks being enabled
+- `trappedChestEnabled`: Toggle trapped chests being enabled
+- `tripwireHookEnabled`: Toggle tripwire hooks being enabled
+- `pistonEnabled`: Toggle pistons being enabled
+- `sculkSensorEnabled`: Toggle sculk sensors being enabled
+- `pistonPushLimit`: The maximum number of blocks a piston can push
 
-
-## Redstone Gamerules
-
-This mod adds gamerules to toggle different redstone features.
+## AI GameRules
 
 <br>
 
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRepeaterBlock.java).
-- `repeaterBaseDelay`: The base delay of a repeater per level in gameticks (default `2`).
-- `repeaterSignal`: The signal strength that a repeater outputs (default `15`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinComparatorBlock.java).
-- `comparatorBaseDelay`: The delay that comparators have in gameticks (default `2`).
-- `comparatorEnabled`: Whether or not comparators can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRedstoneTorchBlock.java).
-- `redstoneTorchEnabled`: Whether or not redstone torches can power anything (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinRedStoneWireBlock.java).
-- `redstoneWireEnabled`: Whether or not redstone wire can power anything (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinDropperBlock.java).
-- `dropperEnabled`: Whether or not droppers can drop items (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinDispenserBlock.java).
-- `dispenserEnabled`: Whether or not dispensers can dispense items (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinDaylightDetectorBlock.java).
-- `daylightSensorEnabled`: Whether or not daylight sensors can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinButtonBlock.java).
-- `woodButtonPressDuration`: How long a wooden button stays pressed in gameticks (default `30`).
-- `stoneButtonPressDuration`: How long a stone button stays pressed in gameticks (default `20`).
-- `buttonEnabled`: Whether or not buttons can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinLeverBlock.java).
-- `leverEnabled`: Whether or not levers can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinLightningRodBlock.java).
-- `lightningRodEnabled`: Whether or not lightning rods can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinObserverBlock.java).
-- `observerDelay`: How long it takes for an observer to output a redstone signal in gameticks (default `2`).
-- `observerEnabled`: Whether or not an observer can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinPressurePlateBlock.java).
-- `pressurePlateEnabled`: Whether or not pressure plates can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinTargetBlock.java).
-- `targetBlockEnabled`: Whether or not target blocks can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinTrappedChestBlock.java).
-- `trappedChestEnabled`: Whether or not trapped chests can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinTripWireHookBlock.java).
-- `tripwireHookEnabled`: Whether or not tripwire hooks can output a redstone signal (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinPistonBaseBlock.java).
-- `pistonEnabled`: Whether or not pistons can extend and retract (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/redstone/MixinSculkSensorBlock.java).
+- `beeAi`: Toggle the AI of bees
+- `blazeAi`: Toggle the AI of blazes
+- `catAi`: Toggle the AI of cats
+- `dolphinAi`: Toggle the AI of dolphins
+- `drownedAi`: Toggle the AI of drowned
+- `endermanAi`: Toggle the AI of endermen
+- `fishAi`: Toggle the AI of fish
+- `foxAi`: Toggle the AI of foxes
+- `ghastAi`: Toggle the AI of ghasts
+- `golemAi`: Toggle the AI of iron golems
+- `guardianAi`: Toggle the AI of guardians
+- `llamaAi`: Toggle the AI of llamas
+- `ocelotAi`: Toggle the AI of ocelots
+- `pandaAi`: Toggle the AI of pandas
+- `parrotAi`: Toggle the AI of parrots
+- `phantomAi`: Toggle the AI of phantoms
+- `polarBearAi`: Toggle the AI of polar bear
+- `pufferfishAi`: Toggle the AI of pufferfish
+- `rabbitAi`: Toggle the AI of rabbits
+- `raiderAi`: Toggle the AI of raiders
+- `shulkerAi`: Toggle the AI of shulkers
+- `silverfishAi`: Toggle the AI of silverfish
+- `slimeAi`: Toggle the AI of slimes
+- `spiderAi`: Toggle the AI of spiders
+- `squidAi`: Toggle the AI of squids
+- `striderAi`: Toggle the AI of striders
+- `turtleAi`: Toggle the AI of turtles
+- `wolfAi`: Toggle the AI of wolves
+- `zombieAi`: Toggle the AI of zombies
 
+## Blocks GameRules
+
+<br>
+
+- `netherPortalsEnabled`: Toggle nether portals
+- `endPortalsEnabled`: Toggle end portals
+- `endGatewaysEnabled`: Toggle end gateways
+- `netherPortalCooldown`: Cooldown for nether portals before an entity can return
+- `cropTrampling`: Toggle crop trampling
+- `beaconsEnabled`: Toggle beacons applying effects
+- `conduitsEnabled`: Toggle conduits applying effects
+- `creativeSwordCanBreakBlocks`: Toggle swords breaking blocks in creative
+- `pushableBuddingAmethyst`: Toggle budding amethysts being pushable
+- `containerOpeningBlocked`: Toggle blocks/cats blocking container opening
+- `oldTnt`: Toggle old (alpha) tnt, i.e. light it by punching it
+- `defaultBlockFriction`: The friction of most blocks
+- `iceFriction`: The friction of ice
+- `slimeFriction`: The friction of slime
+- `defaultBlockSpeed`: The default speed of walking on blocks
+- `soulSandSpeed`: The speed of walking on soul sand
+- `honeyBlockSpeed`: The speed of walking on honey blocks
+- `defaultBlockJump`: The default jump on blocks
+- `honeyBlockJump`: The jump on honey blocks
+- `fillingCauldrons`: Toggle being able to fill cauldrons with water/lava/powdered snow, using buckets/bottles
+- `emptyingCauldrons`: Toggle being able to empty cauldrons using buckets/bottles
+- `cauldronsCleanLeatherArmour`: Toggle cauldrons cleaning dyed leather armour
+- `cauldronsCleanBanners`: Toggle cauldrons cleaning banners with patterns
+- `cauldronsCleanShulkerBoxes`: Toggle cauldrons cleaning dyed shulker boxes
+- `dripstoneFillsCauldrons`: Dripstone with lava/water fills cauldrons underneath
+- `precipitationFillsCauldrons`: Rain/snow fills cauldrons underneath
+- `anvilInteractions`: Toggle being able to use anvils
+- `barrelInteractions`: Toggle being able to open barrels
+- `beaconInteractions`: Toggle being able to use beacons
+- `bedInteractions`: Toggle being able to sleep in beds
+- `bellInteractions`: Toggle being able to ring bells
+- `blastFurnaceInteractions`: Toggle being able to smelt in blast furnaces
+- `brewingStandInteractions`: Toggle being able to brew potions in brewing stands
+- `buttonInteractions`: Toggle being able to press buttons
+- `cakeInteractions`: Toggle being able to eat cake
+- `campfireInteractions`: Toggle being able to cook on campfires
+- `cartographyTableInteractions`: Toggle being able to map in cartography tables
+- `chestInteractions`: Toggle being able to open chests
+- `commandBlockInteractions`: Toggle being able to use command blocks
+- `craftingTableInteractions`: Toggle being able to craft in crafting tables
+- `dispenserInteractions`: Toggle being able to open dispensers
+- `doorInteractions`: Toggle being able to open/close doors
+- `dragonEggInteractions`: Toggle being able to teleport dragon eggs
+- `dropperInteractions`: Toggle being able to open droppers
+- `enderChestInteractions`: Toggle being able to open hoppers
+- `furnaceInteractions`: Toggle being able to smelt in furnaces
+- `grindstoneInteractions`: Toggle being able to use grindstones
+- `hopperInteractions`: Toggle being able to open hoppers
+- `jigsawBlockInteractions`: Toggle being able to use jigsaw blocks
+- `jukeboxInteractions`: Toggle being able to play records in jukeboxes
+- `lecternInteractions`: Toggle being able to use books in lecterns
+- `loomInteractions`: Toggle being able to weave in looms
+- `noteblockInteractions`: Toggle being able to play noteblocks
+- `shulkerBoxInteractions`: Toggle being able to open shulker boxes
+- `smithingTableInteractions`: Toggle being able to upgrade in smithing tables
+- `smokerInteractions`: Toggle being able to cook in smokers
+- `stonecutterInteractions`: Toggle being able to cut stone in stonecutters
+- `structureBlockInteractions`: Toggle being able to use structure blocks
+- `trapdoorInteractions`: Toggle being able to open/close trapdoors
+
+## Food GameRules
+
+<br>
+
+- `oldHunger`: Toggle old (early beta) hunger
+- `appleNutrition`: How much hunger apples provide
+- `appleSaturation`: How much saturation apples provide
+- `bakedPotatoNutrition`: How much hunger baked potatoes provide
+- `bakedPotatoSaturation`: How much saturation baked potatoes provide
+- `beefNutrition`: How much hunger beef provides
+- `beefSaturation`: How much saturation beef provides
+- `beetrootNutrition`: How much hunger beetroot provides
+- `beetrootSaturation`: How much saturation beetroot provides
+- `beetrootSoupNutrition`: How much hunger beetroot soup provides
+- `beetrootSoupSaturation`: How much saturation beetroot soup provides
+- `breadNutrition`: How much hunger bread provides
+- `breadSaturation`: How much saturation bread provides
+- `carrotNutrition`: How much hunger carrots provide
+- `carrotSaturation`: How much saturation carrots provide
+- `chickenNutrition`: How much hunger chicken provides
+- `chickenSaturation`: How much saturation chicken provides
+- `chorusFruitNutrition`: How much hunger chorus fruits provide
+- `chorusFruitSaturation`: How much saturation chorus fruits provide
+- `codNutrition`: How much hunger cod provides
+- `codSaturation`: How much saturation cod provides
+- `cookedBeefNutrition`: How much hunger cooked beef provides
+- `cookedBeefSaturation`: How much saturation cooked beef provides
+- `cookedChickenNutrition`: How much hunger cooked chicken provides
+- `cookedChickenSaturation`: How much saturation cooked chicken provides
+- `cookedCodNutrition`: How much hunger cooked cod provides
+- `cookedCodSaturation`: How much saturation cooked cod provides
+- `cookedMuttonNutrition`: How much hunger cooked mutton provides
+- `cookedMuttonSaturation`: How much saturation cooked mutton provides
+- `cookedPorkchopNutrition`: How much hunger cooked porkchops provide
+- `cookedPorkchopSaturation`: How much saturation cooked porkchops provide
+- `cookedRabbitNutrition`: How much hunger cooked rabbit provides
+- `cookedRabbitSaturation`: How much saturation cooked rabbit provides
+- `cookedSalmonNutrition`: How much hunger cooked salmon provides
+- `cookedSalmonSaturation`: How much saturation cooked salmon provides
+- `cookieNutrition`: How much hunger cookies provide
+- `cookieSaturation`: How much saturation cookies provide
+- `driedKelpNutrition`: How much hunger dried kelp provides
+- `driedKelpSaturation`: How much saturation dried kelp provides
+- `enchantedGoldenAppleNutrition`: How much hunger enchanted golden apples provide
+- `enchantedGoldenAppleSaturation`: How much saturation enchanted golden apples provide
+- `goldenAppleNutrition`: How much hunger golden apples provide
+- `goldenAppleSaturation`: How much saturation golden apples provide
+- `goldenCarrotNutrition`: How much hunger golden carrots provide
+- `goldenCarrotSaturation`: How much saturation golden carrots provide
+- `honeyBottleNutrition`: How much hunger honey bottles provide
+- `honeyBottleSaturation`: How much saturation honey bottles provide
+- `melonSliceNutrition`: How much hunger melon slices provide
+- `melonSliceSaturation`: How much saturation melon slices provide
+- `mushroomStewNutrition`: How much hunger mushrooms provide
+- `mushroomStewSaturation`: How much saturation mushrooms provide
+- `muttonNutrition`: How much hunger mutton provides
+- `muttonSaturation`: How much saturation mutton provides
+- `poisonousPotatoNutrition`: How much hunger poisonous potatoes provide
+- `poisonousPotatoSaturation`: How much saturation poisonous potatoes provide
+- `porkchopNutrition`: How much hunger porkchops provide
+- `porkchopSaturation`: How much saturation porkchops provide
+- `potatoNutrition`: How much hunger potatoes provide
+- `potatoSaturation`: How much saturation potatoes provide
+- `pufferfishNutrition`: How much hunger pufferfish provide
+- `pufferfishSaturation`: How much saturation pufferfish provide
+- `pumpkinPieNutrition`: How much hunger pumpkin pie provides
+- `pumpkinPieSaturation`: How much saturation pumpkin pie provides
+- `rabbitNutrition`: How much hunger rabbit provides
+- `rabbitSaturation`: How much saturation rabbit provides
+- `rabbitStewNutrition`: How much hunger rabbit stew provides
+- `rabbitStewSaturation`: How much saturation rabbit stew provides
+- `rottenFleshNutrition`: How much hunger rotten flesh provides
+- `rottenFleshSaturation`: How much saturation rotten flesh provides
+- `salmonNutrition`: How much hunger salmon provides
+- `salmonSaturation`: How much saturation salmon provides
+- `spiderEyeNutrition`: How much hunger spider eyes provide
+- `spiderEyeSaturation`: How much saturation spider eyes provide
+- `suspiciousStewNutrition`: How much hunger suspicious stew provides
+- `suspiciousStewSaturation`: How much saturation suspicious stew provides
+- `sweetBerriesNutrition`: How much hunger sweet berries provide
+- `sweetBerriesSaturation`: How much saturation sweet berries provide
+- `glowBerriesNutrition`: How much hunger glow berries provide
+- `glowBerriesSaturation`: How much saturation glow berries provide
+- `tropicalFishNutrition`: How much hunger tropical fish provides
+- `tropicalFishSaturation`: How much saturation tropical fish provides
+
+## Potion GameRules
+
+<br>
+
+- `potionsEnabled`: Toggle potions being enabled
+- `normalPotionsEnabled`: Toggle normal potions being enabled
+- `splashPotionsEnabled`: Toggle splash potions being enabled
+- `lingeringPotionsEnabled`: Toggle lingering potions being enabled
+- `fireResistancePotion`: Toggle fire resistance potions being enabled
+- `harmingPotion`: Toggle harming potions being enabled
+- `healingPotion`: Toggle healing potions being enabled
+- `invisibilityPotion`: Toggle invisibility potions being enabled
+- `leapingPotion`: Toggle leaping potions being enabled
+- `luckPotion`: Toggle luck potion potions being enabled
+- `nightVisionPotion`: Toggle night vision potions being enabled
+- `poisonPotion`: Toggle poison potions being enabled
+- `regenerationPotion`: Toggle regeneration potions being enabled
+- `slowFallingPotion`: Toggle slow falling potions being enabled
+- `slownessPotion`: Toggle slowness potions being enabled
+- `strengthPotion`: Toggle strength potions being enabled
+- `swiftnessPotion`: Toggle swiftness potions being enabled
+- `turtleMasterPotion`: Toggle turtle master potions being enabled
+- `waterBreathingPotion`: Toggle water breathing potions being enabled
+- `weaknessPotion`: Toggle weakness potions being enabled
+
+## Death GameRules
+
+<br>
+
+- `anvilDeath`: Toggle deaths from anvils
+- `cactusDeath`: Toggle deaths from cacti
+- `crammingDeath`: Toggle deaths from entity cramming
+- `dragonBreathDeath`: Toggle deaths from dragon's breath
+- `drowningDeath`: Toggle deaths from drowning
+- `explosionDeath`: Toggle deaths from explosions
+- `fallingBlockDeath`: Toggle deaths from falling blocks
+- `fallingDeath`: Toggle deaths from fall damage
+- `fallingStalactiteDeath`: Toggle deaths from falling stalactites
+- `flyIntoWallDeath`: Toggle deaths from flying elytras into walls
+- `freezingDeath`: Toggle deaths from freezing
+- `hotFloorDeath`: Toggle deaths from standing on magma
+- `inFireDeath`: Toggle deaths from being in fire
+- `inWallDeath`: Toggle deaths from suffocation in a wall
+- `lavaDeath`: Toggle deaths from lava
+- `lightningBoltDeath`: Toggle deaths from lightning bolts
+- `magicDeath`: Toggle deaths from magic
+- `mobDeath`: Toggle deaths from mobs
+- `onFireDeath`: Toggle deaths from being on fire
+- `outOfWorldDeath`: Toggle deaths from falling into the void
+- `playerDeath`: Toggle deaths from being killed by a player
+- `sonicBoomDeath`: Toggle deaths from a sonic boom
+- `stalagmiteDeath`: Toggle deaths from falling on stalagmites
+- `starvationDeath`: Toggle deaths from starvation
+- `stingingDeath`: Toggle deaths from being stung by bees
+- `sweetBerryBushDeath`: Toggle deaths from being in sweet berry bushes
+- `thornsDeath`: Toggle deaths from thorns
+- `witherDeath`: Toggle deaths from withers
+
+## Item GameRules
+
+<br>
+
+- `boatsEnabled`: Toggle boats being placeable
+- `booksEnabled`: Toggle books being writable/readable
+- `bottlesEnabled`: Toggle bottles being used
+- `bowsEnabled`: Toggle bows being fired
+- `bucketsEnabled`: Toggle buckets picking up/releasing liquids
+- `bundlesEnabled`: Toggle bundles' items being thrown out
+- `crossbowsEnabled`: Toggle crossbows being loaded or fired
+- `eggsEnabled`: Toggle eggs being thrown
+- `enderEyesEnabled`: Toggle eyes of ender being thrown
+- `enderPearlsEnabled`: Toggle ender pearls being thrown
+- `experienceBottlesEnabled`: Toggle experience bottles being thrown
+- `fireworksEnabled`: Toggle fireworks being fired
+- `fishingEnabled`: Toggle fishing rods being cast
+- `foodOnSticksEnabled`: Toggle food on sticks being used
+- `goatHornsEnabled`: Toggle goat horns being used
+- `mapsEnabled`: Toggle maps being opened
+- `shieldsEnabled`: Toggle shields being raised
+- `snowballsEnabled`: Toggle snowballs being thrown
+- `spyglassesEnabled`: Toggle spyglasses being used
+- `tridentsEnabled`: Toggle tridents being used
+- `axesEnabled`: Toggle axes stripping logs
+- `boneMealEnabled`: Toggle bonemeal being used on crops
+- `compassesEnabled`: Toggle compasses being right clicked
+- `endCrystalsEnabled`: Toggle end crystals being blown up
+- `fireChargesEnabled`: Toggle fire charges being used
+- `flintAndSteelEnabled`: Toggle flint and steels being used
+- `hangingEntitiesEnabled`: Toggle paintings or item frames being used
+- `hoesEnabled`: Toggle hoes being used
+- `honeycombsEnabled`: Toggle honeycombs waxing copper
+- `leadsEnabled`: Toggle leads being used
+- `minecartsEnabled`: Toggle minecarts being placed
+- `recordsEnabled`: Toggle music discs being played
+- `shearsEnabled`: Toggle shears shearing sheep
+- `shovelsEnabled`: Toggle shovels making paths
+- `dyesEnabled`: Toggle dyes dyeing sheep
+- `nametagsEnabled`: Toggle nametags naming mobs
+- `saddlesEnabled`: Toggle saddles being placed on pigs
+- `chorusFruitEffectsEnabled`: Toggle chorus fruits teleporting players
+- `honeyBottleEffectsEnabled`: Toggle honey bottles removing poison
+- `milkBucketEffectsEnabled`: Toggle milk buckets removing effects
+- `suspiciousStewEffectsEnabled`: Toggle suspicious stew's effects
+- `totemsEnabled`: Toggle totems being used
+- `bowSpamming`: Toggle bow spamming
+- `crossbowSpamming`: Toggle crossbow spamming
+
+## Dispenser GameRules
+
+<br>
+
+- `dispenserBonemealsPlants`: Toggle dispensers bonemealing plants
+- `dispenserBucketsItems`: Toggle dispensers bucketing items
+- `dispenserEquipsArmour`: Toggle dispensers equipping armour
+- `dispenserFillsBottles`: Toggle dispensers filling bottles
+- `dispenserFillsRespawnAnchor`: Toggle dispensers filling respawn anchors
+- `dispenserFiresProjectiles`: Toggle dispensers firing projectiles
+- `dispenserFiresTridents`: Toggle dispensers firing tridents
+- `dispenserFlintsAndSteels`: Toggle dispensers lighting blocks with flint and steels
+- `dispenserLaunchesFireworks`: Toggle dispensers launching fireworks
+- `dispenserLaunchesFireCharges`: Toggle dispensers launching fire charges
+- `dispenserLightsTnt`: Toggle dispensers lighting and placing tnt
+- `dispenserPlacesArmourStands`: Toggle dispensers placing armour stands
+- `dispenserPlacesBoats`: Toggle dispensers placing boats
+- `dispenserPlacesHeads`: Toggle dispensers placing heads/spawning snow golems/iron golems/withers
+- `dispenserPlacesMinecarts`: Toggle dispensers placing minecarts
+- `dispenserPlacesShulkerBoxes`: Toggle dispensers placing shulker boxes
+- `dispenserShearsSheep`: Toggle dispensers shearing sheep
+- `dispenserSpawnsMobs`: Toggle dispensers spawning mobs
+- `dispenserWatersMud`: Toggle dispensers creating mud
+- `dispenserWaxesCopper`: Toggle dispensers waxing copper
+
+## Arrow GameRules
+
+<br>
+
+- `tippedArrowsEnabled`: Toggle tipped arrows
+- `fireResistanceTippedArrow`: Toggle tipped arrows having fire resistance
+- `harmingTippedArrow`: Toggle tipped arrows having harming
+- `healingTippedArrow`: Toggle tipped arrows having healing
+- `invisibilityTippedArrow`: Toggle tipped arrows having invisibility
+- `leapingTippedArrow`: Toggle tipped arrows having leaping
+- `luckTippedArrow`: Toggle tipped arrows having luck
+- `nightVisionTippedArrow`: Toggle tipped arrows having night vision
+- `poisonTippedArrow`: Toggle tipped arrows having poison
+- `regenerationTippedArrow`: Toggle tipped arrows having regeneration
+- `slowFallingTippedArrow`: Toggle tipped arrows having slow falling
+- `slownessTippedArrow`: Toggle tipped arrows having slowness
+- `strengthTippedArrow`: Toggle tipped arrows having strength
+- `swiftnessTippedArrow`: Toggle tipped arrows having swiftness
+- `turtleMasterTippedArrow`: Toggle tipped arrows having turtle master
+- `waterBreathingTippedArrow`: Toggle tipped arrows having water breathing
+- `weaknessTippedArrow`: Toggle tipped arrows having weakness
+- `spectralArrowsEnabled`: Toggle spectral arrows
+
+## Advancement GameRules
+
+<br>
+
+- `advancementsEnabled`: Toggle advancements
+- `adventureAdvancementAdventure`: Toggle the adventure advancement 'Adventure'
+- `adventureAdvancementSweetDreams`: Toggle the adventure advancement 'Sweet Dreams'
+- `adventureAdvancementAdventuringTime`: Toggle the adventure advancement 'Adventuring Time'
+- `adventureAdvancementWhatADeal`: Toggle the adventure advancement 'What a Deal'
+- `adventureAdvancementStarTrader`: Toggle the adventure advancement 'Star Trader'
+- `adventureAdvancementMonsterHunter`: Toggle the adventure advancement 'Monster Hunter'
+- `adventureAdvancementMonstersHunted`: Toggle the adventure advancement 'Monsters Hunted'
+- `adventureAdvancementTakeAim`: Toggle the adventure advancement 'Take Aim'
+- `adventureAdvancementThrowawayJoke`: Toggle the adventure advancement 'A Throwaway Joke'
+- `adventureAdvancementVeryFrightening`: Toggle the adventure advancement 'Very Very Frightening'
+- `adventureAdvancementHiredHelp`: Toggle the adventure advancement 'Hired Help'
+- `adventureAdvancementSniperDuel`: Toggle the adventure advancement 'Sniper Duel'
+- `adventureAdvancementPostmortal`: Toggle the adventure advancement 'Postmortal'
+- `adventureAdvancementOldBetsy`: Toggle the adventure advancement 'Ol' Betsy'
+- `adventureAdvancementWhosThePillagerNow`: Toggle the adventure advancement 'Who's the Pillager Now'
+- `adventureAdvancementTwoBirdsOneArrow`: Toggle the adventure advancement 'Two Birds One Arrow'
+- `adventureAdvancementArbalistic`: Toggle the adventure advancement 'Arbalistic'
+- `adventureAdvancementVoluntaryExile`: Toggle the adventure advancement 'Voluntary Exile'
+- `adventureAdvancementHeroOfVillage`: Toggle the adventure advancement 'Hero of the  Village'
+- `adventureAdvancementStickySituation`: Toggle the adventure advancement 'Sticky Situation'
+- `adventureAdvancementBullseye`: Toggle the adventure advancement 'Bullseye'
+- `adventureAdvancementLightAsRabbit`: Toggle the adventure advancement 'Light As a Rabbit'
+- `adventureAdvancementSurgeProtector`: Toggle the adventure advancement 'Surge Protector'
+- `adventureAdvancementIsItABird`: Toggle the adventure advancement 'Is It a Bird'
+- `adventureAdvancementIsItABalloon`: Toggle the adventure advancement 'Is It a Balloon'
+- `adventureAdvancementSoundOfMusic`: Toggle the adventure advancement 'The Sound of Music'
+- `adventureAdvancementIsItAPlane`: Toggle the adventure advancement 'Is It a Plane'
+- `adventureAdvancementCavesAndCliffs`: Toggle the adventure advancement 'Caves And Cliffs'
+- `adventureAdvancementItSpreads`: Toggle the adventure advancement 'It Spreads'
+- `adventureAdvancementSneak100`: Toggle the adventure advancement 'Sneak 100'
+- `husbandryAdvancementHusbandry`: Toggle the husbandry advancement 'Husbandry'
+- `husbandryAdvancementSeedyPlace`: Toggle the husbandry advancement 'A Seedy Place'
+- `husbandryAdvancementParrotsAndBats`: Toggle the husbandry advancement 'The Parrots And Tje Bats'
+- `husbandryAdvancementBalancedDiet`: Toggle the husbandry advancement 'A Balanced Diet'
+- `husbandryAdvancementSeriousDedication`: Toggle the husbandry advancement 'Serious Dedication'
+- `husbandryAdvancementBestFriends`: Toggle the husbandry advancement 'Best Friends Forever'
+- `husbandryAdvancementTwoByTwo`: Toggle the husbandry advancement 'Two By Two'
+- `husbandryAdvancementFishyBusiness`: Toggle the husbandry advancement 'Fishy Business'
+- `husbandryAdvancementTacticalFishing`: Toggle the husbandry advancement 'Tactical Fishing'
+- `husbandryAdvancementCutestPredator`: Toggle the husbandry advancement 'Cutest Predator'
+- `husbandryAdvancementHealingFriendship`: Toggle the husbandry advancement 'The Healing Power of Friendship'
+- `husbandryAdvancementCompleteCatalogue`: Toggle the husbandry advancement 'A Complete Catalogue'
+- `husbandryAdvancementBeeOurGuest`: Toggle the husbandry advancement 'Bee Our Guest'
+- `husbandryAdvancementWaxOn`: Toggle the husbandry advancement 'Wax On'
+- `husbandryAdvancementWaxOff`: Toggle the husbandry advancement 'Wax Off'
+- `husbandryAdvancementBukkit`: Toggle the husbandry advancement 'Bukkit Bukkit'
+- `husbandryAdvancementSquadHopsIntoTown`: Toggle the husbandry advancement 'When the Squad Hops Into Town'
+- `husbandryAdvancementPowersCombined`: Toggle the husbandry advancement 'With Our Powers Combined'
+- `husbandryAdvancementBeelocation`: Toggle the husbandry advancement 'Total Beelocation'
+- `husbandryAdvancementFloatsYourGoat`: Toggle the husbandry advancement 'Whatever Floats Your Goat'
+- `husbandryAdvancementGlowAndBehold`: Toggle the husbandry advancement 'Glow And Behold'
+- `husbandryAdvancementFriendInMe`: Toggle the husbandry advancement 'You've Got a Friend In Me'
+- `husbandryAdvancementBirthdaySong`: Toggle the husbandry advancement 'Birthday Song'
+- `netherAdvancementNether`: Toggle the nether advancement 'Nether'
+- `netherAdvancementReturnToSender`: Toggle the nether advancement 'Return To Sender'
+- `netherAdvancementTerribleFortress`: Toggle the nether advancement 'A Terrible Fortress'
+- `netherAdvancementSubspaceBubble`: Toggle the nether advancement 'Subspace Bubble'
+- `netherAdvancementUneasyAlliance`: Toggle the nether advancement 'Uneasy Alliance'
+- `netherAdvancementSpookyScarySkeleton`: Toggle the nether advancement 'Spooky Scary Skeleton'
+- `netherAdvancementWitheringHeights`: Toggle the nether advancement 'Withering Heights'
+- `netherAdvancementIntoFire`: Toggle the nether advancement 'Into Fire'
+- `netherAdvancementBringHomeBeacon`: Toggle the nether advancement 'Bring Home the Beacon'
+- `netherAdvancementBeaconator`: Toggle the nether advancement 'Beaconator'
+- `netherAdvancementLocalBrewery`: Toggle the nether advancement 'Local Brewery'
+- `netherAdvancementFuriousCocktail`: Toggle the nether advancement 'A Furious Cocktail'
+- `netherAdvancementHowDidWeGetHere`: Toggle the nether advancement 'How Did We Get Here'
+- `netherAdvancementHiddenInDepths`: Toggle the nether advancement 'Hidden In the Depths'
+- `netherAdvancementCoverInDebris`: Toggle the nether advancement 'Cover Me In Debris'
+- `netherAdvancementCountryLode`: Toggle the nether advancement 'Country Lode, Take Me Home'
+- `netherAdvancementCuttingOnions`: Toggle the nether advancement 'Who Is Cutting Onions'
+- `netherAdvancementNotQuiteNineLives`: Toggle the nether advancement 'Not Quite Nine Lives'
+- `netherAdvancementBoatHasLegs`: Toggle the nether advancement 'This Boat Has Legs'
+- `netherAdvancementFeelsLikeHome`: Toggle the nether advancement 'Feels Like Home'
+- `netherAdvancementHotTouristDestinations`: Toggle the nether advancement 'Hot Tourist Destinations'
+- `netherAdvancementThoseWereTheDays`: Toggle the nether advancement 'Those Were the Days'
+- `netherAdvancementWarPigs`: Toggle the nether advancement 'War Pigs'
+- `netherAdvancementOhShiny`: Toggle the nether advancement 'Oh Shiny'
+- `storyAdvancementMinecraft`: Toggle the story advancement 'Minecraft'
+- `storyAdvancementStoneAge`: Toggle the story advancement 'Stone Age'
+- `storyAdvancementGettingUpgrade`: Toggle the story advancement 'Getting an Upgrade'
+- `storyAdvancementAcquireHardware`: Toggle the story advancement 'Acquire Hardware'
+- `storyAdvancementIronPick`: Toggle the story advancement 'Isn't It Iron Pick'
+- `storyAdvancementDiamonds`: Toggle the story advancement 'Diamonds'
+- `storyAdvancementHotStuff`: Toggle the story advancement 'Hot Stuff'
+- `storyAdvancementSuitUp`: Toggle the story advancement 'Suit Up'
+- `storyAdvancementEnchanter`: Toggle the story advancement 'Enchanter'
+- `storyAdvancementIceBucketChallenge`: Toggle the story advancement 'Ice Bucket Challenge'
+- `storyAdvancementNotTodayThanks`: Toggle the story advancement 'Not Today, Thank You'
+- `storyAdvancementCoverWithDiamonds`: Toggle the story advancement 'Cover Me With Diamonds'
+- `storyAdvancementGoDeeper`: Toggle the story advancement 'We Need To Go Deeper'
+- `storyAdvancementZombieDoctor`: Toggle the story advancement 'Zombie Doctor'
+- `storyAdvancementEyeSpy`: Toggle the story advancement 'Eye Spy'
+- `theEndAdvancementTheEnd`: Toggle the end advancement 'The End?'
+- `theEndAdvancementFreeTheEnd`: Toggle the end advancement 'Free the End'
+- `theEndAdvancementRemoteGetaway`: Toggle the end advancement 'Remote Getaway'
+- `theEndAdvancementEndAgain`: Toggle the end advancement 'The End... Again...'
+- `theEndAdvancementCityAtEnd`: Toggle the end advancement 'The City At the End of the Game'
+- `theEndAdvancementYouNeedMint`: Toggle the end advancement 'You Need a Mint'
+- `theEndAdvancementGreatView`: Toggle the end advancement 'Great View From Up Here'
+- `theEndAdvancementSkyIsLimit`: Toggle the end advancement 'Sky's the Limit'
+- `theEndAdvancementNextGeneration`: Toggle the end advancement 'The Next Generation'
+
+## Stat GameRules
+
+<br>
+
+- `statsEnabled`: Toggle player statistics
+- `blockStats`: Toggle counting statistics from placing/mining blocks
+- `itemStats`: Toggle counting statistics from interactions with items
+- `entityKillStats`: Toggle counting statistics from killing/being killed by entities
+- `timeStats`: Toggle counting statistics related to time spent
+- `distanceStats`: Toggle counting statistics related to distance travelled
+- `damageStats`: Toggle counting statistics related to dealing damage
+- `guiBlockInteractionStats`: Toggle counting statistics from interacting with blocks' GUIs
+- `generalBlockInteractionStats`: Toggle counting statistics from interacting with blocks
+- `generalStats`: Toggle counting general statistics
+
+## Entity GameRules
+
+<br>
+
+- `alternatePaintingsEnabled`: Toggle paintings being varied
+- `albanPainting`: Toggle the painting variant 'alban' being enabled
+- `aztec2Painting`: Toggle the painting variant 'aztec2' being enabled
+- `aztecPainting`: Toggle the painting variant 'aztec' being enabled
+- `bombPainting`: Toggle the painting variant 'bomb' being enabled
+- `burningSkullPainting`: Toggle the painting variant 'burning skull' being enabled
+- `bustPainting`: Toggle the painting variant 'bust' being enabled
+- `courbetPainting`: Toggle the painting variant 'courbet' being enabled
+- `creebetPainting`: Toggle the painting variant 'creebet' being enabled
+- `donkeyKongPainting`: Toggle the painting variant 'donkey kong' being enabled
+- `earthPainting`: Toggle the painting variant 'earth' being enabled
+- `fightersPainting`: Toggle the painting variant 'fighters' being enabled
+- `firePainting`: Toggle the painting variant 'fire' being enabled
+- `grahamPainting`: Toggle the painting variant 'graham' being enabled
+- `kebabPainting`: Toggle the painting variant 'kebab' being enabled
+- `matchPainting`: Toggle the painting variant 'match' being enabled
+- `pigscenePainting`: Toggle the painting variant 'pigscene' being enabled
+- `plantPainting`: Toggle the painting variant 'plant' being enabled
+- `pointerPainting`: Toggle the painting variant 'pointer' being enabled
+- `poolPainting`: Toggle the painting variant 'pool' being enabled
+- `seapPainting`: Toggle the painting variant 'seap' being enabled
+- `skeletonPainting`: Toggle the painting variant 'skeleton' being enabled
+- `skullAndRosesPainting`: Toggle the painting variant 'skull and roses' being enabled
+- `stagePainting`: Toggle the painting variant 'stage' being enabled
+- `sunsetPainting`: Toggle the painting variant 'sunset' being enabled
+- `voidPainting`: Toggle the painting variant 'void' being enabled
+- `wandererPainting`: Toggle the painting variant 'wanderer' being enabled
+- `wastelandPainting`: Toggle the painting variant 'wasteland' being enabled
+- `waterPainting`: Toggle the painting variant 'water' being enabled
+- `windPainting`: Toggle the painting variant 'wind' being enabled
+- `witherPainting`: Toggle the painting variant 'wither' being enabled
+- `oldBoats`: Toggle old (pre-1.9) boats
+- `dragonEggsFall`: Toggle dragon egg blocks being able to fall
+- `anvilsFall`: Toggle anvil blocks being able to fall
+- `concretePowderFalls`: Toggle concrete powder blocks being able to fall
+- `gravelFalls`: Toggle gravel blocks being able to fall
+- `sandFalls`: Toggle sand blocks being able to fall
+- `pointedDripstoneFalls`: Toggle pointed dripstone blocks being able to fall
+
+## Merchant GameRules
+
+<br>
+
+- `infiniteTrading`: Toggle infinite trading with villagers
+- `villagerDailyRestocks`: Number of times villagers restock every day
+- `villagerTradingEnabled`: Toggle trading with villagers
+- `piglinBarteringEnabled`: Toggle bartering with piglins
+- `villagerTypesEnabled`: Toggle villagers having biome types
+- `desertVillagerType`: Toggle villagers with the desert biome type
+- `jungleVillagerType`: Toggle villagers with the jungle biome type
+- `savannaVillagerType`: Toggle villagers with the savanna biome type
+- `snowVillagerType`: Toggle villagers with the snow biome type
+- `swampVillagerType`: Toggle villagers with the swamp biome type
+- `taigaVillagerType`: Toggle villagers with the taiga biome type
+- `villagerProfessionsEnabled`: Toggle villagers having professions
+- `armourerVillagerProfession`: Toggle villagers with the armourer profession
+- `butcherVillagerProfession`: Toggle villagers with the butcher profession
+- `cartographerVillagerProfession`: Toggle villagers with the cartographer profession
+- `clericVillagerProfession`: Toggle villagers with the cleric profession
+- `farmerVillagerProfession`: Toggle villagers with the farmer profession
+- `fishermanVillagerProfession`: Toggle villagers with the fisherman profession
+- `fletcherVillagerProfession`: Toggle villagers with the fletcher profession
+- `leatherworkerVillagerProfession`: Toggle villagers with the leatherworker profession
+- `librarianVillagerProfession`: Toggle villagers with the librarian profession
+- `masonVillagerProfession`: Toggle villagers with the mason profession
+- `shepherdVillagerProfession`: Toggle villagers with the shepherd profession
+- `toolsmithVillagerProfession`: Toggle villagers with the toolsmith profession
+- `weaponsmithVillagerProfession`: Toggle villagers with the weaponsmith profession
 
 ## Misc GameRules
 
-A few gamerules that this mod adds do not fit into other categories, so they are in this one.
-
 <br>
 
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinNetherPortalBlock.java).
-- `netherPortalsEnabled`: Whether or not nether portals are enabled (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEndPortalBlock.java).
-- `endPortalsEnabled`: Whether or not end portals are enabled (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinTheEndGatewayBlockEntity.java).
-- `endGatewaysEnabled`: Whether or not end gateways are enabled (default `true`).
-- The source code for the following rules can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinEntity.java).
-- `netherPortalCooldown`: The cooldown before an entity can go back through a nether portal (default `300`).
-- `oldBoats`: Whether or not boats drop when they hit a block (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinFarmBlock.java).
-- `cropTrampling`: Whether or not crops can be broken and farmland can be un-hoed by jumping on it (default `true`).
-- The two files of source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/hunger).
-- `oldHunger`: Whether or not hunger directly increases hunger or health (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBeaconBlockEntity.java)
-- `beaconsEnabled`: Whether or not beacons can give you status effects (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinConduitBlockEntity.java)
-- `conduitsEnabled`: Whether or not conduits can give you status effects (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBlock.java)
-- `iceSliding`: Whether or not entities can slide on ice (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinLivingEntity.java).
-- `totemsEnabled`: Whether or not totems of undying work (default `true`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBowItem.java).
-- `bowSpamming`: Whether or not the player can spam their bow (cannot simply hold right click, must click fast) (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinCrossbowItem.java).
-- `crossbowSpamming`: Whether or not the player can spam their crossbow (cannot simply hold right click, must click fast) (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinSwordItem.java).
-- `creativeSwordCanBreakBlocks`: Whether or not swords can break blocks in creative mode (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/MixinBuddingAmethystBlock.java).
-- `pushableBuddingAmethyst`: Whether or not budding amethyst blocks can be pushed by pistons (default `false`).
-- The source code for the following rule can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/v2.0.1/src/main/java/uk/debb/vanilla_disable/mixin/misc/container).
-- `containerOpeningBlocked`: Whether or not blocks or cats above containers block them (default `true`).
+- `recipeBookEnabled`: Toggle the recipe book being enabled
