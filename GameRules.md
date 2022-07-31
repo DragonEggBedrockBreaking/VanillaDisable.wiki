@@ -1,6 +1,6 @@
 # GameRules
 
-This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG and MUST be reported. This mod currently adds 335 new gamerules.
+This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG and MUST be reported. This mod currently adds 347 new gamerules.
 
 ## Damage GameRules
 
