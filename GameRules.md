@@ -1,6 +1,6 @@
 # GameRules
 
-This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG, therefore should be reported. This mod currently adds **876** new gamerules.
+This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG, therefore should be reported. This mod currently adds **990** new gamerules.
 
 Below are the features found on v2.2.0. [Here is a link](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.2.0) to the source code of all of the features, as they are in that version. The `trunk` branch is the main **development** branch, and on that branch, gamerules may have been removed, added, or modified, so this list only applies to the latest release. If you wish to contribute to the project, it may be necessary to read through the development source code to see what gamerules exist there.
 
@@ -1074,6 +1074,71 @@ HSTS options:rvers
 - `shepherdVillagerProfession`: Toggle villagers with the shepherd profession
 - `toolsmithVillagerProfession`: Toggle villagers with the toolsmith profession
 - `weaponsmithVillagerProfession`: Toggle villagers with the weaponsmith profession
+
+## Biome GameRules
+
+<br>
+
+- `biomesEnabled`: Toggle biomes being enableds generating (plains replaces it if disabled)
+- `badlandsBiome`: Toggle badlands biomes generating (plains replaces it if disabled)
+- `bambooJungleBiome`: Toggle bamboo jungle biomes generating (plains replaces it if disabled)
+- `beachBiome`: Toggle beach biomes generating (plains replaces it if disabled)
+- `birchForestBiome`: Toggle birch forest biomes generating (plains replaces it if disabled)
+- `coldOceanBiome`: Toggle cold ocean biomes generating (plains replaces it if disabled)
+- `darkForestBiome`: Toggle dark forest biomes generating (plains replaces it if disabled)
+- `deepColdOceanBiome`: Toggle deep cold oceans generating (plains replaces it if disabled)
+- `deepDarkBiome`: Toggle deep dark biomes generating (plains replaces it if disabled)
+- `deepFrozenOceanBiome`: Toggle deep frozen ocean biomes generating (plains replaces it if disabled)
+- `deepLukewarmOceanBiome`: Toggle deep lukewarm ocean biomes generating (plains replaces it if disabled)
+- `deepOceanBiome`: Toggle deep ocean biomes generating (plains replaces it if disabled)
+- `desertBiome`: Toggle desert biomes generating (plains replaces it if disabled)
+- `dripstoneCavesBiome`: Toggle dripstone caves biomes generating (plains replaces it if disabled)
+- `erodedBadlandsBiome`: Toggle eroded badlands biomes generating (plains replaces it if disabled)
+- `flowerForestBiome`: Toggle flower forest biomes generating (plains replaces it if disabled)
+- `forestBiome`: Toggle forest biomes generating (plains replaces it if disabled)
+- `frozenOceanBiome`: Toggle frozen ocean biomes generating (plains replaces it if disabled)
+- `frozenPeaksBiome`: Toggle frozen peaks biomes generating (plains replaces it if disabled)
+- `frozenRiversBiome`: Toggle frozen rivers biomes generating (plains replaces it if disabled)
+- `groveBiome`: Toggle grove biomes generating (plains replaces it if disabled)
+- `iceSpikesBiome`: Toggle ice spikes biomes generating (plains replaces it if disabled)
+- `jaggedPeaksBiome`: Toggle jagged peaks biomes generating (plains replaces it if disabled)
+- `jungleBiome`: Toggle jungle biomes generating (plains replaces it if disabled)
+- `lukewarmOceanBiome`: Toggle lukewarm ocean biomes generating (plains replaces it if disabled)
+- `lushCavesBiome`: Toggle lush caves biomes generating (plains replaces it if disabled)
+- `mangroveSwampBiome`: Toggle mangrove swamp biomes generating (plains replaces it if disabled)
+- `meadowBiome`: Toggle meadow biomes generating (plains replaces it if disabled)
+- `mushroomFieldsBiome`: Toggle mushroom fields biomes generating (plains replaces it if disabled)
+- `oceanBiome`: Toggle ocean biomes generating (plains replaces it if disabled)
+- `oldGrowthBirchForestBiome`: Toggle old growth birch forest biomes generating (plains replaces it if disabled)
+- `oldGrowthPineTaigaBiome`: Toggle old growth pine taiga biomes generating (plains replaces it if disabled)
+- `oldGrowthSpruceTaigaBiome`: Toggle old growth spruce taiga biomes generating (plains replaces it if disabled)
+- `riverBiome`: Toggle river biomes generating (plains replaces it if disabled)
+- `savannaBiome`: Toggle savanna biomes generating (plains replaces it if disabled)
+- `savannaPlateauBiome`: Toggle savanna plateau biomes generating (plains replaces it if disabled)
+- `snowyBeachBiome`: Toggle snowy beach biomes generating (plains replaces it if disabled)
+- `snowyPlainsBiome`: Toggle snowy plains biomes generating (plains replaces it if disabled)
+- `snowySlopesBiome`: Toggle snowy slopes biomes generating (plains replaces it if disabled)
+- `snowyTaigaBiome`: Toggle snowy taiga biomes generating (plains replaces it if disabled)
+- `sparseJungleBiome`: Toggle sparse jungle biomes generating (plains replaces it if disabled)
+- `stonyPeaksBiome`: Toggle stony peaks biomes generating (plains replaces it if disabled)
+- `stonyShoreBiome`: Toggle stony shore biomes generating (plains replaces it if disabled)
+- `sunflowerPlainsBiome`: Toggle sunflower plains biomes generating (plains replaces it if disabled)
+- `swampBiome`: Toggle swamp biomes generating (plains replaces it if disabled)
+- `taigaBiome`: Toggle taiga biomes generating (plains replaces it if disabled)
+- `warmOceanBiome`: Toggle warm ocean biomes generating (plains replaces it if disabled)
+- `windsweptForestBiome`: Toggle windswept forest biomes generating (plains replaces it if disabled)
+- `windsweptGravellyHillsBiome`: Toggle windswept gravelly hills biomes generating (plains replaces it if disabled)
+- `windsweptHillsBiome`: Toggle windswept hills biomes generating (plains replaces it if disabled)
+- `windsweptSavannaBiome`: Toggle windswept savanna biomes generating (plains replaces it if disabled)
+- `woodedBadlandsBiome`: Toggle wooded badlands biomes generating (plains replaces it if disabled)
+- `basaltDeltasBiome`: Toggle basalt deltas biomes generating (nether wastes replaces it if disabled)
+- `crimsonForestBiome`: Toggle crimson forest biomes generating (nether wastes replaces it if disabled)
+- `soulSandValleyBiome`: Toggle soul sand valley biomes generating (nether wastes replaces it if disabled)
+- `warpedForestBiome`: Toggle warped forest biomes generating (nether wastes replaces it if disabled)
+- `endBarrensBiome`: Toggle end barrens biomes generating (the end replaces it if disabled)
+- `endHighlandsBiome`: Toggle end highlands biomes generating (the end replaces it if disabled)
+- `endMidlandsBiome`: Toggle end midlands biomes generating (the end replaces it if disabled)
+- `smallEndIslandsBiome`: Toggle small end islands biomes generating (the end replaces it if disabled)
 
 ## Misc GameRules
 
