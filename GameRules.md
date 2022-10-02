@@ -2,7 +2,7 @@
 
 This mod's features are controlled through the usage of Minecraft gamerules. All features should be disabled/vanilla by default, therefore any vanilla discrepancies are a BUG, therefore should be reported. This mod currently adds **876** new gamerules.
 
-Below are the features found on v2.1.0. [Here is a link](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.1.0-1.19.1) to the source code of all of the features, as they are in that version. The `trunk` branch is the main **development** branch, and on that branch, gamerules may have been removed, added, or modified, so this list only applies to the latest release. If you wish to contribute to the project, it may be necessary to read through the development source code to see what gamerules exist there.
+Below are the features found on v2.2.0. [Here is a link](https://github.com/DragonEggBedrockBreaking/VanillaDisable/tree/v2.2.0) to the source code of all of the features, as they are in that version. The `trunk` branch is the main **development** branch, and on that branch, gamerules may have been removed, added, or modified, so this list only applies to the latest release. If you wish to contribute to the project, it may be necessary to read through the development source code to see what gamerules exist there.
 
 ## Working with GameRules
 
@@ -192,7 +192,8 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `saveOffDedicatedCommand`: Toggle the `/save-off on dedicated servers` command
 - `saveOnDedicatedCommand`: Toggle the `/save-on on dedicated servers` command
 - `setIdleTimeoutDedicatedCommand`: Toggle the `/setidletimeout` command on dedicated servers
-- `stopDedicatedCommand`: Toggle the `/stop` command on dedicated servers
+- `stopDedicatedCommand`: Toggle the `/stop` command on dedicated seformat and syntax of this string
+HSTS options:rvers
 - `whitelistDedicatedCommand`: Toggle the `/whitelist` command on dedicated servers
 
 ## Fluid GameRules
@@ -204,9 +205,9 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `waterReachesFar`: Whether water flows for 4 blocks or 8
 - `lavaReachesFar`: Whether lava flows for 4 blocks or 8
 - `lavaReachesFarInNether`: Whether lava flows for 4 blocks or 8 in the nether
-- `waterFlowSpeed`: How fast water flows
-- `lavaFlowSpeed`: How fast lava flows
-- `lavaFlowSpeedNether`: How fast lava flows in the nether
+- `waterFlowSpeedFactor`: How fast water flows
+- `lavaFlowSpeedFactor`: How fast lava flows
+- `lavaFlowSpeedFactorNether`: How fast lava flows in the nether
 - `waterPlaceableInNether`: Toggle placing water in the nether
 - `bubbleColumnsEnabled`: Toggle bubble columns
 
@@ -226,6 +227,11 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `mobsBurnInSunlight`: Toggle some mobs burning in sunlight
 - `dragonFireballs`: Toggle dragon fireballs
 - `fireAspectIgnitesCreepers`: Toggle fire aspect igniting creepers
+- `villagersSpawnCats`: Toggle villagers spawning cats in villages
+- `villagersSpawnGolems`: Toggle villagers spawning golems when scared
+- `raidWavesEasy`: The number of waves in a raid on easy difficulty
+- `raidWavesNormal`: The number of waves in a raid on normal difficulty
+- `raidWavesHard`: The number of waves in a raid on hard difficulty
 
 ## Mob Toggle GameRules
 
@@ -379,7 +385,7 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `sharpnessEnchantment`: Toggle the sharpness enchantment
 - `silkTouchEnchantment`: Toggle the silk touch enchantment
 - `smiteEnchantment`: Toggle the smite enchantment
-- `soulSpeedEnchantment`: Toggle the soul speed enchantment
+- `soulSpeedFactorEnchantment`: Toggle the soul speed enchantment
 - `sweepingEnchantment`: Toggle the sweeping enchantment
 - `swiftSneakEnchantment`: Toggle the swift sneak enchantment
 - `thornsEnchantment`: Toggle the thorns enchantment
@@ -456,6 +462,7 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `playerCanSwim`: Whether players can swim
 - `playerCanJump`: Whether players can jump
 - `playerCanBeInvisible`: Whether players can be invisible
+- `playerFlyingSpeedFactor`: How fast players can fly in creative mode
 
 ## Redstone GameRules
 
@@ -535,12 +542,12 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `pushableBuddingAmethyst`: Toggle budding amethysts being pushable
 - `containerOpeningBlocked`: Toggle blocks/cats blocking container opening
 - `oldTnt`: Toggle old (alpha) tnt, i.e. light it by punching it
-- `defaultBlockFriction`: The friction of most blocks
-- `iceFriction`: The friction of ice
-- `slimeFriction`: The friction of slime
-- `defaultBlockSpeed`: The default speed of walking on blocks
-- `soulSandSpeed`: The speed of walking on soul sand
-- `honeyBlockSpeed`: The speed of walking on honey blocks
+- `defaultBlockFrictionFactor`: The friction of most blocks
+- `iceFrictionFactor`: The friction of ice
+- `slimeFrictionFactor`: The friction of slime
+- `defaultBlockSpeedFactor`: The default speed of walking on blocks
+- `soulSandSpeedFactor`: The speed of walking on soul sand
+- `honeyBlockSpeedFactor`: The speed of walking on honey blocks
 - `defaultBlockJump`: The default jump on blocks
 - `honeyBlockJump`: The jump on honey blocks
 - `fillingCauldrons`: Toggle being able to fill cauldrons with water/lava/powdered snow, using buckets/bottles
@@ -590,85 +597,85 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 
 - `oldHunger`: Toggle old (early beta) hunger
 - `appleNutrition`: How much hunger apples provide
-- `appleSaturation`: How much saturation apples provide
+- `appleSaturationModifier`: How much saturation apples provide
 - `bakedPotatoNutrition`: How much hunger baked potatoes provide
-- `bakedPotatoSaturation`: How much saturation baked potatoes provide
+- `bakedPotatoSaturationModifier`: How much saturation baked potatoes provide
 - `beefNutrition`: How much hunger beef provides
-- `beefSaturation`: How much saturation beef provides
+- `beefSaturationModifier`: How much saturation beef provides
 - `beetrootNutrition`: How much hunger beetroot provides
-- `beetrootSaturation`: How much saturation beetroot provides
+- `beetrootSaturationModifier`: How much saturation beetroot provides
 - `beetrootSoupNutrition`: How much hunger beetroot soup provides
-- `beetrootSoupSaturation`: How much saturation beetroot soup provides
+- `beetrootSoupSaturationModifier`: How much saturation beetroot soup provides
 - `breadNutrition`: How much hunger bread provides
-- `breadSaturation`: How much saturation bread provides
+- `breadSaturationModifier`: How much saturation bread provides
 - `carrotNutrition`: How much hunger carrots provide
-- `carrotSaturation`: How much saturation carrots provide
+- `carrotSaturationModifier`: How much saturation carrots provide
 - `chickenNutrition`: How much hunger chicken provides
-- `chickenSaturation`: How much saturation chicken provides
+- `chickenSaturationModifier`: How much saturation chicken provides
 - `chorusFruitNutrition`: How much hunger chorus fruits provide
-- `chorusFruitSaturation`: How much saturation chorus fruits provide
+- `chorusFruitSaturationModifier`: How much saturation chorus fruits provide
 - `codNutrition`: How much hunger cod provides
-- `codSaturation`: How much saturation cod provides
+- `codSaturationModifier`: How much saturation cod provides
 - `cookedBeefNutrition`: How much hunger cooked beef provides
-- `cookedBeefSaturation`: How much saturation cooked beef provides
+- `cookedBeefSaturationModifier`: How much saturation cooked beef provides
 - `cookedChickenNutrition`: How much hunger cooked chicken provides
-- `cookedChickenSaturation`: How much saturation cooked chicken provides
+- `cookedChickenSaturationModifier`: How much saturation cooked chicken provides
 - `cookedCodNutrition`: How much hunger cooked cod provides
-- `cookedCodSaturation`: How much saturation cooked cod provides
+- `cookedCodSaturationModifier`: How much saturation cooked cod provides
 - `cookedMuttonNutrition`: How much hunger cooked mutton provides
-- `cookedMuttonSaturation`: How much saturation cooked mutton provides
+- `cookedMuttonSaturationModifier`: How much saturation cooked mutton provides
 - `cookedPorkchopNutrition`: How much hunger cooked porkchops provide
-- `cookedPorkchopSaturation`: How much saturation cooked porkchops provide
+- `cookedPorkchopSaturationModifier`: How much saturation cooked porkchops provide
 - `cookedRabbitNutrition`: How much hunger cooked rabbit provides
-- `cookedRabbitSaturation`: How much saturation cooked rabbit provides
+- `cookedRabbitSaturationModifier`: How much saturation cooked rabbit provides
 - `cookedSalmonNutrition`: How much hunger cooked salmon provides
-- `cookedSalmonSaturation`: How much saturation cooked salmon provides
+- `cookedSalmonSaturationModifier`: How much saturation cooked salmon provides
 - `cookieNutrition`: How much hunger cookies provide
-- `cookieSaturation`: How much saturation cookies provide
+- `cookieSaturationModifier`: How much saturation cookies provide
 - `driedKelpNutrition`: How much hunger dried kelp provides
-- `driedKelpSaturation`: How much saturation dried kelp provides
+- `driedKelpSaturationModifier`: How much saturation dried kelp provides
 - `enchantedGoldenAppleNutrition`: How much hunger enchanted golden apples provide
-- `enchantedGoldenAppleSaturation`: How much saturation enchanted golden apples provide
+- `enchantedGoldenAppleSaturationModifier`: How much saturation enchanted golden apples provide
 - `goldenAppleNutrition`: How much hunger golden apples provide
-- `goldenAppleSaturation`: How much saturation golden apples provide
+- `goldenAppleSaturationModifier`: How much saturation golden apples provide
 - `goldenCarrotNutrition`: How much hunger golden carrots provide
-- `goldenCarrotSaturation`: How much saturation golden carrots provide
+- `goldenCarrotSaturationModifier`: How much saturation golden carrots provide
 - `honeyBottleNutrition`: How much hunger honey bottles provide
-- `honeyBottleSaturation`: How much saturation honey bottles provide
+- `honeyBottleSaturationModifier`: How much saturation honey bottles provide
 - `melonSliceNutrition`: How much hunger melon slices provide
-- `melonSliceSaturation`: How much saturation melon slices provide
+- `melonSliceSaturationModifier`: How much saturation melon slices provide
 - `mushroomStewNutrition`: How much hunger mushrooms provide
-- `mushroomStewSaturation`: How much saturation mushrooms provide
+- `mushroomStewSaturationModifier`: How much saturation mushrooms provide
 - `muttonNutrition`: How much hunger mutton provides
-- `muttonSaturation`: How much saturation mutton provides
+- `muttonSaturationModifier`: How much saturation mutton provides
 - `poisonousPotatoNutrition`: How much hunger poisonous potatoes provide
-- `poisonousPotatoSaturation`: How much saturation poisonous potatoes provide
+- `poisonousPotatoSaturationModifier`: How much saturation poisonous potatoes provide
 - `porkchopNutrition`: How much hunger porkchops provide
-- `porkchopSaturation`: How much saturation porkchops provide
+- `porkchopSaturationModifier`: How much saturation porkchops provide
 - `potatoNutrition`: How much hunger potatoes provide
-- `potatoSaturation`: How much saturation potatoes provide
+- `potatoSaturationModifier`: How much saturation potatoes provide
 - `pufferfishNutrition`: How much hunger pufferfish provide
-- `pufferfishSaturation`: How much saturation pufferfish provide
+- `pufferfishSaturationModifier`: How much saturation pufferfish provide
 - `pumpkinPieNutrition`: How much hunger pumpkin pie provides
-- `pumpkinPieSaturation`: How much saturation pumpkin pie provides
+- `pumpkinPieSaturationModifier`: How much saturation pumpkin pie provides
 - `rabbitNutrition`: How much hunger rabbit provides
-- `rabbitSaturation`: How much saturation rabbit provides
+- `rabbitSaturationModifier`: How much saturation rabbit provides
 - `rabbitStewNutrition`: How much hunger rabbit stew provides
-- `rabbitStewSaturation`: How much saturation rabbit stew provides
+- `rabbitStewSaturationModifier`: How much saturation rabbit stew provides
 - `rottenFleshNutrition`: How much hunger rotten flesh provides
-- `rottenFleshSaturation`: How much saturation rotten flesh provides
+- `rottenFleshSaturationModifier`: How much saturation rotten flesh provides
 - `salmonNutrition`: How much hunger salmon provides
-- `salmonSaturation`: How much saturation salmon provides
+- `salmonSaturationModifier`: How much saturation salmon provides
 - `spiderEyeNutrition`: How much hunger spider eyes provide
-- `spiderEyeSaturation`: How much saturation spider eyes provide
+- `spiderEyeSaturationModifier`: How much saturation spider eyes provide
 - `suspiciousStewNutrition`: How much hunger suspicious stew provides
-- `suspiciousStewSaturation`: How much saturation suspicious stew provides
+- `suspiciousStewSaturationModifier`: How much saturation suspicious stew provides
 - `sweetBerriesNutrition`: How much hunger sweet berries provide
-- `sweetBerriesSaturation`: How much saturation sweet berries provide
+- `sweetBerriesSaturationModifier`: How much saturation sweet berries provide
 - `glowBerriesNutrition`: How much hunger glow berries provide
-- `glowBerriesSaturation`: How much saturation glow berries provide
+- `glowBerriesSaturationModifier`: How much saturation glow berries provide
 - `tropicalFishNutrition`: How much hunger tropical fish provides
-- `tropicalFishSaturation`: How much saturation tropical fish provides
+- `tropicalFishSaturationModifier`: How much saturation tropical fish provides
 
 ## Potion GameRules
 
@@ -776,6 +783,48 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `totemsEnabled`: Toggle totems being used
 - `bowSpamming`: Toggle bow spamming
 - `crossbowSpamming`: Toggle crossbow spamming
+- `bowDurability`: The amount of durability on a bow (set to 0 to make it unbreakable)
+- `carrotOnStickDurability`: The amount of durability on a carrot on a stick (set to 0 to make it unbreakable)
+- `crossbowDurability`: The amount of durability on a crossbow (set to 0 to make it unbreakable)
+- `elytraDurability`: The amount of durability on an elytra (set to 0 to make it unbreakable)
+- `fishingRodDurability`: The amount of durability on a fishing rod (set to 0 to make it unbreakable)
+- `flintAndSteelDurability`: The amount of durability on a flint and steel (set to 0 to make it unbreakable)
+- `shearsDurability`: The amount of durability on a shears (set to 0 to make it unbreakable)
+- `shieldDurability`: The amount of durability on a shield (set to 0 to make it unbreakable)
+- `tridentDurability`: The amount of durability on a trident (set to 0 to make it unbreakable)
+- `warpedFungusOnStickDurability`: The amount of durability on a warden fungus on a stick (set to 0 to make it unbreakable)
+- `woodenToolDurability`: The amount of durability on a wooden tool (set to 0 to make it unbreakable)
+- `stoneToolDurability`: The amount of durability on a stone tool (set to 0 to make it unbreakable)
+- `ironToolDurability`: The amount of durability on an iron tool (set to 0 to make it unbreakable)
+- `goldenToolDurability`: The amount of durability on a golden tool (set to 0 to make it unbreakable)
+- `diamondToolDurability`: The amount of durability on a diamond tool (set to 0 to make it unbreakable)
+- `netheriteToolDurability`: The amount of durability on a netherite tool (set to 0 to make it unbreakable)
+- `leatherHelmetDurability`: The amount of durability on a leather helmet (set to 0 to make it unbreakable)
+- `leatherChestplateDurability`: The amount of durability on a leather chestplate (set to 0 to make it unbreakable)
+- `leatherLeggingsDurability`: The amount of durability on a leather leggings (set to 0 to make it unbreakable)
+- `leatherBootsDurability`: The amount of durability on a leather boots (set to 0 to make it unbreakable)
+- `chainmailHelmetDurability`: The amount of durability on a chainmail helmet (set to 0 to make it unbreakable)
+- `chainmailChestplateDurability`: The amount of durability on a chainmail chestplate (set to 0 to make it unbreakable)
+- `chainmailLeggingsDurability`: The amount of durability on a chainmail leggings (set to 0 to make it unbreakable)
+- `chainmailBootsDurability`: The amount of durability on a chainmail boots (set to 0 to make it unbreakable)
+- `ironHelmetDurability`: The amount of durability on an iron helmet (set to 0 to make it unbreakable)
+- `ironChestplateDurability`: The amount of durability on an iron chestplate (set to 0 to make it unbreakable)
+- `ironLeggingsDurability`: The amount of durability on an iron leggings (set to 0 to make it unbreakable)
+- `ironBootsDurability`: The amount of durability on an iron boots (set to 0 to make it unbreakable)
+- `goldenHelmetDurability`: The amount of durability on a golden helmet (set to 0 to make it unbreakable)
+- `goldenChestplateDurability`: The amount of durability on a golden chestplate (set to 0 to make it unbreakable)
+- `goldenLeggingsDurability`: The amount of durability on a golden leggings (set to 0 to make it unbreakable)
+- `goldenBootsDurability`: The amount of durability on a golden boots (set to 0 to make it unbreakable)
+- `diamondHelmetDurability`: The amount of durability on a diamond helmet (set to 0 to make it unbreakable)
+- `diamondChestplateDurability`: The amount of durability on a diamond chestplate (set to 0 to make it unbreakable)
+- `diamondLeggingsDurability`: The amount of durability on a diamond leggings (set to 0 to make it unbreakable)
+- `diamondBootsDurability`: The amount of durability on a diamond boots (set to 0 to make it unbreakable)
+- `netheriteHelmetDurability`: The amount of durability on a netherite helmet (set to 0 to make it unbreakable)
+- `netheriteChestplateDurability`: The amount of durability on a netherite chestplate (set to 0 to make it unbreakable)
+- `netheriteLeggingsDurability`: The amount of durability on a netherite leggings (set to 0 to make it unbreakable)
+- `netheriteBootsDurability`: The amount of durability on a netherite boots (set to 0 to make it unbreakable)
+- `turtleHelmetDurability`: The amount of durability on a turtle helmet (set to 0 to make it unbreakable)
+- `netheriteBurns`: Toggle netherite blocks burning in fire
 
 ## Dispenser GameRules
 
@@ -989,6 +1038,12 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `gravelFalls`: Toggle gravel blocks being able to fall
 - `sandFalls`: Toggle sand blocks being able to fall
 - `pointedDripstoneFalls`: Toggle pointed dripstone blocks being able to fall
+- `blocksDropXp`: Toggle blocks dropping xp
+- `enderDragonsDropXp`: Toggle ender dragons dropping xp
+- `furnacesDropXp`: Toggle furnaces dropping xp
+- `grindstonesDropXp`: Toggle grindstones dropping xp
+- `mobsDropXp`: Toggle mobs dropping xp
+- `xpBottlesDropXp`: Toggle xp bottles dropping xp
 
 ## Merchant GameRules
 
