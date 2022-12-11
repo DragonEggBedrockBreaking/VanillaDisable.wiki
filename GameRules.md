@@ -19,7 +19,6 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `damageEnabled`: Deal damage
 - `projectileDamage`: Deal damage from projectiles
 - `explosionDamage`: Deal damage from explosions
-- `fallingBlockDamage`: Deal damage from falling blocks
 - `voidDamage`: Deal damage from the void
 - `magicDamage`: Deal damage from magic
 - `creativePlayerDamage`: Deal damage from creative players
@@ -30,10 +29,9 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `cactusDamage`: Deal damage from cacti
 - `flyIntoWallDamage`: Deal damage from flying into walls
 - `witherDamage`: Deal damage from withers
-- `anvilDamage`: Deal damage from anvils
 - `dragonDamage`: Deal damage from dragons
 - `sweetBerryBushDamage`: Deal damage from sweet berry bushes
-- `fallingStalactiteDamage`: Deal damage from falling stalactites
+- `entityDamage`: Deal damage from any entities not in other gamerules (e.g. anvils, falling stalactites)
 
 ## Knockback GameRules
 
@@ -134,6 +132,7 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `executeCommand`: Toggle the `/execute` command
 - `experienceCommand`: Toggle the `/experience` command
 - `fillCommand`: Toggle the `/fill` command
+- `fillBiomeCommand`: Toggle the `/fillbiome` command
 - `forceLoadCommand`: Toggle the `/forceload` command
 - `functionCommand`: Toggle the `/function` command
 - `gameModeCommand`: Toggle the `/gamemode` command
@@ -200,8 +199,6 @@ HSTS options:rvers
 
 <br>
 
-- `infiniteWater`: Toggle infinite water
-- `infiniteLava`: Toggle infinite lava
 - `waterReachesFar`: Whether water flows for 4 blocks or 8
 - `lavaReachesFar`: Whether lava flows for 4 blocks or 8
 - `lavaReachesFarInNether`: Whether lava flows for 4 blocks or 8 in the nether
@@ -491,7 +488,6 @@ HSTS options:rvers
 - `tripwireHookEnabled`: Toggle tripwire hooks being enabled
 - `pistonEnabled`: Toggle pistons being enabled
 - `sculkSensorEnabled`: Toggle sculk sensors being enabled
-- `pistonPushLimit`: The maximum number of blocks a piston can push
 
 ## AI GameRules
 
@@ -986,7 +982,6 @@ HSTS options:rvers
 <br>
 
 - `statsEnabled`: Toggle player statistics
-- `blockStats`: Toggle counting statistics from placing/mining blocks
 - `itemStats`: Toggle counting statistics from interactions with items
 - `entityKillStats`: Toggle counting statistics from killing/being killed by entities
 - `timeStats`: Toggle counting statistics related to time spent

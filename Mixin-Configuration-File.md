@@ -71,4 +71,4 @@ Below are all options in the latest stable release:
 - `mixin.stats`: Gamerules for toggling different types of player statistics.
 - `mixin.worldgen`: Gamerules for toggling whether certain world features, structures, or biomes are enabled.
 
-If you are instead using/testing against the latest commit (i.e. development version), all options can be found [here](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin_plugins/CaffeineConfigMixinConfigPlugin.java).
+If you are instead using/testing against the latest commit (i.e. development version), read the list of gamerule categories.
