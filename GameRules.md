@@ -155,6 +155,7 @@ GameRules inside the world use commands. To get the current value of a GameRule,
 - `recipeCommand`: Toggle the `/recipe` command
 - `reloadCommand`: Toggle the `/reload` command
 - `resetChunksCommand`: Toggle the `/resetchunks` command
+- `returnCommand`: Toggle the `/return` command
 - `sayCommand`: Toggle the `/say` command
 - `scheduleCommand`: Toggle the `/schedule` command
 - `scoreboardCommand`: Toggle the `/scoreboard` command
@@ -236,6 +237,7 @@ HSTS options:rvers
 
 - `allaysEnabled`: Toggle allays being enabled (existing allays will disappear).
 - `batsEnabled`: Toggle bats being enabled (existing bats will disappear).
+- `camelsEnabled`: Toggle camels being enabled (existing bats will disappear).
 - `catsEnabled`: Toggle cats being enabled (existing cats will disappear).
 - `chickensEnabled`: Toggle chickens being enabled (existing chickens will disappear).
 - `codsEnabled`: Toggle cod being enabled (existing cods will disappear).
@@ -255,6 +257,7 @@ HSTS options:rvers
 - `sheepEnabled`: Toggle sheep being enabled (existing sheep will disappear).
 - `skeletonHorsesEnabled`: Toggle skeleton horses spawning being enabled (existing skeleton horses will disappear).
 - `snowGolemsEnabled`: Toggle snow golems being enabled (existing snow golems will disappear).
+- `sniffersEnabled`: Toggle sniffers being enabled (existing sniffers will disappear).
 - `squidsEnabled`: Toggle squids being enabled (existing squids will disappear).
 - `stridersEnabled`: Toggle striders being enabled (existing striders will disappear).
 - `tadpolesEnabled`: Toggle tadpoles being enabled (existing tadpoles will disappear).
@@ -420,6 +423,7 @@ HSTS options:rvers
 - `shipwreckGeneration`: Toggle shipwreck generation
 - `strongholdGeneration`: Toggle stronghold generation
 - `swampHutGeneration`: Toggle witch hut generation
+- `trailRuinsGeneration`: Toggle trail ruins generation
 - `villageGeneration`: Toggle village generation
 - `endVegetation`: Toggle end vegetation generation
 - `netherVegetation`: Toggle nether vegetation generation
@@ -488,6 +492,8 @@ HSTS options:rvers
 - `tripwireHookEnabled`: Toggle tripwire hooks being enabled
 - `pistonEnabled`: Toggle pistons being enabled
 - `sculkSensorEnabled`: Toggle sculk sensors being enabled
+- `jukeboxEmitsRedstone`: Toggles jukeboxes emitting a redstone signal when playing a disc
+- `chiseledBookshelfEmitsRedstone`: Toggles chiseled bookshelves emitting a redstone signal based on books 
 
 ## AI GameRules
 
@@ -535,7 +541,6 @@ HSTS options:rvers
 - `beaconsEnabled`: Toggle beacons applying effects
 - `conduitsEnabled`: Toggle conduits applying effects
 - `creativeSwordCanBreakBlocks`: Toggle swords breaking blocks in creative
-- `pushableBuddingAmethyst`: Toggle budding amethysts being pushable
 - `containerOpeningBlocked`: Toggle blocks/cats blocking container opening
 - `oldTnt`: Toggle old (alpha) tnt, i.e. light it by punching it
 - `defaultBlockFrictionFactor`: The friction of most blocks
@@ -905,6 +910,14 @@ HSTS options:rvers
 - `adventureAdvancementCavesAndCliffs`: Toggle the adventure advancement 'Caves And Cliffs'
 - `adventureAdvancementItSpreads`: Toggle the adventure advancement 'It Spreads'
 - `adventureAdvancementSneak100`: Toggle the adventure advancement 'Sneak 100'
+- `adventureAdvancementRespectingTheRemnants`: "Adventure advancement 'respecting the remnants'
+- `adventureAdvancementCarefulRestoration`: "Adventure advancement 'careful restoration'
+- `adventureAdvancementThePowerOfBooks`: "Adventure advancement the 'power of books'
+- `husbandryAdvancementSmellsFunny`: Toggle the husbandry advancement 'smells funny'
+- `husbandryAdvancementLittleSniffs`: Toggle the husbandry advancement 'little sniffs'
+- `husbandryAdvancementPlantingThePast`: Toggle the husbandry advancement 'planting the past'
+- `husbandryAdvancementCraftingANewLook`: Toggle the husbandry advancement 'crafting a new look'
+- `husbandryAdvancementSmithingWithStyle`: Toggle the husbandry advancement 'smithing with style'
 - `husbandryAdvancementHusbandry`: Toggle the husbandry advancement 'Husbandry'
 - `husbandryAdvancementSeedyPlace`: Toggle the husbandry advancement 'A Seedy Place'
 - `husbandryAdvancementParrotsAndBats`: Toggle the husbandry advancement 'The Parrots And Tje Bats'
@@ -1079,6 +1092,7 @@ HSTS options:rvers
 - `bambooJungleBiome`: Toggle bamboo jungle biomes generating (plains replaces it if disabled)
 - `beachBiome`: Toggle beach biomes generating (plains replaces it if disabled)
 - `birchForestBiome`: Toggle birch forest biomes generating (plains replaces it if disabled)
+- `cherryGroveBiome`: Toggle cherry grove biomes generating (plains replaces it if disabled)
 - `coldOceanBiome`: Toggle cold ocean biomes generating (plains replaces it if disabled)
 - `darkForestBiome`: Toggle dark forest biomes generating (plains replaces it if disabled)
 - `deepColdOceanBiome`: Toggle deep cold oceans generating (plains replaces it if disabled)

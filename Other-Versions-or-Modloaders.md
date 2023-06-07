@@ -1,6 +1,6 @@
 ## What this mod uses
 
-This mod currently uses the Fabric mod loader with mojang mappings. It aims to support the latest stable version (currently 1.19.3), and may support snapshots on an unreleased branch.
+This mod currently uses the Fabric mod loader with mojang mappings. It aims to support the latest stable version (currently 1.20), and may support snapshots on an unreleased branch.
 
 ## Why not Quilt
 
