@@ -4,7 +4,7 @@
 
 ## How and when do I use it?
 
-If you are a mod user, you likely will not need this. This should only be used if you have an incompatibility issue between this and another mod, or a feature is breaking vanilla. If this is the case, and you manually need to disable a set of mixins, please remember to also open an issue report. You can also disable options if they are causing low performance. `mixin.entities.command.spawning` can significantly lower performance, so if you don't configure it, you could consider disabling it.
+If you are a mod user, you likely will not need this. This should only be used if you have an incompatibility issue between this and another mod, or a feature is breaking vanilla. If this is the case, and you manually need to disable a set of mixins, please remember to also open an issue report.
 
 To use it, please open `.minecraft/config/vanilla-disable-mixin.properties`, and add lines using the following format:
 ```properties
