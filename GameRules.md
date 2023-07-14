@@ -26,7 +26,7 @@ This mod used to have ~990 gamerules up to and including version v2.4.1. Now, mo
 This mod does not even attempt to migrate some options, due to complexity.
 
 <details>
-    <summary> Mob Categories <summary>
+    <summary> Mob Categories </summary>
 
     monsterSpawning
     creatureSpawning
@@ -59,7 +59,7 @@ This mod does not even attempt to migrate some options, due to complexity.
 </details>
 
 <details>
-    <summary> Enchantments <summary>
+    <summary> Enchantments </summary>
 
     aquaAffinityEnchantment
     baneOfArthropodsEnchantment
@@ -104,7 +104,7 @@ This mod does not even attempt to migrate some options, due to complexity.
 </details>
 
 <details>
-    <summary> Placed Features <summary>
+    <summary> Placed Features </summary>
 
     endVegetation
     netherVegetation
@@ -133,7 +133,7 @@ This mod does not even attempt to migrate some options, due to complexity.
 </details>
 
 <details>
-    <summary> Block Factors <summary>
+    <summary> Block Factors </summary>
 
     defaultBlockFrictionFactor
     iceFrictionFactor
@@ -146,7 +146,7 @@ This mod does not even attempt to migrate some options, due to complexity.
 </details>
 
 <details>
-    <summary> Misc. <summary>
+    <summary> Misc. </summary>
 
     mobsBurnInSunlight
     mobAttackKnockback
