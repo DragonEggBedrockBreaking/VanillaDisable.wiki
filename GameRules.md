@@ -56,7 +56,7 @@ This mod does not even attempt to migrate some options, due to complexity.
     glowsquidMinDespawn
     waterCreatureMinDespawn
     waterAmbientMinDespawn
-<details>
+</details>
 
 <details>
     <summary> Enchantments <summary>
@@ -101,7 +101,7 @@ This mod does not even attempt to migrate some options, due to complexity.
     bindingCurse
     vanishingCurse
     enchantmentsEnabled
-<details>
+</details>
 
 <details>
     <summary> Placed Features <summary>
@@ -130,7 +130,7 @@ This mod does not even attempt to migrate some options, due to complexity.
     springGeneration
     treeGeneration
     endPillarCageGeneration
-<details>
+</details>
 
 <details>
     <summary> Block Factors <summary>
@@ -143,7 +143,7 @@ This mod does not even attempt to migrate some options, due to complexity.
     honeyBlockSpeedFactor
     defaultBlockJumpFactor
     honeyBlockJumpFactor
-<details>
+</details>
 
 <details>
     <summary> Misc. <summary>
@@ -151,7 +151,7 @@ This mod does not even attempt to migrate some options, due to complexity.
     mobsBurnInSunlight
     mobAttackKnockback
     knockbackEnabled
-<details>
+</details>
 
 ### Don't exist
 
