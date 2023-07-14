@@ -4,7 +4,7 @@ This mod currently uses the Fabric mod loader with Mojang mappings + Parchment. 
 
 ## Why not Quilt
 
-Quilt builds upon Fabric, without breaking compatibility with most Fabric mods. Therefore, this mod can be used on Quilt while still being a fabric mod. This mod could not yet make use of any Quilt-exclusive features, since projects like QuiltFlower also run on Fabric, however with upcoming technologies like Chasm, this mod could switch to Quilt in the future. However, some users are unable to use Quilt due to some incompatibilities, which was reported in the short 1.19-1.19.2 test period, so I have switched back.
+Quilt builds upon Fabric, without breaking compatibility with most Fabric mods. Therefore, this mod can be used on Quilt while still being a fabric mod. This mod could not yet make use of any Quilt-exclusive features, however with upcoming technologies like Chasm, this mod could switch to Quilt in the future. Some users are unable to use Quilt due to some incompatibilities, which was reported in the short 1.19-1.19.2 test period, so I have switched back.
 
 ## Why not Forge
 
