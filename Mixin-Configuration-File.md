@@ -1,6 +1,6 @@
 ## What is this??
 
-[CaffeineMC's Mixin-Config](https://github.com/CaffeineMC/mixin-config) is a mod that allows the user, or other mods, to disable certain features in this mod.
+[CaffeineConfig](https://github.com/FlashyReese/CaffeineConfig) is a mod that allows the user, or other mods, to disable certain features in this mod.
 
 ## How and when do I use it?
 
