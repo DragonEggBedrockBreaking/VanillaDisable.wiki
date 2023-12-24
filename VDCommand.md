@@ -216,4 +216,5 @@ Only `mobcap` exists, and controls how many mobs can spawn per player render dis
 
 # GUI
 
-This mod also has a configuration GUI. To use it, press the hotkey `k` in the game (this can be configured in the vanilla hotkey menu). You need the [owo lib](https://modrinth.com/mod/owo-lib) mod installed for the GUI to work. It allows for setting individual rules, but not for resetting tables. It only works in singleplayer.
+This mod also has a configuration GUI. To use it, press the hotkey `k` in the game (this can be configured in the vanilla hotkey menu). It allows for setting individual rules and resetting the whole database, but not for resetting individual tables. It only works in singleplayer.
+
