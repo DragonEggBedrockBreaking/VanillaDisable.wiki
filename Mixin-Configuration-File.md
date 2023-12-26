@@ -1,6 +1,6 @@
 ## What is this??
 
-[CaffeineConfig](https://github.com/FlashyReese/CaffeineConfig) is a mod that allows the user, or other mods, to disable certain features in this mod.
+This mod used to use the CaffeineConfig library, but now has its own system allowing you to toggle mixins before you launch the game. 
 
 ## How and when do I use it?
 
@@ -15,35 +15,15 @@ For example, if I wanted to disable the knockback mixins, I would do:
 mixin.command.entity.knockback=false
 ```
 
-## How do I use this inside my mod?
-
-To disable my mod's feature(s) inside your own mod, put the following in your `fabric.mod.json`:
-```json
-"custom": {
-    "vanilla_disable:options": {
-        "mixin.option": boolean,
-        "mixin.anotherOption": boolean
-    }
-}
-```
-For example, for knockback and damage, it would be:
-```json
-"custom": {
-    "vanilla_disable:options": {
-        "mixin.command.entity.damage": false,
-        "mixin.command.entity.knockback": false
-    }
-}
-```
-
 ## Categories
 
-Disabling a higher package will disable all subpackages, e.g. disabling `command.entity.breeding` will also disable `command.entity.breeding.tempt_goal`.
+Disabling a higher package will disable all subpackages, e.g. disabling `mixin.command.entity.breeding` will also disable `mixin.command.entity.breeding.tempt_goal`, even if you explicitly state `mixin.command.entity.breeding.tempt_goal=true`. You can also disable individual mixins. 
 
-## What options can I disable?
+## Where can I find a list of Mixins?
 
-You can find a list of all options in [this file](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/src/main/java/uk/debb/vanilla_disable/mixin_plugin/CaffeineConfigMixinPlugin.java). NOTE: This is the list of options in the latest development branch. If you want options for your version, please use the tags in GitHub Releases to navigate to the file for your version.
+There are three files which together contain all the mixins. Note that these links are for the latest development version of the game, which may not be the same as in the release you are using. The [common](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/common/src/main/resources/vanilla_disable.mixins.json) list contains mixins used on all modloaders. The [fabric/quilt](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/fabric/src/main/resources/vanilla_disable.fabric.mixins.json) and [neoforge](https://github.com/DragonEggBedrockBreaking/VanillaDisable/blob/trunk/neoforge/src/main/resources/vanilla_disable.neoforge.mixins.json) lists are only for their respective modloaders. 
 
 ## Util mixins
 
-Any options starting with `mixin.util.` are utility mixins necessary for the configuration system. You can disable these, but disabling them also disables all mixins relating to the properties they configure.
+Any options starting with `mixin.util.` are utility mixins necessary for the configuration system. It is recommended not to disable these. However, it is possible, but disabling them also disables all mixins relating to the properties they configure. Disable at your own risk.
+
