@@ -5,7 +5,7 @@ This is a fabric/neoforge mod that allows you to toggle or change many vanilla f
 # Config Systems
 
 The three main config systems are:
-- The `/vd` command (with a GUI), which allows for the configuration of most properties.
-- A `.toml` file for configuration of world generation.
+- The `/vd` command (with a GUI) for the configuration of most properties.
+- A `.properties` file (with a GUI) for the configuration of world generation.
 - Vanilla gamerules, which only have miscellaneous features.
 
