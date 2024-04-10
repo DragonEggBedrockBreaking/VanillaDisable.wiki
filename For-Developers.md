@@ -4,7 +4,7 @@ This mod uses the Gradle build system, like most other Minecraft mods. This mod 
 
 ### Prequisites
 
-You only need Java installed. For this mod, Java 17 or newer is required.
+You only need Java installed. For this mod, Java 17 or newer is required. Java 21 or newer is required from Minecraft 1.20.5.
 
 ### Building
 
@@ -15,7 +15,7 @@ For building:
 ./gradlew build
 ```
 Artifacts will be in `./fabric/build/libs/` and `./neoforge/build/libs`. On Fabric, only one jar is generated. On Neoforge, use the one ending in `-all.jar`.
-For further development, it is recommended to install the [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) IDE (community edition is free). Importing the project will automatically give you other run actions, such as running the mod in a development environment.
+For further development, it is recommended to install an IDE such as [IntelliJ IDEA](https://www.jetbrains.com/idea/download/) (community edition is free). Importing the project will automatically give you other run actions, such as running the mod in a development environment.
 
 # Mappings
 
