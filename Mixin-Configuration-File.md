@@ -1,6 +1,6 @@
 ## What is this??
 
-This mod used to use the CaffeineConfig library, but now has its own system allowing you to toggle mixins before you launch the game. 
+This allows you to toggle mixins before you launch the game. Mixins are files that directly edit part of Minecraft's code, and this mod relies on them for most things, from implementing features to registering commands. This mod used to use the CaffeineConfig library, but now has its own system. The config files are compatible. 
 
 ## How and when do I use it?
 
@@ -17,7 +17,7 @@ mixin.command.entity.knockback=false
 
 ## Categories
 
-Disabling a higher package will disable all subpackages, e.g. disabling `mixin.command.entity.breeding` will also disable `mixin.command.entity.breeding.tempt_goal`, even if you explicitly state `mixin.command.entity.breeding.tempt_goal=true`. You can also disable individual mixins. 
+Disabling a higher package will disable all subpackages, e.g. disabling `mixin.command.entity.breeding` will also disable `mixin.command.entity.breeding.tempt_goal`, even if you explicitly state `mixin.command.entity.breeding.tempt_goal=true`. You can also disable individual mixins.
 
 ## Where can I find a list of Mixins?
 
@@ -25,5 +25,5 @@ There are three files which together contain all the mixins. Note that these lin
 
 ## Util mixins
 
-Any options starting with `mixin.util.` are utility mixins necessary for the configuration system. It is recommended not to disable these. However, it is possible, but disabling them also disables all mixins relating to the properties they configure. Disable at your own risk.
+Any options starting with `mixin.util.` are utility mixins necessary for the configuration system. It is recommended not to disable these. It is possible, but disabling them also disables all mixins relating to the properties they configure. Disable at your own risk.
 
