@@ -1,10 +1,10 @@
 # Build System
 
-This mod uses the Gradle build system, like most other Minecraft mods. This mod used to use Brachyura, but switched away due to issues with some dependencies.
+This mod uses the Gradle build system.
 
 ### Prequisites
 
-You only need Java installed. For this mod, Java 17 or newer is required. Java 21 or newer is required from Minecraft 1.20.5.
+You only need Java installed. For this mod, Java 21 or newer is required.
 
 ### Building
 

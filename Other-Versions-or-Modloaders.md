@@ -1,10 +1,6 @@
 ## What this mod uses
 
-This mod currently uses the Fabric mod loader (with support for Quilt) and the Neoforge mod loader with Mojang mappings + Parchment (when possible). It aims to support the latest stable version (currently 1.20.4), and may support snapshots on an unreleased branch with no guarantee of stability. The latest commit of a branch is *NEVER* to be considered stable, final, or non-breaking. The feature could be removed, unsafe, or modified in such a way that your world will no longer load in future versions. Use those versions at your own risk.
-
-## Why not Quilt
-
-Quilt builds upon Fabric, without breaking compatibility with most Fabric mods. Therefore, this mod can be used on Quilt while still being a fabric mod. Some users are unable to use Quilt due to some incompatibilities, which was reported in the short 1.19-1.19.2 test period, so I have switched back.
+This mod currently uses the Fabric mod loader (with support for Quilt) and the Neoforge mod loader with Mojang mappings + Parchment (when possible). It aims to support the latest stable version of Minecraft, and may support snapshots on an unreleased branch with no guarantee of stability. The latest commit of a branch, especially a branch other than trunk, is *NEVER* to be considered stable, final, or non-breaking. The feature could be removed, unsafe, or modified in such a way that your world will no longer load in future versions.
 
 ## Why not older versions
 

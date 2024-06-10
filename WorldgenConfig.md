@@ -18,5 +18,5 @@ To edit worldgen server side you have two options. a) Generate a world in single
 
 ## NOTE:
 
-Disabling biomes could potentially cause mod compatibility issues. Do at your own risk, and any such compatibility issues will likely not be fixed, unless they occur even without any configuration being applied. The options are also reflected in the `/locate <structure/biome>` commands.
+Disabling biomes could potentially cause mod compatibility issues. Do at your own risk, and any such compatibility issues will likely not be fixed, unless they occur even without any configuration being applied.
 
