@@ -2,7 +2,7 @@
 
 ## General
 
-This mod has no hard dependencies, and will run on its own. However, if you are on Fabric or Quilt, installing [ModMenu](https://modrinth.com/mod/modmenu) will give you a global GUI. Installing [Fabric API](https://modrinth.com/mod/fabric-api) for Fabric or [Quilted Standard Libraries](https://modrinth.com/mod/qsl) for Quilt is also recommended. This mod also has some libraries included in the jar, which leads to the increased file size.
+This mod has no hard dependencies, and will run on its own. However, installing [Fabric API](https://modrinth.com/mod/fabric-api) for Fabric or [Quilted Standard Libraries](https://modrinth.com/mod/qsl) for Quilt is recommended. This mod also has some libraries included in the jar, which leads to the increased file size.
 
 ## JiJ
 

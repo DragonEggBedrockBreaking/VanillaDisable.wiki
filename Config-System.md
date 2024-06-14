@@ -1,4 +1,4 @@
-# VDCommand
+# Config System
 
 Most of this mod's properties are controlled throught the new `/vd` command. They are stored in `worldFolder/vanilla_disable_command.sql`. DO NOT DELETE THIS FILE. To reset, either use the in-game command, or delete all lines. Deleting this file will trigger gamerule migration. You need cheats enabled for the command to work - this is to make sure that on a dedicated server, only certain people can change properties.
 
@@ -213,6 +213,22 @@ Only `enabled` exists, and controls whether the advancement can be earned. The r
 #### Mob Category
 
 Only `mobcap` exists, and controls how many mobs can spawn per player render distance. The rows are all mob categories in the game.
+
+#### Biome
+
+Only `enabled` exists, and controls whether the biomes are toggled. The rows are all biomes in the game.
+
+#### Placed Feature
+
+Only `enabled` exists, and controls whether the placed features are toggled. The rows are all placed features in the game.
+
+#### Structures
+
+Only `enabled` exists, and controls whether the structures are toggled. The rows are all structures in the game.
+
+#### Misc
+
+Miscellaneous rules live here: `raid_waves` for raid wave rules and `enabled` for recipe book toggling. The rows are the rules.
 
 # GUI
 
