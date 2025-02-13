@@ -1,5 +1,7 @@
 # Config System
 
+### This is for the config system in v4.x.x (Minecraft 1.21+). Please see [Config Migration](https://github.com/DragonEggBedrockBreaking/VanillaDisable/wiki/Config-Migration) for a brief summary on older versions, which were completely different.  
+
 Most of this mod's properties are controlled throught the new `/vd` command. They are stored in `worldFolder/vanilla_disable_command.sql`. DO NOT DELETE THIS FILE. To reset, either use the in-game command, or delete all lines. Deleting this file will trigger gamerule migration. You need cheats enabled for the command to work - this is to make sure that on a dedicated server, only certain people can change properties.
 
 ## Command
